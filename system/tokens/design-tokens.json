@@ -1,0 +1,133 @@
+{
+  "$schema": "./design-tokens.schema.json",
+  "designSystem": "Budget UI",
+  "version": "1.0.0",
+  "description": "Canonical design tokens for the Budget application. Token names mirror MUI theme paths. Hand-maintained source of truth; exported from Penpot and imported into budget-frontend via tools/generate-tokens.mjs.",
+  "color": {
+    "primary": {
+      "main": { "$type": "color", "$value": "#1976d2" },
+      "dark": { "$type": "color", "$value": "#115293" },
+      "light": { "$type": "color", "$value": "#4791db" },
+      "contrastText": { "$type": "color", "$value": "#ffffff" }
+    },
+    "background": {
+      "default": { "$type": "color", "$value": "#fafafa" },
+      "paper": { "$type": "color", "$value": "#ffffff" }
+    },
+    "text": {
+      "primary": { "$type": "color", "$value": "rgba(0, 0, 0, 0.87)" },
+      "secondary": { "$type": "color", "$value": "rgba(0, 0, 0, 0.60)" },
+      "disabled": { "$type": "color", "$value": "rgba(0, 0, 0, 0.38)" }
+    },
+    "action": {
+      "active": { "$type": "color", "$value": "rgba(0, 0, 0, 0.54)" },
+      "hover": { "$type": "color", "$value": "rgba(0, 0, 0, 0.08)" },
+      "selected": { "$type": "color", "$value": "rgba(0, 0, 0, 0.14)" },
+      "disabled": { "$type": "color", "$value": "rgba(0, 0, 0, 0.26)" }
+    },
+    "divider": { "$type": "color", "$value": "rgba(0, 0, 0, 0.12)" },
+    "error": {
+      "main": { "$type": "color", "$value": "#d32f2f" },
+      "light": { "$type": "color", "$value": "#ffab91" },
+      "dark": { "$type": "color", "$value": "#9a0007" },
+      "contrastText": { "$type": "color", "$value": "#ffffff" }
+    },
+    "warning": {
+      "main": { "$type": "color", "$value": "#ed6c02" },
+      "contrastText": { "$type": "color", "$value": "#ffffff" }
+    },
+    "info": {
+      "main": { "$type": "color", "$value": "#0288d1" },
+      "contrastText": { "$type": "color", "$value": "#ffffff" }
+    },
+    "success": {
+      "main": { "$type": "color", "$value": "#2e7d32" },
+      "contrastText": { "$type": "color", "$value": "#ffffff" }
+    }
+  },
+  "spacing": {
+    "unit": { "$type": "dimension", "$value": "8px" },
+    "gutter": { "$type": "dimension", "$value": "16px" }
+  },
+  "border": {
+    "width": { "$type": "dimension", "$value": "1px" },
+    "color": { "$type": "color", "$value": "rgba(0, 0, 0, 0.12)" }
+  },
+  "radius": {
+    "card": { "$type": "dimension", "$value": "4px" },
+    "button": { "$type": "dimension", "$value": "4px" }
+  },
+  "typography": {
+    "fontFamily": { "$type": "fontFamily", "$value": "Roboto, Helvetica, Arial, sans-serif" },
+    "h1": {
+      "fontSize": { "$type": "dimension", "$value": "32px" },
+      "fontWeight": { "$type": "number", "$value": 300 },
+      "lineHeight": { "$type": "number", "$value": 1.167 }
+    },
+    "h2": {
+      "fontSize": { "$type": "dimension", "$value": "24px" },
+      "fontWeight": { "$type": "number", "$value": 400 },
+      "lineHeight": { "$type": "number", "$value": 1.334 }
+    },
+    "h5": {
+      "fontSize": { "$type": "dimension", "$value": "20px" },
+      "fontWeight": { "$type": "number", "$value": 400 },
+      "lineHeight": { "$type": "number", "$value": 1.334 }
+    },
+    "subtitle1": {
+      "fontSize": { "$type": "dimension", "$value": "16px" },
+      "fontWeight": { "$type": "number", "$value": 400 },
+      "lineHeight": { "$type": "number", "$value": 1.75 }
+    },
+    "body1": {
+      "fontSize": { "$type": "dimension", "$value": "16px" },
+      "fontWeight": { "$type": "number", "$value": 400 },
+      "lineHeight": { "$type": "number", "$value": 1.5 }
+    },
+    "body2": {
+      "fontSize": { "$type": "dimension", "$value": "14px" },
+      "fontWeight": { "$type": "number", "$value": 400 },
+      "lineHeight": { "$type": "number", "$value": 1.5 }
+    },
+    "button": {
+      "fontSize": { "$type": "dimension", "$value": "14px" },
+      "fontWeight": { "$type": "number", "$value": 500 },
+      "lineHeight": { "$type": "number", "$value": 1.75 },
+      "textTransform": { "$type": "string", "$value": "uppercase" }
+    },
+    "caption": {
+      "fontSize": { "$type": "dimension", "$value": "12px" },
+      "fontWeight": { "$type": "number", "$value": 400 },
+      "lineHeight": { "$type": "number", "$value": 1.66 }
+    }
+  },
+  "breakpoint": {
+    "xs": { "$type": "dimension", "$value": "0px" },
+    "sm": { "$type": "dimension", "$value": "600px" },
+    "md": { "$type": "dimension", "$value": "900px" },
+    "lg": { "$type": "dimension", "$value": "1200px" },
+    "xl": { "$type": "dimension", "$value": "1536px" }
+  },
+  "elevation": [
+    { "$type": "number", "$value": 0 },
+    { "$type": "number", "$value": 1 },
+    { "$type": "number", "$value": 2 },
+    { "$type": "number", "$value": 3 },
+    { "$type": "number", "$value": 4 }
+  ],
+  "transition": {
+    "duration": {
+      "shortest": { "$type": "dimension", "$value": "150ms" },
+      "shorter": { "$type": "dimension", "$value": "200ms" },
+      "short": { "$type": "dimension", "$value": "250ms" },
+      "standard": { "$type": "dimension", "$value": "300ms" },
+      "complex": { "$type": "dimension", "$value": "375ms" }
+    },
+    "easing": {
+      "easeInOut": { "$type": "string", "$value": "cubic-bezier(0.4, 0, 0.2, 1)" },
+      "easeOut": { "$type": "string", "$value": "cubic-bezier(0.0, 0, 0.2, 1)" },
+      "easeIn": { "$type": "string", "$value": "cubic-bezier(0.4, 0, 1, 1)" },
+      "sharp": { "$type": "string", "$value": "cubic-bezier(0.4, 0, 0.6, 1)" }
+    }
+  }
+}

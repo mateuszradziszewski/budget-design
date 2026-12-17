@@ -1,0 +1,112 @@
+{
+  "version": "1.0.0",
+  "screens": [
+    {
+      "id": "application-shell",
+      "name": "Application shell",
+      "route": "/",
+      "designReference": null,
+      "state": "DRAFT",
+      "approvedBy": null,
+      "approvedAt": null,
+      "version": null,
+      "viewports": ["desktop", "tablet", "mobile"],
+      "testFiles": ["smoke/application-shell.spec.ts"],
+      "exports": { "desktop": null, "tablet": null, "mobile": null }
+    },
+    {
+      "id": "expense-taxonomy",
+      "name": "Expense Taxonomy",
+      "route": "/expense-taxonomy",
+      "designReference": null,
+      "state": "DRAFT",
+      "approvedBy": null,
+      "approvedAt": null,
+      "version": null,
+      "viewports": ["desktop", "tablet", "mobile"],
+      "testFiles": [
+        "expense-taxonomy/hierarchy-display.spec.ts",
+        "smoke/expense-taxonomy-page.spec.ts"
+      ],
+      "exports": { "desktop": null, "tablet": null, "mobile": null }
+    },
+    {
+      "id": "bank-accounts-list",
+      "name": "Bank Accounts list",
+      "route": "/bank-accounts",
+      "designReference": null,
+      "state": "DRAFT",
+      "approvedBy": null,
+      "approvedAt": null,
+      "version": null,
+      "viewports": ["desktop", "tablet", "mobile"],
+      "testFiles": [],
+      "exports": { "desktop": null, "tablet": null, "mobile": null }
+    },
+    {
+      "id": "bank-account-settings",
+      "name": "Bank Account settings",
+      "route": "/bank-accounts/:id",
+      "designReference": null,
+      "state": "DRAFT",
+      "approvedBy": null,
+      "approvedAt": null,
+      "version": null,
+      "viewports": ["desktop", "tablet", "mobile"],
+      "testFiles": [],
+      "exports": { "desktop": null, "tablet": null, "mobile": null }
+    },
+    {
+      "id": "bank-account-record",
+      "name": "Bank Account record",
+      "route": "/bank-accounts/record",
+      "designReference": null,
+      "state": "DRAFT",
+      "approvedBy": null,
+      "approvedAt": null,
+      "version": null,
+      "viewports": ["desktop", "tablet", "mobile"],
+      "testFiles": [],
+      "exports": { "desktop": null, "tablet": null, "mobile": null }
+    },
+    {
+      "id": "wallets-list",
+      "name": "Wallets list",
+      "route": "/wallets",
+      "designReference": null,
+      "state": "DRAFT",
+      "approvedBy": null,
+      "approvedAt": null,
+      "version": null,
+      "viewports": ["desktop", "tablet", "mobile"],
+      "testFiles": [],
+      "exports": { "desktop": null, "tablet": null, "mobile": null }
+    },
+    {
+      "id": "wallet-settings",
+      "name": "Wallet settings",
+      "route": "/wallets/:id",
+      "designReference": null,
+      "state": "DRAFT",
+      "approvedBy": null,
+      "approvedAt": null,
+      "version": null,
+      "viewports": ["desktop", "tablet", "mobile"],
+      "testFiles": [],
+      "exports": { "desktop": null, "tablet": null, "mobile": null }
+    },
+    {
+      "id": "wallet-record",
+      "name": "Wallet record",
+      "route": "/wallets/record",
+      "designReference": null,
+      "state": "DRAFT",
+      "approvedBy": null,
+      "approvedAt": null,
+      "version": null,
+      "viewports": ["desktop", "tablet", "mobile"],
+      "testFiles": [],
+      "exports": { "desktop": null, "tablet": null, "mobile": null }
+    }
+  ]
+}

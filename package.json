@@ -1,0 +1,18 @@
+{
+  "name": "budget-design",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Versioned design artefacts, tooling and validation for the Budget application UX design workflow.",
+  "scripts": {
+    "validate:manifest": "node tools/validate-manifest.mjs",
+    "generate:tokens": "node tools/generate-tokens.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "pngjs": "^7.0.0",
+    "pixelmatch": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

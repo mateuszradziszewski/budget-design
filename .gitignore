@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Tool output / reports
+reports/
+*.diff.png
+*.report.json
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
+
+# Logs
+*.log
