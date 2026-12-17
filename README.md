@@ -27,8 +27,8 @@ budget-design/
 ├── screens/<screen-id>/screen.md  # per-screen design specification
 ├── flows/<flow-id>.md             # user flow specification
 ├── exports/
-│   ├── approved/<screen>/<viewport>.png   # approved Penpot frame exports
-│   └── proposed/<screen>/<viewport>.png   # pending design changes
+│   ├── approved/<screen-id>/<screen-id>-<viewport>.png   # approved Penpot frame exports
+│   └── proposed/<screen-id>/<screen-id>-<viewport>.png   # pending design changes
 ├── reviews/
 │   ├── deviations/<id>.md         # implementation deviations + approval
 │   └── visual/<id>.md             # visual discrepancy reports
@@ -44,7 +44,7 @@ budget-design/
 ## How to use this repository
 
 1. **Create or modify a design in Penpot.** Follow `conventions.md` for project, page, component and token naming.
-2. **Export approved frames** to `exports/approved/<screen-id>/<viewport>.png` (desktop, tablet, mobile).
+2. **Export approved frames** to `exports/approved/<screen-id>/<screen-id>-<viewport>.png` (desktop, tablet, mobile).
 3. **Update `manifest.json`** — register the screen, its route, its design reference and its E2E test files.
 4. **Run validation** — `node tools/validate-manifest.mjs` must pass before committing.
 5. **Propose changes** — put exports in `exports/proposed/` and open a pull request. Do **not** overwrite files under `exports/approved/` silently.
