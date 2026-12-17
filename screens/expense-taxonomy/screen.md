@@ -2,7 +2,7 @@
 
 **Route:** `/expense-taxonomy`  
 **Viewports:** desktop, tablet, mobile  
-**State:** DRAFT  
+**State:** IN_REVIEW  
 **Penpot page:** `expense-taxonomy`  
 **Penpot frames:** `expense-taxonomy-desktop`, `expense-taxonomy-tablet`, `expense-taxonomy-mobile`  
 **E2E tests:** `tests/expense-taxonomy/hierarchy-display.spec.ts`, `tests/smoke/expense-taxonomy-page.spec.ts`
@@ -54,9 +54,17 @@ delete groups and categories through dedicated dialogs.
 
 ## Responsive behaviour
 
-- **Desktop (≥ 900px):** both panels visible side by side; hierarchy panel ~40% width.
-- **Tablet (600–899px):** both panels visible; hierarchy panel ~35% width.
-- **Mobile (< 600px):** panels stacked; hierarchy panel full width, details panel below; drawer temporary.
+- **Desktop (1440×900):** navigation drawer expanded (320px), both panels visible side by side
+  (hierarchy ≈ 530px, details ≈ 530px), hierarchy panel grows to the viewport height.
+- **Tablet (834×1112):** navigation drawer collapsed to icons (64px), both panels still side by
+  side (hierarchy ≈ 355px, details ≈ 355px).
+- **Mobile (390×844):** navigation drawer temporary (overlay), both panels remain side by side
+  and are compressed to ≈ 172px each; the hierarchy panel header wraps the `+ ADD GROUP`
+  button onto two lines and the tree node label wraps onto two lines.
+
+> The current implementation keeps both panels side by side at every viewport. Stacking them
+> vertically below 600px is the intended behaviour of the design system but is not implemented
+> yet; the frames document the shipped behaviour.
 
 ## Accessibility notes
 
