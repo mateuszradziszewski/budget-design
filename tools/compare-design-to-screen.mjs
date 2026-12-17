@@ -28,28 +28,9 @@ import { PNG } from 'pngjs';
 import pixelmatch from 'pixelmatch';
 
 const ROOT = process.cwd();
-const APPROVED_DESIGN_DIR = join(ROOT, 'exports', 'approved');
-const PROPOSED_DESIGN_DIR = join(ROOT, 'exports', 'proposed');
+const DESIGN_DIR = join(ROOT, 'exports', 'approved');
 const E2E_DIR = join(ROOT, '..', 'budget-e2e');
 const REPORTS_DIR = join(ROOT, 'reports', 'compare');
-
-/**
- * Resolve the design export for a screen.
- *
- * An approved screen is compared against exports/approved/. A screen that is
- * still in review is compared against exports/proposed/, falling back to the
- * approved export when no proposal exists.
- */
-function findDesign(screenId, viewport, state) {
-  const file = join(screenId, `${screenId}-${viewport}.png`);
-  const approved = join(APPROVED_DESIGN_DIR, file);
-  if (state === 'APPROVED' || state === 'IMPLEMENTED') {
-    return existsSync(approved) ? approved : null;
-  }
-  const proposed = join(PROPOSED_DESIGN_DIR, file);
-  if (existsSync(proposed)) return proposed;
-  return existsSync(approved) ? approved : null;
-}
 
 function loadPng(path) {
   return PNG.sync.read(readFileSync(path));
@@ -146,22 +127,10 @@ mkdirSync(reportDir, { recursive: true });
 
 const results = {};
 
-// The manifest state decides which export directory is authoritative.
-let screenState = null;
-const manifestPath = join(ROOT, 'manifest.json');
-if (existsSync(manifestPath)) {
-  try {
-    const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'));
-    screenState = manifest.screens?.find(s => s.id === screenId)?.state ?? null;
-  } catch {
-    // fall through with an unknown state
-  }
-}
-
 for (const viewport of viewports) {
-  const designPath = findDesign(screenId, viewport, screenState);
-  if (!designPath) {
-    results[viewport] = { ok: false, error: `No design export for ${screenId}/${viewport}` };
+  const designPath = join(DESIGN_DIR, screenId, `${screenId}-${viewport}.png`);
+  if (!existsSync(designPath)) {
+    results[viewport] = { ok: false, error: `No approved design export at ${designPath}` };
     console.warn(`  ${viewport}: no design export — skipping`);
     continue;
   }
