@@ -36,5 +36,5 @@ The authenticated application shell comprising:
 
 ## Components
 
-- [`app.sidebar`](../../inventory/components/application/sidebar.md#app-sidebar)
-- [`app.appBar`](../../inventory/components/application/app-bar.md#app-appbar)
+- [`app.sidebar`](../../inventory/components/application/sidebar.component.md#app-sidebar)
+- [`app.appBar`](../../inventory/components/application/app-bar.component.md#app-appbar)

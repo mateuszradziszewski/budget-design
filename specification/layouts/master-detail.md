@@ -38,6 +38,6 @@ Used by: Expense Taxonomy list.
 
 ## Components
 
-- [`app.hierarchyPanel`](../../inventory/components/application/hierarchy-panel.md#app-hierarchypanel)
-- [`app.detailsPanel`](../../inventory/components/application/details-panel.md#app-detailspanel)
-- [`mui.paper`](../../inventory/components/mui/paper.md#paper)
+- [`app.hierarchyPanel`](../../inventory/components/application/hierarchy-panel.component.md#app-hierarchypanel)
+- [`app.detailsPanel`](../../inventory/components/application/details-panel.component.md#app-detailspanel)
+- [`mui.paper`](../../inventory/components/mui/paper.component.md#paper)

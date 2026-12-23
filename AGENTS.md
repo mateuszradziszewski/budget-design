@@ -34,7 +34,7 @@ Examples:
 
 Declare an ID exactly once, in its owning document. References link the ID itself to the owning document and its main heading, for example:
 
-[`accounts.list`](../screens/accounts/list.md#accounts-list)
+[`accounts.list`](../screens/accounts/list.screen.md#accounts-list)
 
 Use relative Markdown links and standard heading anchors. Do not use HTML anchors.
 

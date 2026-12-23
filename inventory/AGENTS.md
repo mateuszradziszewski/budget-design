@@ -12,14 +12,14 @@ inventory/
 ├── navigation.md
 ├── screens/
 │   ├── _index.md
-│   └── <area>/<screen>.md
+│   └── <area>/<screen>.screen.md
 ├── components/
 │   ├── _index.md
 │   ├── application/
 │   └── mui/
 └── flows/
     ├── _index.md
-    └── <area>/<flow>.md
+    └── <area>/<flow>.flow.md
 ```
 
 ## General conventions
@@ -56,10 +56,10 @@ Brief description of the navigation model.
 
 ### Sidebar
 
-- Component: [`app.sidebar`](./components/application/sidebar.md#app-sidebar)
+- Component: [`app.sidebar`](./components/application/sidebar.component.md#app-sidebar)
 - Purpose: Primary application navigation.
 - Items:
-  - Accounts → [`accounts.list`](./screens/accounts/list.md#accounts-list)
+  - Accounts → [`accounts.list`](./screens/accounts/list.screen.md#accounts-list)
 
 ## Secondary Navigation
 
@@ -89,11 +89,11 @@ Create one Markdown file per full-page screen. Dialogs, drawers, and transient s
 
 ## Components
 
-- [`component.id`](../../components/path/file.md#heading)
+- [`component.id`](../../components/path/file.component.md#heading)
 
 ## Interactions
 
-- Action: [`flow.id`](../../flows/path/file.md#heading)
+- Action: [`flow.id`](../../flows/path/file.flow.md#heading)
 
 ## Implementation
 
@@ -120,11 +120,11 @@ Do not document hooks, API clients, utilities, or other purely technical modules
 - ID: `component.id`
 - Type: Custom / MUI
 - Purpose: Brief description.
-- Built on: [`base.component`](../path/file.md#heading)
+- Built on: [`base.component`](../path/file.component.md#heading)
 
 ## Used By
 
-- [`screen.id`](../../screens/path/file.md#heading)
+- [`screen.id`](../../screens/path/file.screen.md#heading)
 
 ## Structure
 
@@ -154,7 +154,7 @@ Create one document per significant user journey. Document the successful path a
 
 - ID: `flow.domain.action`
 - Purpose: Brief description.
-- Entry Point: [`screen.id`](../../screens/path/file.md#heading)
+- Entry Point: [`screen.id`](../../screens/path/file.screen.md#heading)
 
 ## Preconditions
 
@@ -183,7 +183,7 @@ Describe the user-visible failure behavior.
 
 ## Related Components
 
-- [`component.id`](../../components/path/file.md#heading)
+- [`component.id`](../../components/path/file.component.md#heading)
 ```
 
 ## Indexes

@@ -8,12 +8,12 @@ The Budget application uses a persistent sidebar navigation drawer combined with
 
 ### Sidebar
 
-- Component: [`app.sidebar`](./components/application/sidebar.md#app-sidebar)
+- Component: [`app.sidebar`](./components/application/sidebar.component.md#app-sidebar)
 - Purpose: Primary application navigation between functional areas.
 - Items:
-  - Bank Accounts → [`accounts.list`](./screens/accounts/list.md#accounts-list)
-  - Wallets → [`wallets.list`](./screens/wallets/list.md#wallets-list)
-  - Expense Taxonomy → [`expenseTaxonomy.list`](./screens/expense-taxonomy/list.md#expense-taxonomy-list)
+  - Bank Accounts → [`accounts.list`](./screens/accounts/list.screen.md#accounts-list)
+  - Wallets → [`wallets.list`](./screens/wallets/list.screen.md#wallets-list)
+  - Expense Taxonomy → [`expenseTaxonomy.list`](./screens/expense-taxonomy/list.screen.md#expense-taxonomy-list)
 
 ## Secondary Navigation
 
@@ -23,9 +23,9 @@ Not yet inventoried.
 
 ## Contextual Navigation
 
-- From an account list row → [`accounts.settings`](./screens/accounts/settings.md#accounts-settings)
-- From a wallet list row → [`wallets.settings`](./screens/wallets/settings.md#wallets-settings)
-- From expense taxonomy node → details panel (master-detail within [`expenseTaxonomy.list`](./screens/expense-taxonomy/list.md#expense-taxonomy-list))
+- From an account list row → [`accounts.settings`](./screens/accounts/settings.screen.md#accounts-settings)
+- From a wallet list row → [`wallets.settings`](./screens/wallets/settings.screen.md#wallets-settings)
+- From expense taxonomy node → details panel (master-detail within [`expenseTaxonomy.list`](./screens/expense-taxonomy/list.screen.md#expense-taxonomy-list))
 
 ## Navigation Behavior
 
@@ -38,6 +38,6 @@ Not yet inventoried.
 
 | Navigation item | Stable screen ID |
 |---|---|
-| Bank Accounts | [`accounts.list`](./screens/accounts/list.md#accounts-list) |
-| Wallets | [`wallets.list`](./screens/wallets/list.md#wallets-list) |
-| Expense Taxonomy | [`expenseTaxonomy.list`](./screens/expense-taxonomy/list.md#expense-taxonomy-list) |
+| Bank Accounts | [`accounts.list`](./screens/accounts/list.screen.md#accounts-list) |
+| Wallets | [`wallets.list`](./screens/wallets/list.screen.md#wallets-list) |
+| Expense Taxonomy | [`expenseTaxonomy.list`](./screens/expense-taxonomy/list.screen.md#expense-taxonomy-list) |

@@ -33,8 +33,8 @@ Used by: Bank Account settings, Wallet settings.
 
 ## Components
 
-- [`mui.paper`](../../inventory/components/mui/paper.md#paper)
-- [`mui.textField`](../../inventory/components/mui/text-field.md#text-field)
-- [`mui.select`](../../inventory/components/mui/select.md#select)
-- [`mui.dialog`](../../inventory/components/mui/dialog.md#dialog)
-- [`mui.button`](../../inventory/components/mui/button.md#button)
+- [`mui.paper`](../../inventory/components/mui/paper.component.md#paper)
+- [`mui.textField`](../../inventory/components/mui/text-field.component.md#text-field)
+- [`mui.select`](../../inventory/components/mui/select.component.md#select)
+- [`mui.dialog`](../../inventory/components/mui/dialog.component.md#dialog)
+- [`mui.button`](../../inventory/components/mui/button.component.md#button)

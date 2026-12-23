@@ -79,7 +79,7 @@ Describe approved adaptations.
 
 ## Components
 
-- [`component.id`](../../inventory/components/path/file.md#heading)
+- [`component.id`](../../inventory/components/path/file.component.md#heading)
 ```
 
 ## Components
@@ -98,7 +98,7 @@ For customized MUI components, document only approved application-specific custo
 # Component Name
 
 - ID: `component.id`
-- Inventory: [`component.id`](../../../inventory/components/path/file.md#heading)
+- Inventory: [`component.id`](../../../inventory/components/path/file.component.md#heading)
 - Penpot Reference: File / Page / Component or Frame
 
 ## Structure
@@ -141,7 +141,7 @@ Measurements must be precise enough to support automated verification.
 # Screen Name
 
 - ID: `domain.screen`
-- Inventory: [`domain.screen`](../../../inventory/screens/path/file.md#heading)
+- Inventory: [`domain.screen`](../../../inventory/screens/path/file.screen.md#heading)
 - Layout: [`layout.name`](../../layouts/name.md#heading)
 
 ## Penpot Reference
@@ -185,7 +185,7 @@ Document approved interaction behavior, including success, validation, cancellat
 # Flow Name
 
 - ID: `flow.domain.action`
-- Inventory: [`flow.domain.action`](../../../inventory/flows/path/file.md#heading)
+- Inventory: [`flow.domain.action`](../../../inventory/flows/path/file.flow.md#heading)
 
 ## Preconditions
 
