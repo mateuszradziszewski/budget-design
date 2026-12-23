@@ -1,0 +1,15 @@
+# Verification output
+verification/reports/*
+!verification/reports/README.md
+verification/test-results/
+verification/playwright-report/
+verification/dist/
+
+# Node dependencies
+node_modules/
+verification/node_modules/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
