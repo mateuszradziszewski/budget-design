@@ -218,30 +218,7 @@ SELECT * FROM expense_taxonomy_nodes;
 
 ## Output Structure
 
-```
-budget-design/inventory/
-├── AGENTS.md                    # Documentation conventions
-├── workflow.md                  # This file
-├── navigation.md                # Application navigation map
-├── layouts/
-│   ├── _index.md
-│   └── <layout-id>.layout.md
-├── screens/
-│   ├── _index.md
-│   └── <area>/
-│       ├── <screen-id>.screen.md
-│       └── <screen-id>-*.png    # Screenshots
-├── components/
-│   ├── _index.md
-│   ├── application/
-│   │   └── <component-id>.component.md
-│   └── mui/
-│       └── <component-id>.component.md
-└── flows/
-    ├── _index.md
-    └── <area>/
-        └── <flow-id>.flow.md
-```
+See `inventory/AGENTS.md` for the file organization and documentation conventions.
 
 ## Relationship to Other Workflows
 
