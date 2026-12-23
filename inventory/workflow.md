@@ -92,9 +92,7 @@ Capture screenshots for documentation using Playwright:
 **States to capture** (where applicable):
 - Document the observed states in the component or screen file
 
-**Screenshot naming**: `<screen-id>-<state>-<viewport>.png`
-
-**Storage**: `budget-design/inventory/screens/<area>/`
+**Screenshot naming and storage**: See `inventory/AGENTS.md`.
 
 Example script structure:
 ```javascript
