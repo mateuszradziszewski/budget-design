@@ -85,16 +85,12 @@ Observe:
 Capture screenshots for documentation using Playwright:
 
 **Viewports**:
-- Desktop: 1440×900
-- Tablet: 834×1112
-- Mobile: 390×844
+- Desktop
+- Tablet
+- Mobile
 
 **States to capture** (where applicable):
-- Empty (no data)
-- Loading (data fetching)
-- Loaded (data displayed)
-- Error (failed operations)
-- Interactive (hover, focus, selected)
+- Document the observed states in the component or screen file
 
 **Screenshot naming**: `<screen-id>-<state>-<viewport>.png`
 
@@ -104,9 +100,9 @@ Example script structure:
 ```javascript
 const { chromium } = require('playwright');
 const viewports = {
-  desktop: { width: 1440, height: 900 },
-  tablet: { width: 834, height: 1112 },
-  mobile: { width: 390, height: 844 }
+  desktop: { width: /* desktop width */, height: /* desktop height */ },
+  tablet: { width: /* tablet width */, height: /* tablet height */ },
+  mobile: { width: /* mobile width */, height: /* mobile height */ }
 };
 
 // Navigate to screen
