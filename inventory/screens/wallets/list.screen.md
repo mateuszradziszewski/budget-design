@@ -2,6 +2,7 @@
 
 - ID: `wallets.list`
 - Purpose: Displays the user's wallets with balances and usage summary. Each row links to wallet settings.
+- Layout: [`layout.main`](../layouts/main.layout.md#layout-main)
 - States: Default, Empty, Loading, Error
 
 ## Components

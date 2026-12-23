@@ -10,6 +10,8 @@
 inventory/
 ├── AGENTS.md
 ├── navigation.md
+├── layouts/
+│   └── <layout>.layout.md
 ├── screens/
 │   ├── _index.md
 │   └── <area>/<screen>.screen.md
@@ -74,6 +76,26 @@ Describe navigation between related entities or contextual resources.
 Describe active-item selection, visibility conditions, and browser history behavior.
 ```
 
+## Layouts
+
+Document reusable application shells and content layouts observed in the implementation.
+
+### Layout template
+
+```markdown
+# Layout Name
+
+- ID: `layout.name`
+- Purpose: Brief description of the layout structure.
+
+## Structure
+
+Describe the regions and their roles.
+
+- **Region name**: description.
+  - [`component.id`](../components/path/file.component.md#heading)
+```
+
 ## Screens
 
 Create one Markdown file per full-page screen. Dialogs, drawers, and transient states are documented in relevant flows or component contexts, not as separate screens.
@@ -85,6 +107,7 @@ Create one Markdown file per full-page screen. Dialogs, drawers, and transient s
 
 - ID: `domain.screen`
 - Purpose: Brief description.
+- Layout: [`layout.name`](../layouts/name.layout.md#layout-name)
 - States: Default, Empty, Loading, Error
 
 ## Components

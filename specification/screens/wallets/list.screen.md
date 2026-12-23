@@ -2,7 +2,7 @@
 
 - ID: `wallets.list`
 - Inventory: [`wallets.list`](../../../inventory/screens/wallets/list.screen.md#wallets-list)
-- Layout: [`layout.main`](../../layouts/main.md#main-layout)
+- Layout: [`layout.main`](../../layouts/main.layout.md#main-layout)
 - Status: Example structure; replace references and measurements with approved design data.
 
 ## Penpot Reference

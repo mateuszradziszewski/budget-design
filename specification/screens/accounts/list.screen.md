@@ -2,7 +2,7 @@
 
 - ID: `accounts.list`
 - Inventory: [`accounts.list`](../../../inventory/screens/accounts/list.screen.md#accounts-list)
-- Layout: [`layout.main`](../../layouts/main.md#main-layout)
+- Layout: [`layout.main`](../../layouts/main.layout.md#main-layout)
 - Status: Example structure; replace references and measurements with approved design data.
 
 ## Penpot Reference

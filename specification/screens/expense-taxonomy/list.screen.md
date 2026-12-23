@@ -2,7 +2,7 @@
 
 - ID: `expenseTaxonomy.list`
 - Inventory: [`expenseTaxonomy.list`](../../../inventory/screens/expense-taxonomy/list.screen.md#expense-taxonomy-list)
-- Layout: [`layout.masterDetail`](../../layouts/master-detail.md#master-detail-layout)
+- Layout: [`layout.masterDetail`](../../layouts/master-detail.layout.md#master-detail-layout)
 - Status: Example structure; replace references and measurements with approved design data.
 
 ## Penpot Reference

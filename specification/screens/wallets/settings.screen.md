@@ -2,7 +2,7 @@
 
 - ID: `wallets.settings`
 - Inventory: [`wallets.settings`](../../../inventory/screens/wallets/settings.screen.md#wallets-settings)
-- Layout: [`layout.twoColumn`](../../layouts/two-column.md#two-column-layout)
+- Layout: [`layout.twoColumn`](../../layouts/two-column.layout.md#two-column-layout)
 - Status: Example structure; replace references and measurements with approved design data.
 
 ## Penpot Reference

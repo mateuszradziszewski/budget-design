@@ -46,11 +46,11 @@ Extract tokens from the actual imported design system. Never invent token names 
 Document reusable application shells and content layouts.
 
 Examples:
-- `main.md` — authenticated application shell.
-- `auth.md` — authentication shell.
-- `two-column.md` — reusable two-column content arrangement.
-- `master-detail.md` — list and selected-item details.
-- `form.md` — reusable form arrangement.
+- `main.layout.md` — authenticated application shell.
+- `auth.layout.md` — authentication shell.
+- `two-column.layout.md` — reusable two-column content arrangement.
+- `master-detail.layout.md` — list and selected-item details.
+- `form.layout.md` — reusable form arrangement.
 
 Use IDs such as `layout.main` and `layout.master-detail`.
 
@@ -142,7 +142,7 @@ Measurements must be precise enough to support automated verification.
 
 - ID: `domain.screen`
 - Inventory: [`domain.screen`](../../../inventory/screens/path/file.screen.md#heading)
-- Layout: [`layout.name`](../../layouts/name.md#heading)
+- Layout: [`layout.name`](../../layouts/name.layout.md#heading)
 
 ## Penpot Reference
 

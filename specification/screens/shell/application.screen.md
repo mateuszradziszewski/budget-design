@@ -2,7 +2,7 @@
 
 - ID: `app.shell`
 - Inventory: [`app.shell`](../../../inventory/screens/shell/application.screen.md#application-shell)
-- Layout: [`layout.main`](../../layouts/main.md#main-layout)
+- Layout: [`layout.main`](../../layouts/main.layout.md#main-layout)
 - Status: Example structure; replace references and measurements with approved design data.
 
 ## Penpot Reference

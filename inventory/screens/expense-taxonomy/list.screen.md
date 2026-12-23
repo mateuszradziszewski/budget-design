@@ -2,6 +2,7 @@
 
 - ID: `expenseTaxonomy.list`
 - Purpose: Display a hierarchical list of expense category groups and categories. The user can browse the tree, select a node to view/edit its details, and create, edit or delete groups and categories through dedicated dialogs.
+- Layout: [`layout.main`](../layouts/main.layout.md#layout-main)
 - States: Default, Empty, Loading, Error, Node Selected
 
 ## Components

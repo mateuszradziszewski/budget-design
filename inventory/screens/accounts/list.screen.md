@@ -2,6 +2,7 @@
 
 - ID: `accounts.list`
 - Purpose: Displays the user's bank accounts with balances. Each row links to the account settings page; a "Create account" action opens a record form.
+- Layout: [`layout.main`](../layouts/main.layout.md#layout-main)
 - States: Default, Empty, Loading, Error
 
 ## Components

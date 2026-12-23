@@ -2,6 +2,7 @@
 
 - ID: `accounts.record`
 - Purpose: Create a new bank account record — name, currency, initial balance, optional timeline.
+- Layout: [`layout.main`](../layouts/main.layout.md#layout-main)
 - States: Default, Validation Error, Saving, Success
 
 ## Components

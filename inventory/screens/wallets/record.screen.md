@@ -2,6 +2,7 @@
 
 - ID: `wallets.record`
 - Purpose: Create a new wallet record — name, currency, usage timeline.
+- Layout: [`layout.main`](../layouts/main.layout.md#layout-main)
 - States: Default, Validation Error, Saving, Success
 
 ## Components

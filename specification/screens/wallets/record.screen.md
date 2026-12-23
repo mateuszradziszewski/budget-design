@@ -2,7 +2,7 @@
 
 - ID: `wallets.record`
 - Inventory: [`wallets.record`](../../../inventory/screens/wallets/record.screen.md#wallets-record)
-- Layout: [`layout.form`](../../layouts/form.md#form-layout)
+- Layout: [`layout.form`](../../layouts/form.layout.md#form-layout)
 - Status: Example structure; replace references and measurements with approved design data.
 
 ## Penpot Reference

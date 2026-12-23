@@ -2,7 +2,7 @@
 
 - ID: `accounts.record`
 - Inventory: [`accounts.record`](../../../inventory/screens/accounts/record.screen.md#accounts-record)
-- Layout: [`layout.form`](../../layouts/form.md#form-layout)
+- Layout: [`layout.form`](../../layouts/form.layout.md#form-layout)
 - Status: Example structure; replace references and measurements with approved design data.
 
 ## Penpot Reference

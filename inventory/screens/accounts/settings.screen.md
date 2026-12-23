@@ -2,6 +2,7 @@
 
 - ID: `accounts.settings`
 - Purpose: Edit settings of a single bank account — rename, change currency, view timeline, close/reopen.
+- Layout: [`layout.main`](../layouts/main.layout.md#layout-main)
 - States: Default, Dirty Form, Saving, Error
 
 ## Components
