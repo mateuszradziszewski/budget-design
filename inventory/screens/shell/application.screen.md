@@ -7,8 +7,6 @@
 
 ## Components
 
-- [`app.sidebar`](../../components/application/sidebar.component.md#app-sidebar)
-- [`app.appBar`](../../components/application/app-bar.component.md#app-appbar)
 - [`mui.appBar`](../../components/mui/app-bar.component.md#app-bar)
 - [`mui.drawer`](../../components/mui/drawer.component.md#drawer)
 - [`mui.listItem`](../../components/mui/list-item.component.md#list-item)

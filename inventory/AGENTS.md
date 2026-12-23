@@ -125,6 +125,8 @@ Create one Markdown file per full-page screen. Dialogs, drawers, and transient s
 
 Include only applicable sections.
 
+**Component documentation rule:** List only components that are NOT already referenced in the screen's layout file. The layout documents its own components; screens document only screen-specific components.
+
 ## Components
 
 Document UX-relevant components:

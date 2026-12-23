@@ -7,7 +7,6 @@
 
 ## Components
 
-- [`app.sidebar`](../../components/application/sidebar.component.md#app-sidebar)
 - [`mui.typography`](../../components/mui/typography.component.md#typography)
 - [`mui.button`](../../components/mui/button.component.md#button)
 - [`mui.listItem`](../../components/mui/list-item.component.md#list-item)

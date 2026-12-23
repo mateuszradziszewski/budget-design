@@ -7,7 +7,6 @@
 
 ## Components
 
-- [`app.sidebar`](../../components/application/sidebar.component.md#app-sidebar)
 - [`mui.paper`](../../components/mui/paper.component.md#paper)
 - [`mui.textField`](../../components/mui/text-field.component.md#text-field)
 - [`mui.select`](../../components/mui/select.component.md#select)

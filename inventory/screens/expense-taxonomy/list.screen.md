@@ -7,7 +7,6 @@
 
 ## Components
 
-- [`app.sidebar`](../../components/application/sidebar.component.md#app-sidebar)
 - [`app.hierarchyPanel`](../../components/application/hierarchy-panel.component.md#app-hierarchypanel)
 - [`app.detailsPanel`](../../components/application/details-panel.component.md#app-detailspanel)
 - [`mui.paper`](../../components/mui/paper.component.md#paper)

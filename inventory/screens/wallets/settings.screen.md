@@ -7,7 +7,6 @@
 
 ## Components
 
-- [`app.sidebar`](../../components/application/sidebar.component.md#app-sidebar)
 - [`mui.paper`](../../components/mui/paper.component.md#paper)
 - [`mui.dialog`](../../components/mui/dialog.component.md#dialog)
 - [`mui.button`](../../components/mui/button.component.md#button)
