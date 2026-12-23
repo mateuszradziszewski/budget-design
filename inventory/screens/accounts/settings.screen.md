@@ -14,6 +14,10 @@
 - [`mui.dialog`](../../components/mui/dialog.component.md#dialog)
 - [`mui.button`](../../components/mui/button.component.md#button)
 
+## Screenshots
+
+*Pending test data — requires at least one bank account in the database.*
+
 ## Interactions
 
 - Rename / change currency: inline form with dialog confirmation.

@@ -12,6 +12,10 @@
 - [`mui.dialog`](../../components/mui/dialog.component.md#dialog)
 - [`mui.button`](../../components/mui/button.component.md#button)
 
+## Screenshots
+
+*Pending test data — requires at least one wallet in the database.*
+
 ## Interactions
 
 - Remove wallet: destructive action requiring confirmation dialog.

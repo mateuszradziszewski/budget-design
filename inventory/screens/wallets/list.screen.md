@@ -12,6 +12,20 @@
 - [`mui.button`](../../components/mui/button.component.md#button)
 - [`mui.listItem`](../../components/mui/list-item.component.md#list-item)
 
+## Screenshots
+
+### Desktop (1440×900)
+
+![Wallets list - desktop](./list-desktop.png)
+
+### Tablet (834×1112)
+
+![Wallets list - tablet](./list-tablet.png)
+
+### Mobile (390×844)
+
+![Wallets list - mobile](./list-mobile.png)
+
 ## Interactions
 
 - Create wallet: [`flow.wallets.create`](../../flows/wallets/create.flow.md#create-wallet)

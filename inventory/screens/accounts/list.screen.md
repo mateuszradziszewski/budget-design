@@ -12,6 +12,20 @@
 - [`mui.button`](../../components/mui/button.component.md#button)
 - [`mui.listItem`](../../components/mui/list-item.component.md#list-item)
 
+## Screenshots
+
+### Desktop (1440×900)
+
+![Accounts list - desktop](./list-desktop.png)
+
+### Tablet (834×1112)
+
+![Accounts list - tablet](./list-tablet.png)
+
+### Mobile (390×844)
+
+![Accounts list - mobile](./list-mobile.png)
+
 ## Interactions
 
 - Create account: [`flow.accounts.create`](../../flows/accounts/create.flow.md#create-account)

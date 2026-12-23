@@ -18,6 +18,10 @@
 - [`mui.checkbox`](../../components/mui/checkbox.component.md#checkbox)
 - [`mui.button`](../../components/mui/button.component.md#button)
 
+## Screenshots
+
+*Pending test data — requires expense taxonomy data in the database.*
+
 ## Interactions
 
 - Create group: [`flow.expenseTaxonomy.createGroup`](../../flows/expense-taxonomy/create-group.flow.md#create-expense-category-group)

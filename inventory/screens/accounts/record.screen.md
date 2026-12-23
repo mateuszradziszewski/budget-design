@@ -13,6 +13,20 @@
 - [`mui.select`](../../components/mui/select.component.md#select)
 - [`mui.button`](../../components/mui/button.component.md#button)
 
+## Screenshots
+
+### Desktop (1440×900)
+
+![Accounts record - desktop](./record-desktop.png)
+
+### Tablet (834×1112)
+
+![Accounts record - tablet](./record-tablet.png)
+
+### Mobile (390×844)
+
+![Accounts record - mobile](./record-mobile.png)
+
 ## Interactions
 
 - Submit form: [`flow.accounts.create`](../../flows/accounts/create.flow.md#create-account)
