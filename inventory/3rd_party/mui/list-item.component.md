@@ -1,16 +1,26 @@
-# List Item
+﻿# List Item
 
-- ID: `mui.listItem`
-- Type: MUI
+- ID: `mui.component.listItem`
+- Source: MUI
 - Purpose: Row items for lists and selectable option lists.
-- Implementation: `@mui/material/ListItem` (with `ListItemButton`, `ListItemAvatar`, `ListItemText`)
-- Design System Reference: MUI standard `ListItem` (no application-specific theme override observed)
 
-## Application Usage
+## Penpot Reference
 
-Used in:
+- Frame: Not yet defined
+- Status: Not yet defined
+## Structure
 
-- Account list rows (`BankAccountListItemBox`) and wallet list rows (`WalletListItemBox`), paired with `ListItemButton`, `ListItemAvatar`, and `ListItemText`
-- Filter selector option lists (e.g., parameter, operator, and enum value selectors) using `List`, `ListItem`, and `ListItemButton`
+| Element | Description |
+|---|---|
+| List row | Row containing an avatar or icon, primary text, and a clickable region |
+| Option row | Selectable row used in filter option lists |
 
-The expense taxonomy hierarchy uses box-based sortable rows rather than `ListItem`. Sidebar navigation is rendered by Toolpad `DashboardLayout`.
+## Behavior
+
+- Account and wallet list rows are clickable and open the corresponding settings screen.
+- Filter selector option lists use rows to present selectable options.
+- Sidebar navigation is provided by the dashboard layout rather than these list rows.
+
+## Implementation
+
+- Source: `@mui/material/ListItem` (with `ListItemButton`, `ListItemAvatar`, `ListItemText`)

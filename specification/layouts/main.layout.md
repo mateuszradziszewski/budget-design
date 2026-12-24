@@ -1,4 +1,4 @@
-# Main Layout
+﻿# Main Layout
 
 - ID: `layout.main`
 - Status: Example template; replace with approved Penpot measurements.
@@ -36,5 +36,5 @@ The authenticated application shell comprising:
 
 ## Components
 
-- [`app.sidebar`](../../inventory/components/application/sidebar.component.md#app-sidebar)
-- [`app.appBar`](../../inventory/components/application/app-bar.component.md#app-appbar)
+- [`app.component.sidebar`](../../inventory/components/application/sidebar.component.md#app-sidebar)
+- [`app.component.appBar`](../../inventory/components/application/app-bar.component.md#app-appbar)

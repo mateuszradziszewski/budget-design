@@ -1,16 +1,25 @@
-# Paper
+﻿# Paper
 
-- ID: `mui.paper`
-- Type: MUI
+- ID: `mui.component.paper`
+- Source: MUI
 - Purpose: Surface container for cards, panels, and section content.
-- Implementation: `@mui/material/Paper`
-- Design System Reference: MUI standard `Paper` (no application-specific theme override observed)
 
-## Application Usage
+## Penpot Reference
 
-| Variant | Prop | Usage |
-|---|---|---|
-| Default | `Paper` | Settings sections (account and wallet), wallet record form sections, hierarchy and details panels |
-| Outlined | `variant="outlined"` | Taxonomy editor sections (General, Applicability, Danger Zone) |
+- Frame: Not yet defined
+- Status: Not yet defined
+## Structure
 
-No elevation customization was observed in the application code.
+| Type | Description |
+|---|---|
+| Default surface | Settings sections, wallet record form sections, hierarchy panel, and details panel |
+| Outlined surface | Taxonomy editor sections (General, Applicability, Danger Zone) |
+
+## Behavior
+
+- Groups related content into distinct surface sections.
+- No elevation customization was observed in the application.
+
+## Implementation
+
+- Source: `@mui/material/Paper`

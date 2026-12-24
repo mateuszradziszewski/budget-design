@@ -1,4 +1,4 @@
-# Master-Detail Layout
+﻿# Master-Detail Layout
 
 - ID: `layout.masterDetail`
 - Status: Example template; replace with approved Penpot measurements.
@@ -38,6 +38,6 @@ Used by: Expense Taxonomy list.
 
 ## Components
 
-- [`app.hierarchyPanel`](../../inventory/components/application/hierarchy-panel.component.md#app-hierarchypanel)
-- [`app.detailsPanel`](../../inventory/components/application/details-panel.component.md#app-detailspanel)
-- [`mui.paper`](../../inventory/components/mui/paper.component.md#paper)
+- [`app.component.hierarchyPanel`](../../inventory/components/application/hierarchy-panel.component.md#app-hierarchypanel)
+- [`app.component.detailsPanel`](../../inventory/components/application/details-panel.component.md#app-detailspanel)
+- [`mui.component.paper`](../../inventory/components/mui/paper.component.md#paper)

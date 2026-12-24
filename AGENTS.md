@@ -28,9 +28,9 @@ Examples:
 
 - `accounts.list`
 - `accounts.table`
-- `app.sidebar`
+- `app.component.sidebar`
 - `layout.main`
-- `flow.expenseTaxonomy.createGroup`
+- `app.flow.expenseTaxonomy.createGroup`
 
 Declare an ID exactly once, in its owning document. References link the ID itself to the owning document and its main heading, for example:
 

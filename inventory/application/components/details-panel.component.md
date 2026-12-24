@@ -1,13 +1,14 @@
-# Details Panel
+﻿# Details Panel
 
-- ID: `app.detailsPanel`
-- Type: Custom
-- Purpose: Displays the empty state or inline editor for the selected taxonomy node, or the form for creating a new group/category.
-- Built on: [`mui.paper`](../../3rd_party/mui/paper.component.md#paper), [`mui.textField`](../../3rd_party/mui/text-field.component.md#text-field), [`mui.button`](../../3rd_party/mui/button.component.md#button), [`mui.dialog`](../../3rd_party/mui/dialog.component.md#dialog)
+- ID: `app.component.detailsPanel`
+- Source: Custom
+- Purpose: Displays the empty state or inline editor for the selected taxonomy node, or the form for creating a new group or category.
+- Composed components: [`mui.component.paper`](../../3rd_party/mui/paper.component.md#paper), [`mui.component.textField`](../../3rd_party/mui/text-field.component.md#text-field), [`mui.component.button`](../../3rd_party/mui/button.component.md#button), [`mui.component.dialog`](../../3rd_party/mui/dialog.component.md#dialog), [`mui.component.typography`](../../3rd_party/mui/typography.component.md#typography)
 
-## Used By
+## Penpot Reference
 
-- [`expenseTaxonomy.list`](../../screens/expense-taxonomy/list.screen.md#expense-taxonomy-list)
+- Frame: Not yet defined
+- Status: Not yet defined
 
 ## Structure
 
@@ -16,7 +17,7 @@
 | Header | "Details" title |
 | Empty state | Message "Select a group or category to edit." |
 | Group editor | General form (Name, Description, Save) and Danger Zone (Delete Group or blocked-deletion warning) |
-| Category editor | General form (Name, Description, disabled Group field, Essential Cost of Living checkbox, Save), Applicability timeline view/editor, and Danger Zone (Delete Category) |
+| Category editor | General form (Name, Description, disabled Group field, Essential Cost of Living checkbox, Save), Applicability timeline view and editor, and Danger Zone (Delete Category) |
 | New node forms | "New Group" and "New Category" forms with Create and Cancel actions |
 | Unsaved changes dialog | Confirmation dialog titled "Unsaved Changes" with "Discard" and "Cancel" actions |
 
@@ -24,7 +25,7 @@
 
 - Editing is inline in the details panel; no modal editor dialogs are used for group or category editing.
 - Selecting another node while an editor has unsaved changes opens the unsaved changes dialog before switching.
-- Danger Zone shows a Delete Group button only when the group has no categories; otherwise it shows a warning alert.
+- The Danger Zone shows a delete action only when the group has no categories; otherwise it shows a warning message.
 
 ## Implementation
 

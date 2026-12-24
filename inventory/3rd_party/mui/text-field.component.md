@@ -1,18 +1,26 @@
-# Text Field
+﻿# Text Field
 
-- ID: `mui.textField`
-- Type: MUI
+- ID: `mui.component.textField`
+- Source: MUI
 - Purpose: Standard MUI text input used in forms and filter selectors.
-- Implementation: `@mui/material/TextField`
-- Design System Reference: MUI standard `TextField` (no application-specific theme override observed)
 
-## Application Usage
+## Penpot Reference
 
-Observed variants:
+- Frame: Not yet defined
+- Status: Not yet defined
+## Structure
 
-| Variant | Prop combination | Usage |
-|---|---|---|
-| Standard | `variant="standard"` with `fullWidth` | Account and wallet form fields (via `TextInput`/`IBANInput`), taxonomy group/category editor fields, and taxonomy creation forms |
-| Default | default variant with `fullWidth` and `size="small"` | Search/input fields in filter selectors |
+| Type | Description |
+|---|---|
+| Standard field | Full-width form field used for account, wallet, and taxonomy inputs |
+| Compact filter field | Small full-width input used as a search field in filter selectors |
+| Select-style field | Field presenting a disabled group selection in taxonomy forms |
 
-The taxonomy forms also use `TextField` with the `select` prop for the disabled Group selector. Invalid fields display error state and helper text through `TextInput` (`error`, `helperText`).
+## Behavior
+
+- Invalid fields show an error state and explanatory helper text below the input.
+- Account and wallet fields are arranged as single-column form rows.
+
+## Implementation
+
+- Source: `@mui/material/TextField`

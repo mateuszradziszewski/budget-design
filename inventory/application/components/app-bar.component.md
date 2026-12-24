@@ -1,13 +1,14 @@
-# App Bar
+﻿# App Bar
 
-- ID: `app.appBar`
-- Type: Custom
+- ID: `app.component.appBar`
+- Source: Custom
 - Purpose: Top application bar with the navigation toggle, application branding, and theme mode toggle.
-- Rendered by: Toolpad `DashboardLayout`
+- Composed components: [`toolpad.component.dashboardLayout`](../../3rd_party/toolpad/dashboard-layout.component.md#dashboard-layout), [`mui.component.appBar`](../../3rd_party/mui/app-bar.component.md#app-bar)
 
-## Used By
+## Penpot Reference
 
-- [`app.shell`](../../screens/shell/application.screen.md#application-shell)
+- Frame: Not yet defined
+- Status: Not yet defined
 
 ## Structure
 
@@ -20,8 +21,8 @@
 ## Behavior
 
 - Displayed across the top of the layout on every screen.
-- The branding title is configured in `application_shell.tsx` (`BRANDING.title = "budget-frontend"`).
+- The branding shows the application title.
 
 ## Implementation
 
-- Source: `budget-frontend/src/application/application_shell/application_shell.tsx` (branding), `layout.tsx` (Toolpad `DashboardLayout`)
+- Source: `budget-frontend/src/application/application_shell/application_shell.tsx` (branding), `layout.tsx` (rendered within the application layout)

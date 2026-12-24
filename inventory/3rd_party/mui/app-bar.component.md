@@ -1,15 +1,27 @@
-# App Bar
+﻿# App Bar
 
-- ID: `mui.appBar`
-- Type: MUI
+- ID: `mui.component.appBar`
+- Source: MUI
 - Purpose: Top application bar.
-- Implementation: `@mui/material/AppBar` (rendered indirectly by Toolpad `DashboardLayout`; not directly imported in application source)
-- Design System Reference: MUI standard `AppBar`
 
-## Application Usage
+## Penpot Reference
 
-| Variant | Prop | Usage |
-|---|---|---|
-| Standard | `@toolpad/core` DashboardLayout app bar | Main application header with navigation toggle, branding title, and theme mode toggle |
+- Frame: Not yet defined
+- Status: Not yet defined
+## Structure
 
-No direct `AppBar` usage or customization was found in the application source.
+| Element | Description |
+|---|---|
+| Navigation toggle | Menu button that opens or closes the navigation area |
+| Branding | Application logo and title |
+| Theme mode toggle | Icon button at the right edge for switching colour mode |
+
+## Behavior
+
+- Displayed across the top of the application on every screen.
+- Hosts the navigation toggle used to show or hide the sidebar navigation.
+
+## Implementation
+
+- Source: `@mui/material/AppBar`
+- Note: rendered indirectly by the dashboard layout; not imported directly in application source.

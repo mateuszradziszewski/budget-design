@@ -1,7 +1,7 @@
 # Edit Expense Taxonomy Node
 
-- ID: `flow.expenseTaxonomy.editNode`
-- Inventory: [`flow.expenseTaxonomy.editNode`](../../../inventory/flows/expense-taxonomy/edit-node.flow.md#edit-expense-taxonomy-node)
+- ID: `app.flow.expenseTaxonomy.editNode`
+- Inventory: [`app.flow.expenseTaxonomy.editNode`](../../../inventory/flows/expense-taxonomy/expense-taxonomy-edit-node.flow.md#edit-expense-taxonomy-node)
 
 ## Preconditions
 

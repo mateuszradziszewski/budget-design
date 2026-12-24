@@ -1,13 +1,14 @@
-# Sidebar
+﻿# Sidebar
 
-- ID: `app.sidebar`
-- Type: Custom
-- Purpose: Primary navigation sidebar listing functional areas (Main items: Dashboard; Settings: Bank Accounts, Wallets, Expense Taxonomy).
-- Built on: [`mui.drawer`](../../3rd_party/mui/drawer.component.md#drawer)
+- ID: `app.component.sidebar`
+- Source: Custom
+- Purpose: Primary navigation sidebar listing the Main items and Settings sections.
+- Composed components: [`toolpad.component.dashboardLayout`](../../3rd_party/toolpad/dashboard-layout.component.md#dashboard-layout), [`mui.component.drawer`](../../3rd_party/mui/drawer.component.md#drawer)
 
-## Used By
+## Penpot Reference
 
-- [`app.shell`](../../screens/shell/application.screen.md#application-shell)
+- Frame: Not yet defined
+- Status: Not yet defined
 
 ## Structure
 
@@ -20,11 +21,11 @@
 
 ## Behavior
 
-- Configured in `navigation.ts` and passed to Toolpad `ReactRouterAppProvider`; rendered by `DashboardLayout`.
+- Rendered by the application layout from the configured navigation sections.
 - Desktop: shown expanded alongside the content.
 - Tablet: shown as a collapsed icon-only rail; the app bar navigation toggle is available.
-- Mobile: hidden by default; the app bar navigation toggle opens the navigation drawer as an overlay.
-- Active items are matched against route patterns configured for Bank Accounts and Wallets (including nested `:id` routes).
+- Mobile: hidden by default; the app bar navigation toggle opens the navigation as an overlay.
+- The active item follows the current functional area, including nested detail screens such as an account or wallet settings screen.
 
 ## Implementation
 

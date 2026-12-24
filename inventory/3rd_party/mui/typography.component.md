@@ -1,20 +1,32 @@
-# Typography
+﻿# Typography
 
-- ID: `mui.typography`
-- Type: MUI
-- Purpose: Text rendering with semantic variants.
-- Implementation: `@mui/material/Typography`
-- Design System Reference: MUI standard `Typography` (no application-specific theme override observed)
+- ID: `mui.component.typography`
+- Source: MUI
+- Purpose: Text rendering with semantic heading and body levels.
 
-## Application Usage
+## Penpot Reference
 
-| Variant | Prop | Usage |
-|---|---|---|
-| h4 | `variant="h4"` | Account and wallet settings page headings, loading/error headings |
-| h5 | `variant="h5"` | Screen headings (Expense Taxonomy, New bank account, New wallet) |
-| h6 | `variant="h6"` | Section headings, panel headings ("Hierarchy", "Details"), account/wallet name in settings header, empty-state titles |
-| subtitle1 | `variant="subtitle1"` | Taxonomy editor section headings (General, Applicability, Danger Zone, New Group, New Category) |
-| subtitle2 | `variant="subtitle2"` | Timeline labels and filter selector labels |
-| body1 | `variant="body1"` | Body text, loading messages, current status line |
-| body2 | `variant="body2"` | Secondary text, empty-state messages, hierarchy node text |
-| caption | `variant="caption"` | Category node labels in the taxonomy hierarchy |
+- Frame: Not yet defined
+- Status: Not yet defined
+## Structure
+
+Observed text levels and their uses:
+
+| Level | Usage |
+|---|---|
+| Largest heading | Account and wallet settings page headings; loading and error headings |
+| Screen heading | Screen titles such as Expense Taxonomy, New bank account, and New wallet |
+| Section heading | Section and panel headings ("Hierarchy", "Details"), the account/wallet name in the settings header, and empty-state titles |
+| Section subheading | Taxonomy editor section headings (General, Applicability, Danger Zone, New Group, New Category) |
+| Label heading | Timeline labels and filter selector labels |
+| Body text | Body copy, loading messages, and the current status line |
+| Secondary body text | Helper messages, empty-state messages, and hierarchy node text |
+| Caption | Category node labels in the taxonomy hierarchy |
+
+## Behavior
+
+- Presents text at consistent semantic levels so headings and body copy are distinguishable.
+
+## Implementation
+
+- Source: `@mui/material/Typography`

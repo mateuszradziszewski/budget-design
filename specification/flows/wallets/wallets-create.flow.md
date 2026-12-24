@@ -1,7 +1,7 @@
-# Create Account
+# Create Wallet
 
-- ID: `flow.accounts.create`
-- Inventory: [`flow.accounts.create`](../../../inventory/flows/accounts/create.flow.md#create-account)
+- ID: `app.flow.wallets.create`
+- Inventory: [`app.flow.wallets.create`](../../../inventory/flows/wallets/wallets-create.flow.md#create-wallet)
 
 ## Preconditions
 
@@ -9,7 +9,7 @@ Document approved preconditions.
 
 ## Main Flow
 
-1. Describe the approved user action to initiate account creation.
+1. Describe the approved user action to initiate wallet creation.
 2. Describe the expected form presentation.
 3. Describe validation and submission behavior.
 4. Describe the approved success outcome.

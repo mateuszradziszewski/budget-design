@@ -1,8 +1,8 @@
-# Create Wallet
+﻿# Create Wallet
 
-- ID: `flow.wallets.create`
+- ID: `app.flow.wallets.create`
 - Purpose: User creates a new wallet.
-- Entry Point: [`wallets.list`](../../screens/wallets/list.screen.md#wallets-list)
+- Entry Point: [`app.screen.wallets.list`](../../screens/wallets/wallets-list.screen.md#wallets-list)
 
 ## Preconditions
 
@@ -11,11 +11,17 @@
 ## Main Flow
 
 1. User clicks "Add new" in the list header or "Add new wallet" in the empty state.
-2. Application navigates to `/wallets/record`, showing the "New wallet" form.
+2. Application navigates to the new wallet form.
 3. User enters a Name, selects a Currency, and configures the Usage timeline.
 4. Validation runs on blur and on submit; Save is disabled while the form is not dirty or has validation errors.
-5. User clicks Save; the application sends the `CREATE_WALLET` command.
-6. On success, a snackbar shows "Wallet created", the form resets, and the application navigates to `/wallets`.
+5. User clicks Save.
+6. On success, a snackbar shows "Wallet created", the form resets, and the application navigates to the wallets list.
+
+## Data Values
+
+- **Name**: Cash Wallet
+- **Currency**: PLN
+- **Usage timeline**: one interval, start 2025-01-01, no end date (open-ended)
 
 ## Alternative Paths
 
@@ -37,6 +43,6 @@ A snackbar shows "Could not create wallet"; the user remains on the form.
 
 ## Related Components
 
-- [`mui.textField`](../../../3rd_party/mui/text-field.component.md#text-field)
-- [`mui.select`](../../../3rd_party/mui/select.component.md#select)
-- [`mui.button`](../../../3rd_party/mui/button.component.md#button)
+- [`mui.component.textField`](../../../3rd_party/mui/text-field.component.md#text-field)
+- [`mui.component.select`](../../../3rd_party/mui/select.component.md#select)
+- [`mui.component.button`](../../../3rd_party/mui/button.component.md#button)

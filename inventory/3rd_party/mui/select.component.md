@@ -1,16 +1,26 @@
-# Select
+﻿# Select
 
-- ID: `mui.select`
-- Type: MUI
+- ID: `mui.component.select`
+- Source: MUI
 - Purpose: Dropdown selection control.
-- Implementation: `@mui/material/Select`
-- Design System Reference: MUI standard `Select` (no application-specific theme override observed)
 
-## Application Usage
+## Penpot Reference
 
-Used through feature/framework input wrappers:
+- Frame: Not yet defined
+- Status: Not yet defined
+## Structure
 
-- `CurrencyInput` (framework) for account currency selection on the account record and settings screens
-- `WalletCurrencyInput` (wallet management) for wallet currency selection on the wallet record and settings screens; options are fetched from `/api/wallet-currency`, and currencies already associated with another wallet are disabled and labelled "(already taken)"
+| Element | Description |
+|---|---|
+| Label | Field label identifying the selection |
+| Options | List of selectable values |
+| Helper text | Supplementary guidance shown below the field |
 
-Both wrappers render `FormControl`, `InputLabel`, `Select`, `MenuItem`, and `FormHelperText`, and use `variant="standard"` from the account/wallet forms.
+## Behavior
+
+- Provides currency selection on the account and wallet record and settings screens, displayed as a standard-style field.
+- Wallet currency options already associated with another wallet are disabled and labelled "(already taken)".
+
+## Implementation
+
+- Source: `@mui/material/Select`

@@ -1,7 +1,7 @@
 # Create Expense Category
 
-- ID: `flow.expenseTaxonomy.createCategory`
-- Inventory: [`flow.expenseTaxonomy.createCategory`](../../../inventory/flows/expense-taxonomy/create-category.flow.md#create-expense-category)
+- ID: `app.flow.expenseTaxonomy.createCategory`
+- Inventory: [`app.flow.expenseTaxonomy.createCategory`](../../../inventory/flows/expense-taxonomy/expense-taxonomy-create-category.flow.md#create-expense-category)
 
 ## Preconditions
 

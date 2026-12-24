@@ -1,8 +1,8 @@
-# Create Account
+﻿# Create Account
 
-- ID: `flow.accounts.create`
+- ID: `app.flow.accounts.create`
 - Purpose: User creates a new bank account.
-- Entry Point: [`accounts.list`](../../screens/accounts/list.screen.md#accounts-list)
+- Entry Point: [`app.screen.accounts.list`](../../screens/accounts/accounts-list.screen.md#accounts-list)
 
 ## Preconditions
 
@@ -11,11 +11,19 @@
 ## Main Flow
 
 1. User clicks "Add new" in the list header or "Add new bank account" in the empty state.
-2. Application navigates to `/bank-accounts/record`, showing the "New bank account" form.
+2. Application navigates to the new bank account form.
 3. User enters Account number (IBAN), Name, Description, Currency, and Opened at.
 4. Validation runs on blur and on submit; Save is disabled while the form is not dirty or has validation errors.
-5. User clicks Save; the application sends the `OPEN_BANK_ACCOUNT` command.
-6. On success, a snackbar shows "Bank account created", the form resets, and the application navigates to `/bank-accounts`.
+5. User clicks Save.
+6. On success, a snackbar shows "Bank account created", the form resets, and the application navigates to the accounts list.
+
+## Data Values
+
+- **Account number**: PL61 1090 1014 0000 0712 1981 2874
+- **Name**: Personal Checking
+- **Description**: Everyday spending account
+- **Currency**: PLN
+- **Opened at**: 2025-01-15
 
 ## Alternative Paths
 
@@ -33,6 +41,6 @@ A snackbar shows "Could not create bank account"; the user remains on the form.
 
 ## Related Components
 
-- [`mui.textField`](../../../3rd_party/mui/text-field.component.md#text-field)
-- [`mui.select`](../../../3rd_party/mui/select.component.md#select)
-- [`mui.button`](../../../3rd_party/mui/button.component.md#button)
+- [`mui.component.textField`](../../../3rd_party/mui/text-field.component.md#text-field)
+- [`mui.component.select`](../../../3rd_party/mui/select.component.md#select)
+- [`mui.component.button`](../../../3rd_party/mui/button.component.md#button)

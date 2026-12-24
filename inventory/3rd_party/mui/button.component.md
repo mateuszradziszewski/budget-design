@@ -1,21 +1,31 @@
-# Button
+﻿# Button
 
-- ID: `mui.button`
-- Type: MUI
+- ID: `mui.component.button`
+- Source: MUI
 - Purpose: Standard MUI button used by the application.
-- Implementation: `@mui/material/Button`
-- Design System Reference: MUI standard `Button` (no application-specific theme override observed)
 
-## Application Usage
+## Penpot Reference
 
-Observed variants and usage:
+- Frame: Not yet defined
+- Status: Not yet defined
+## Structure
 
-| Variant | Prop combination | Usage |
-|---|---|---|
-| Contained primary | `variant="contained"` | Form submit/save buttons (`FormSubmitButton`), Change currency, Change timeline, Close account, Reopen account, Create (taxonomy forms) |
-| Contained error | `variant="contained" color="error"` | Confirmation dialog confirm button, Remove Wallet |
-| Outlined | `variant="outlined"` | Cancel actions in taxonomy creation forms, Edit Timeline |
-| Outlined error | `variant="outlined" color="error" size="small"` | Delete Group, Delete Category |
-| Text | default variant, `size="small"` | Add new (lists), Add Group, Add Category, Add Interval |
+Observed button presentations:
 
-`FormSubmitButton` (shared wrapper) sets `type="submit"`, `variant="contained"`, a Save icon, `loading={isSubmitting}`, and `disabled` when validation errors exist or the form is not dirty.
+| Type | Description |
+|---|---|
+| Filled primary | Form submit and save actions, Change currency, Change timeline, Close account, Reopen account, Create (taxonomy forms) |
+| Filled destructive | Confirmation dialog confirm action and Remove Wallet |
+| Outlined | Cancel actions in taxonomy creation forms and Edit Timeline |
+| Outlined destructive | Delete Group and Delete Category |
+| Text | Inline add actions such as Add new, Add Group, Add Category, and Add Interval |
+
+## Behavior
+
+- Submit actions show a loading indicator while the action is in progress.
+- Form submit actions are disabled while the form is unchanged or contains validation errors.
+- Destructive actions use an error-coloured appearance, and confirmation dialogs pair an error-coloured confirm action with a default cancel action.
+
+## Implementation
+
+- Source: `@mui/material/Button`

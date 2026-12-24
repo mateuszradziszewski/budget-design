@@ -1,7 +1,7 @@
 # Delete Expense Taxonomy Node
 
-- ID: `flow.expenseTaxonomy.deleteNode`
-- Inventory: [`flow.expenseTaxonomy.deleteNode`](../../../inventory/flows/expense-taxonomy/delete-node.flow.md#delete-expense-taxonomy-node)
+- ID: `app.flow.expenseTaxonomy.deleteNode`
+- Inventory: [`app.flow.expenseTaxonomy.deleteNode`](../../../inventory/flows/expense-taxonomy/expense-taxonomy-delete-node.flow.md#delete-expense-taxonomy-node)
 
 ## Preconditions
 

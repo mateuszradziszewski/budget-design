@@ -1,19 +1,21 @@
-# Main Layout
+﻿# Main Layout
 
-- ID: `layout.main`
-- Purpose: Application shell built on Toolpad `DashboardLayout` and `PageContainer` — responsive sidebar navigation, top app bar, and a content outlet shared by all feature screens.
+- ID: `app.layout.main`
+- Purpose: Application shell providing responsive sidebar navigation, a top app bar, and a shared content outlet used by all feature screens.
+- Composed components: [`toolpad.component.dashboardLayout`](../../3rd_party/toolpad/dashboard-layout.component.md#dashboard-layout)
 
 ## Structure
 
 - **App bar**: top bar with navigation toggle, application branding, and theme mode toggle.
-  - [`app.appBar`](../components/application/app-bar.component.md#app-bar)
-- **Sidebar**: navigation drawer — expanded on desktop, collapsed icon rail on tablet, and hidden/overlay navigation on mobile.
-  - [`app.sidebar`](../components/application/sidebar.component.md#sidebar)
-- **Content outlet**: renders the active feature screen inside the Toolpad `PageContainer`, which shows the section breadcrumb and page container heading.
+  - [`app.component.appBar`](../components/app-bar.component.md#app-bar)
+- **Sidebar**: navigation drawer — expanded on desktop, collapsed icon rail on tablet, and hidden or overlay navigation on mobile.
+  - [`app.component.sidebar`](../components/sidebar.component.md#sidebar)
+- **Content outlet**: renders the active feature screen inside a content container that shows the section breadcrumb and page heading.
+  - [`toolpad.component.pageContainer`](../../3rd_party/toolpad/page-container.component.md#page-container)
 
 ## Navigation
 
-Two sections configured in `navigation.ts`:
+Navigation is organised into two sections:
 
 | Section | Item | Icon |
 |---|---|---|

@@ -184,8 +184,8 @@ Document approved interaction behavior, including success, validation, cancellat
 ```markdown
 # Flow Name
 
-- ID: `flow.domain.action`
-- Inventory: [`flow.domain.action`](../../../inventory/flows/path/file.flow.md#heading)
+- ID: `app.flow.domain.action`
+- Inventory: [`app.flow.domain.action`](../../../inventory/flows/path/area-flow.flow.md#heading)
 
 ## Preconditions
 

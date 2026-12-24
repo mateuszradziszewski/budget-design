@@ -1,16 +1,25 @@
-# Chip
+﻿# Chip
 
-- ID: `mui.chip`
-- Type: MUI
+- ID: `mui.component.chip`
+- Source: MUI
 - Purpose: Compact label for status indicators and metadata.
-- Implementation: `@mui/material/Chip`
-- Design System Reference: MUI standard `Chip` (no application-specific theme override observed)
 
-## Application Usage
+## Penpot Reference
 
-| Variant | Prop combination | Usage |
-|---|---|---|
-| Status chip | default `size="small"` | `BankAccountStatusChip` ("Open" success / "Closed" default) in account list rows and account settings header; `WalletStatusChip` ("In use" success / "Not in use" default) in wallet list rows and wallet settings header |
-| Filter chip | `variant="outlined"` / default | Active list filters (`FilterChip`, `ParameterFilterChip`, `ParameterFilterSelectorBox`) |
+- Frame: Not yet defined
+- Status: Not yet defined
+## Structure
 
-The expense taxonomy "Essential Cost of Living" indicator is rendered as a star icon, not a Chip.
+| Type | Description |
+|---|---|
+| Status chip | Small label showing open/closed for accounts ("Open" success, "Closed" default) and in use/not in use for wallets ("In use" success, "Not in use" default) |
+| Filter chip | Compact label representing an active list filter, shown in an outlined or default style |
+
+## Behavior
+
+- Status chips appear in account and wallet list rows and in the corresponding settings headers.
+- Filter chips represent filters currently applied to a list.
+
+## Implementation
+
+- Source: `@mui/material/Chip`

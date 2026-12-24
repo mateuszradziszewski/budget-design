@@ -1,4 +1,4 @@
-# Inventory Documentation Instructions
+﻿# Inventory Documentation Instructions
 
 ## Purpose
 
@@ -9,20 +9,29 @@
 ```text
 inventory/
 ├── AGENTS.md
-├── navigation.md
-├── layouts/
-│   └── <layout>.layout.md
-├── screens/
-│   ├── _index.md
-│   └── <area>/<screen>.screen.md
-├── components/
-│   ├── _index.md
-│   ├── application/
-│   └── mui/
-└── flows/
-    ├── _index.md
-    └── <area>/<flow>.flow.md
+├── application/
+│   ├── navigation.md
+│   ├── layouts/
+│   │   └── <layout>.layout.md
+│   ├── screens/
+│   │   ├── _index.md
+│   │   └── <area>/<screen>.screen.md
+│   ├── components/
+│   │   ├── _index.md
+│   │   └── <component>.component.md
+│   └── flows/
+│       ├── _index.md
+│       └── <area>/<flow>.flow.md
+└── 3rd_party/
+    ├── mui/
+    │   ├── _index.md
+    │   └── <component>.component.md
+    └── toolpad/
+        └── _index.md
 ```
+
+- `application/` — Custom application screens, components, layouts, flows, and navigation.
+- `3rd_party/` — Third-party component documentation (MUI, Toolpad), organized by library.
 
 ## General conventions
 
@@ -33,10 +42,11 @@ inventory/
 - Describe only behavior confirmed by source inspection or runtime observation.
 - Do not document detailed visual measurements, colors, typography, or spacing here; those belong in `specification/`.
 - Create and maintain `_index.md` catalogues when documents are added, removed, or renamed.
+- Do not include implementation details such as URLs, API endpoints, command types, database references, React component names, hook names, or file paths. Describe behavior, not implementation.
 
 ## Navigation
 
-`navigation.md` documents:
+`application/navigation.md` documents:
 1. Overview.
 2. Primary navigation.
 3. Secondary navigation.
@@ -58,10 +68,10 @@ Brief description of the navigation model.
 
 ### Sidebar
 
-- Component: [`app.sidebar`](./components/application/sidebar.component.md#app-sidebar)
+- Component: [`app.component.sidebar`](./components/sidebar.component.md#sidebar)
 - Purpose: Primary application navigation.
 - Items:
-  - Accounts → [`accounts.list`](./screens/accounts/list.screen.md#accounts-list)
+  - Accounts → [`app.screen.accounts.list`](./screens/accounts/accounts-list.screen.md#accounts-list)
 
 ## Secondary Navigation
 
@@ -93,7 +103,7 @@ Document reusable application shells and content layouts observed in the impleme
 Describe the regions and their roles.
 
 - **Region name**: description.
-  - [`component.id`](../components/path/file.component.md#heading)
+  - [`component.id`](../components/file.component.md#heading)
 ```
 
 ## Screens
@@ -105,18 +115,18 @@ Create one Markdown file per full-page screen. Dialogs, drawers, and transient s
 ```markdown
 # Screen Name
 
-- ID: `domain.screen`
+- ID: `app.screen.area.feature`
 - Purpose: Brief description.
-- Layout: [`layout.name`](../layouts/name.layout.md#layout-name)
+- Layout: [`layout.name`](../../layouts/name.layout.md#layout-name)
 - States: Default, Empty, Loading, Error
 
 ## Components
 
-- [`component.id`](../../components/path/file.component.md#heading)
+- [`component.id`](../../../3rd_party/mui/file.component.md#heading)
 
 ## Interactions
 
-- Action: [`flow.id`](../../flows/path/file.flow.md#heading)
+- Action: [`app.flow.id`](../../flows/path/area-flow.flow.md#heading)
 
 ## Implementation
 
@@ -129,11 +139,15 @@ Include only applicable sections.
 
 ## Components
 
-Document UX-relevant components:
+### Application components (`application/components/`)
+
+Document UX-relevant custom application components:
 - Shared application components.
 - Domain-specific composite components.
-- Standard MUI components used by the application.
-- Customized MUI components and application-specific variants.
+
+### Third-party components (`3rd_party/<library>/`)
+
+Document third-party components used by the application. Each third-party component gets its own file so that it can be linked consistently and carry a Penpot frame reference.
 
 Do not document hooks, API clients, utilities, or other purely technical modules.
 
@@ -143,13 +157,14 @@ Do not document hooks, API clients, utilities, or other purely technical modules
 # Component Name
 
 - ID: `component.id`
-- Type: Custom / MUI
+- Source: Custom / MUI / Toolpad / ...
 - Purpose: Brief description.
-- Built on: [`base.component`](../path/file.component.md#heading)
+- Composed components: [`base.component`](../../path/file.component.md#heading)
 
-## Used By
+## Penpot Reference
 
-- [`screen.id`](../../screens/path/file.screen.md#heading)
+- Frame: `path/to/frame`
+- Status: Not yet defined
 
 ## Structure
 
@@ -166,7 +181,7 @@ Describe observable behavior and supported interactions.
 
 Include only applicable sections.
 
-For MUI component documents, record the implementation package and the corresponding imported design-system reference. Do not claim a customization where none exists.
+For third-party component documents, record the implementation package and the corresponding imported design-system reference. The Penpot Reference section links to the corresponding Penpot frame when available; mark as "Not yet defined" when no frame exists yet.
 
 ## Flows
 
@@ -177,9 +192,9 @@ Create one document per significant user journey. Document the successful path a
 ```markdown
 # Flow Name
 
-- ID: `flow.domain.action`
+- ID: `app.flow.domain.action`
 - Purpose: Brief description.
-- Entry Point: [`screen.id`](../../screens/path/file.screen.md#heading)
+- Entry Point: [`app.screen.id`](../../screens/area/area-feature.screen.md#heading)
 
 ## Preconditions
 
@@ -191,6 +206,16 @@ Create one document per significant user journey. Document the successful path a
 2. Application responds.
 3. User provides input.
 4. Application completes the operation.
+
+## Data Values
+
+For steps that require user input or display data, specify the exact test values:
+
+- **Step: Fill account name** → "Personal Checking"
+- **Step: Set initial balance** → 2500
+- **Step: Select currency** → PLN
+
+These values should be reproducible for testing and verification. Extract from E2E test factories when available.
 
 ## Alternative Paths
 
@@ -208,12 +233,43 @@ Describe the user-visible failure behavior.
 
 ## Related Components
 
-- [`component.id`](../../components/path/file.component.md#heading)
+- [`component.id`](../../../3rd_party/mui/file.component.md#heading)
 ```
 
 ## Indexes
 
 `_index.md` files are catalogues grouped by functional area. Keep them synchronized with the individual documents.
+
+- `application/screens/_index.md` — Screen catalogue
+- `application/components/_index.md` — Application component catalogue
+- `application/flows/_index.md` — Flow catalogue
+- `3rd_party/mui/_index.md` — MUI component catalogue
+
+## Verification
+
+When completing inventory work, verify the following before reporting completion:
+
+### Structural integrity
+
+- All cross-references resolve (screen → flow → component links point to existing files).
+- All referenced screenshots exist and match their viewport.
+- Index files are up to date with actual documents.
+
+### Component definition completeness
+
+- Every referenced component has a file (in `application/components/` or `3rd_party/<library>/`).
+- Third-party component files include a Penpot Reference section.
+
+### No implementation details
+
+- No URLs, API endpoints, command types, or database references appear in inventory files.
+- No React component names, hook names, or source file paths in behavioral descriptions.
+- The `Implementation` section may record source paths for traceability, but the body text describes behavior only.
+
+### Flow completeness
+
+- Every flow has a "Data Values" section for steps requiring input.
+- Data values are specific and reproducible.
 
 ## Autonomy
 
