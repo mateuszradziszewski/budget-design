@@ -6,8 +6,9 @@
 
 ## Penpot Reference
 
-- Frame: Not yet defined
-- Status: Not yet defined
+- Frame: `dashboardLayout-desktop`, `dashboardLayout-tablet`, `dashboardLayout-mobile` (on "Page 1" of "Toolpad" file)
+- Status: Draft — reverse-engineered from implementation screenshots
+- Export: `budget-design/exports/proposed/toolpad.component.dashboardLayout/dashboardLayout-{desktop,tablet,mobile}.png`
 ## Structure
 
 | Element | Description |
