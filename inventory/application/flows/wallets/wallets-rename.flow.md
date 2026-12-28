@@ -1,4 +1,4 @@
-﻿# Rename Wallet
+# Rename Wallet
 
 - ID: `app.flow.wallets.rename`
 - Purpose: User updates the name of an existing wallet.
@@ -17,9 +17,9 @@
 5. User clicks Save.
 6. On success, the form resets to the submitted value and a snackbar shows "Wallet name corrected"; the displayed wallet details update.
 
-## Data Values
+## Form Input Values
 
-- **Name** (original → updated): "Daily Expenses" → "Personal Spending"
+- **Name**: "Personal Spending"
 
 ## Alternative Paths
 
@@ -41,5 +41,5 @@ The form has no Cancel button. Leaving the screen discards unsaved edits.
 
 ## Related Components
 
-- [`mui.component.textField`](../../../3rd_party/mui/text-field.component.md#text-field)
+- [`mui.component.text-field`](../../../3rd_party/mui/text-field.component.md#text-field)
 - [`mui.component.button`](../../../3rd_party/mui/button.component.md#button)

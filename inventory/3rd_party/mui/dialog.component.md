@@ -1,4 +1,4 @@
-﻿# Dialog
+# Dialog
 
 - ID: `mui.component.dialog`
 - Source: MUI
@@ -6,8 +6,8 @@
 
 ## Penpot Reference
 
-- Frame: Not yet defined
-- Status: Not yet defined
+Penpot reference file: [penpot.mui.dialog](../../../penpot/budget-material-ui-components/dialog.penpot.md#dialog)
+
 ## Structure
 
 | Element | Description |
@@ -23,8 +23,3 @@
 - Prompts appear for bank account closure and reopening, wallet currency and usage timeline changes, wallet removal, and discarding unsaved taxonomy changes.
 - Dismissing or cancelling the dialog closes it without applying the change.
 - Confirming closes the dialog and applies the action.
-
-## Implementation
-
-- Source: `@mui/material/Dialog`
-- Note: used through the shared confirmation dialog component (`Dialog`, `DialogTitle`, `DialogContent`, `DialogContentText`, `DialogActions`).

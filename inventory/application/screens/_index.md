@@ -11,4 +11,4 @@ Catalogue full-page screens by functional area.
 | Wallets | Wallets list | [`app.screen.wallets.list`](./wallets/wallets-list.screen.md#wallets-list) | [`app.layout.main`](../layouts/main.layout.md#main-layout) |
 | Wallets | Wallet settings | [`app.screen.wallets.settings`](./wallets/wallets-settings.screen.md#wallets-settings) | [`app.layout.main`](../layouts/main.layout.md#main-layout) |
 | Wallets | Wallet record | [`app.screen.wallets.record`](./wallets/wallets-record.screen.md#wallets-record) | [`app.layout.main`](../layouts/main.layout.md#main-layout) |
-| Expense Taxonomy | Expense Taxonomy list | [`app.screen.expenseTaxonomy.list`](./expense-taxonomy/expenseTaxonomy-list.screen.md#expense-taxonomy-list) | [`app.layout.main`](../layouts/main.layout.md#main-layout) |
+| Expense Taxonomy | Expense Taxonomy list | [`app.screen.expense-taxonomy.list`](./expense-taxonomy/expenseTaxonomy-list.screen.md#expense-taxonomy-list) | [`app.layout.main`](../layouts/main.layout.md#main-layout) |

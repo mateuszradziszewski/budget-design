@@ -1,4 +1,4 @@
-﻿# Typography
+# Typography
 
 - ID: `mui.component.typography`
 - Source: MUI
@@ -6,8 +6,8 @@
 
 ## Penpot Reference
 
-- Frame: Not yet defined
-- Status: Not yet defined
+Penpot reference file: [penpot.mui.typography](../../../penpot/budget-material-ui-components/typography.penpot.md#typography)
+
 ## Structure
 
 Observed text levels and their uses:
@@ -26,7 +26,3 @@ Observed text levels and their uses:
 ## Behavior
 
 - Presents text at consistent semantic levels so headings and body copy are distinguishable.
-
-## Implementation
-
-- Source: `@mui/material/Typography`

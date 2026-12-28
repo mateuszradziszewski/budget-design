@@ -1,4 +1,4 @@
-﻿# Chip
+# Chip
 
 - ID: `mui.component.chip`
 - Source: MUI
@@ -6,8 +6,8 @@
 
 ## Penpot Reference
 
-- Frame: Not yet defined
-- Status: Not yet defined
+Penpot reference file: [penpot.mui.chip](../../../penpot/budget-material-ui-components/chip.penpot.md#chip)
+
 ## Structure
 
 | Type | Description |
@@ -18,8 +18,4 @@
 ## Behavior
 
 - Status chips appear in account and wallet list rows and in the corresponding settings headers.
-- Filter chips represent filters currently applied to a list.
-
-## Implementation
-
-- Source: `@mui/material/Chip`
+- Filter chips represent filters currently applied to a list or the filter currently being built; filter chip behavior is documented in [`app.component.filter-selector`](../../application/components/filter-selector.component.md#filter-selector).

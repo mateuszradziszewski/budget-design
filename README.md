@@ -9,6 +9,7 @@ This repository documents the existing Budget application, maintains its approve
 | `inventory/` | Describes what currently exists in the application. |
 | `specification/` | Describes only the approved UX design. |
 | `verification/` | Defines and runs checks against the approved design. |
+| `tools/` | Independent helper tools for maintaining design artifacts, including `inventory-capture` for refreshing seeded inventory screenshots. |
 
 ## Working principles
 

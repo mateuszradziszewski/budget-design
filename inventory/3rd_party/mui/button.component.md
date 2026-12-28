@@ -1,4 +1,4 @@
-﻿# Button
+# Button
 
 - ID: `mui.component.button`
 - Source: MUI
@@ -6,8 +6,8 @@
 
 ## Penpot Reference
 
-- Frame: Not yet defined
-- Status: Not yet defined
+Penpot reference file: [penpot.mui.button](../../../penpot/budget-material-ui-components/button.penpot.md#button)
+
 ## Structure
 
 Observed button presentations:
@@ -25,7 +25,3 @@ Observed button presentations:
 - Submit actions show a loading indicator while the action is in progress.
 - Form submit actions are disabled while the form is unchanged or contains validation errors.
 - Destructive actions use an error-coloured appearance, and confirmation dialogs pair an error-coloured confirm action with a default cancel action.
-
-## Implementation
-
-- Source: `@mui/material/Button`

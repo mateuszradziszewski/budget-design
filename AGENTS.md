@@ -9,6 +9,32 @@ This repository contains documentation and tooling for understanding the existin
 - `inventory/`: observed current application state.
 - `specification/`: approved UX design and behavior.
 - `verification/`: verification methodology, tooling, and local reports.
+- `penpot/`: Penpot file, page, and frame documentation.
+- `tools/`: independent helper tools for maintaining design artifacts. In particular, `tools/inventory-capture/` seeds realistic data into a running local stack and refreshes the 138 inventory screenshots (46 states across 3 viewports); see its `README.md` before running it.
+
+## Standard viewport dimensions
+
+All Penpot component pages use the same standard viewport dimensions, derived from MUI's default breakpoints. Do not record per-frame dimensions in any document.
+
+| Breakpoint | Width | Viewport name |
+|---|---|---|
+| xs | 0 (mobile, no fixed minimum) | mobile |
+| sm | 600 | tablet |
+| md | 900 | desktop |
+| lg | 1200 | desktop |
+| xl | 1536 | desktop |
+
+### Viewport names
+
+Throughout the project, three viewport names are used as shorthand for breakpoint ranges:
+
+- **mobile** — breakpoint `xs` (0–599px). The smallest viewport. Navigation is provided as an overlay opened from the app bar toggle; no persistent sidebar.
+- **tablet** — breakpoint `sm` (600–899px). A medium-width viewport. The navigation sidebar collapses to an icon-only rail.
+- **desktop** — breakpoints `md`, `lg`, and `xl` (≥900px). The largest viewports. The navigation sidebar is fully expanded.
+
+Penpot page files, specification screen files, layout specifications, and inventory component documents use these three viewport names (e.g., `dashboardLayout-desktop`, `bank-accounts-list-mobile`, `--viewport desktop` in verification commands) to refer to designs and behavior at the corresponding breakpoint ranges.
+
+Representative frame widths used in existing Penpot designs: 390 (mobile), 834 (tablet), 1440 (desktop). These fall within their respective breakpoint ranges but are not themselves breakpoints.
 
 ## Cross-directory rules
 
@@ -24,13 +50,15 @@ This repository contains documentation and tooling for understanding the existin
 
 Use stable IDs independent of URL routes, React component names, source filenames, and Penpot-generated object IDs.
 
+All IDs must use lowercase kebab-case segments separated by dots (for example `app.flow.expense-taxonomy.create-group`, `layout.master-detail`, `mui.component.text-field`). Do not use uppercase letters, underscores, spaces, or other casing styles in IDs.
+
 Examples:
 
 - `accounts.list`
 - `accounts.table`
 - `app.component.sidebar`
 - `layout.main`
-- `app.flow.expenseTaxonomy.createGroup`
+- `app.flow.expense-taxonomy.create-group`
 
 Declare an ID exactly once, in its owning document. References link the ID itself to the owning document and its main heading, for example:
 
@@ -40,7 +68,7 @@ Use relative Markdown links and standard heading anchors. Do not use HTML anchor
 
 ## Naming and authoring
 
-- Use lowercase kebab-case filenames.
+- Use lowercase kebab-case filenames and IDs.
 - The filename corresponds to the final segment of the stable ID.
 - Use concise Markdown, descriptive headings, and tables where they improve clarity.
 - Do not invent application behavior, design decisions, Penpot IDs, measurements, or tokens.

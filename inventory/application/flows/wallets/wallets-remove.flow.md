@@ -16,9 +16,9 @@
 3. User clicks "Remove"; the dialog closes.
 4. On success, a snackbar shows "Wallet removed", the wallet disappears from the wallet list, and the application navigates to the wallets list.
 
-## Data Values
+## Form Input Values
 
-No user input is required — the action is a single confirmation. The dialog message includes the wallet name.
+None.
 
 ## Alternative Paths
 

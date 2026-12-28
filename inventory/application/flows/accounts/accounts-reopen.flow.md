@@ -17,9 +17,9 @@
 4. User clicks "Confirm"; the dialog closes.
 5. On success, a snackbar shows "Bank account reopened successfully"; the status returns to "Open" and the timeline shows the close form.
 
-## Data Values
+## Form Input Values
 
-No user input is required — the action is a single confirmation.
+None.
 
 ## Alternative Paths
 

@@ -1,4 +1,4 @@
-﻿# Paper
+# Paper
 
 - ID: `mui.component.paper`
 - Source: MUI
@@ -6,8 +6,8 @@
 
 ## Penpot Reference
 
-- Frame: Not yet defined
-- Status: Not yet defined
+Penpot reference file: [penpot.mui.paper](../../../penpot/budget-material-ui-components/paper.penpot.md#paper)
+
 ## Structure
 
 | Type | Description |
@@ -19,7 +19,3 @@
 
 - Groups related content into distinct surface sections.
 - No elevation customization was observed in the application.
-
-## Implementation
-
-- Source: `@mui/material/Paper`

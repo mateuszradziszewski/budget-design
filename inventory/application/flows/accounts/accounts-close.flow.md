@@ -20,7 +20,7 @@
 7. User clicks Save.
 8. On success, a snackbar shows "Bank account closed successfully"; the status changes to "Closed" and the timeline switches to the reopen form.
 
-## Data Values
+## Form Input Values
 
 - **Close date**: 2025-06-30
 

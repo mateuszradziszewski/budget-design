@@ -1,14 +1,13 @@
-﻿# Hierarchy Panel
+# Hierarchy Panel
 
-- ID: `app.component.hierarchyPanel`
+- ID: `app.component.hierarchy-panel`
 - Source: Custom
 - Purpose: Displays the expense taxonomy tree of groups and categories.
 - Composed components: [`mui.component.paper`](../../3rd_party/mui/paper.component.md#paper), [`mui.component.button`](../../3rd_party/mui/button.component.md#button), [`mui.component.typography`](../../3rd_party/mui/typography.component.md#typography)
 
 ## Penpot Reference
 
-- Frame: Not yet defined
-- Status: Not yet defined
+Not yet documented.
 
 ## Structure
 
@@ -25,12 +24,7 @@
 ## Behavior
 
 - Clicking a node selects it and populates the details panel.
-- Group nodes can be expanded or collapsed; expanding loads child nodes on demand.
+- Group nodes can be expanded or collapsed; expanding loads child nodes on demand. See [`app.flow.expense-taxonomy.expand-collapse-group`](../flows/expense-taxonomy/expense-taxonomy-expand-collapse-group.flow.md#expand-or-collapse-expense-taxonomy-group).
 - Selected nodes use a highlighted background; rows show a hover highlight.
-- Drag-and-drop reorders sibling groups or categories and persists the new order.
+- Drag-and-drop reorders sibling groups or categories and persists the new order. See [`app.flow.expense-taxonomy.reorder-node`](../flows/expense-taxonomy/expense-taxonomy-reorder-node.flow.md#reorder-expense-taxonomy-node).
 - "Add Group" switches the details panel to the new group form; "Add Category" switches it to the new category form for that group.
-
-## Implementation
-
-- Source: `budget-frontend/src/application/features/expense_taxonomy_management/pages/hierarchy_panel.tsx`
-- Shared tree component: `budget-frontend/src/framework/components/hierarchy/hierarchy.tsx`, `sortable_node.tsx`

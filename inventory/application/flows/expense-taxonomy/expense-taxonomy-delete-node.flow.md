@@ -1,8 +1,8 @@
-﻿# Delete Expense Taxonomy Node
+# Delete Expense Taxonomy Node
 
-- ID: `app.flow.expenseTaxonomy.deleteNode`
+- ID: `app.flow.expense-taxonomy.delete-node`
 - Purpose: User deletes an expense taxonomy group or category from its Details panel.
-- Entry Point: [`app.screen.expenseTaxonomy.list`](../../screens/expense-taxonomy/expenseTaxonomy-list.screen.md#expense-taxonomy-list)
+- Entry Point: [`app.screen.expense-taxonomy.list`](../../screens/expense-taxonomy/expenseTaxonomy-list.screen.md#expense-taxonomy-list)
 
 ## Preconditions
 
@@ -14,15 +14,9 @@
 2. User clicks the delete button.
 3. The node is removed from the hierarchy optimistically.
 
-## Data Values
+## Form Input Values
 
-No user input is required — the action is a single click.
-
-### Test Data for Deletion Scenarios
-
-- **Delete empty group**: group name "To Delete", no categories
-- **Delete category**: group name "Food & Dining", category name "To Delete"
-- **Blocked group deletion**: group name "Non-empty" with one category "Some Category" — delete button not shown, warning displayed instead
+None.
 
 ## Alternative Paths
 

@@ -1,4 +1,4 @@
-﻿# Create Wallet
+# Create Wallet
 
 - ID: `app.flow.wallets.create`
 - Purpose: User creates a new wallet.
@@ -17,7 +17,7 @@
 5. User clicks Save.
 6. On success, a snackbar shows "Wallet created", the form resets, and the application navigates to the wallets list.
 
-## Data Values
+## Form Input Values
 
 - **Name**: Cash Wallet
 - **Currency**: PLN
@@ -43,6 +43,6 @@ A snackbar shows "Could not create wallet"; the user remains on the form.
 
 ## Related Components
 
-- [`mui.component.textField`](../../../3rd_party/mui/text-field.component.md#text-field)
+- [`mui.component.text-field`](../../../3rd_party/mui/text-field.component.md#text-field)
 - [`mui.component.select`](../../../3rd_party/mui/select.component.md#select)
 - [`mui.component.button`](../../../3rd_party/mui/button.component.md#button)

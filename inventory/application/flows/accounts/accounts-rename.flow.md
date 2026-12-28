@@ -1,4 +1,4 @@
-﻿# Rename Bank Account
+# Rename Bank Account
 
 - ID: `app.flow.accounts.rename`
 - Purpose: User updates the name and description of an existing bank account.
@@ -17,10 +17,10 @@
 5. User clicks Save.
 6. On success, the form resets to the submitted values, a snackbar shows "Bank account name and description corrected", and the displayed account details update.
 
-## Data Values
+## Form Input Values
 
-- **Name** (original → updated): "Savings Account" → "Joint Savings"
-- **Description** (original → updated): "Personal savings" → "Shared household savings"
+- **Name**: "Joint Savings"
+- **Description**: "Shared household savings"
 
 ## Alternative Paths
 
@@ -42,5 +42,5 @@ The form has no Cancel button. Leaving the screen discards unsaved edits.
 
 ## Related Components
 
-- [`mui.component.textField`](../../../3rd_party/mui/text-field.component.md#text-field)
+- [`mui.component.text-field`](../../../3rd_party/mui/text-field.component.md#text-field)
 - [`mui.component.button`](../../../3rd_party/mui/button.component.md#button)

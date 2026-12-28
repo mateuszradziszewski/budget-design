@@ -1,13 +1,13 @@
-﻿# App Bar
+# App Bar
 
-- ID: `mui.component.appBar`
+- ID: `mui.component.app-bar`
 - Source: MUI
 - Purpose: Top application bar.
 
 ## Penpot Reference
 
-- Frame: Not yet defined
-- Status: Not yet defined
+Penpot reference file: [penpot.mui.app-bar](../../../penpot/budget-material-ui-components/app-bar.penpot.md#app-bar)
+
 ## Structure
 
 | Element | Description |
@@ -20,8 +20,3 @@
 
 - Displayed across the top of the application on every screen.
 - Hosts the navigation toggle used to show or hide the sidebar navigation.
-
-## Implementation
-
-- Source: `@mui/material/AppBar`
-- Note: rendered indirectly by the dashboard layout; not imported directly in application source.

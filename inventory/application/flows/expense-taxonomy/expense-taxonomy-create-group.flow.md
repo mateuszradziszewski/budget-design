@@ -1,8 +1,8 @@
-﻿# Create Expense Category Group
+# Create Expense Category Group
 
-- ID: `app.flow.expenseTaxonomy.createGroup`
+- ID: `app.flow.expense-taxonomy.create-group`
 - Purpose: User creates a new expense category group from the taxonomy hierarchy.
-- Entry Point: [`app.screen.expenseTaxonomy.list`](../../screens/expense-taxonomy/expenseTaxonomy-list.screen.md#expense-taxonomy-list)
+- Entry Point: [`app.screen.expense-taxonomy.list`](../../screens/expense-taxonomy/expenseTaxonomy-list.screen.md#expense-taxonomy-list)
 
 ## Preconditions
 
@@ -16,7 +16,7 @@
 4. User clicks Create; the form validates and submits.
 5. On success, a snackbar shows "Group created" and the new group appears in the hierarchy.
 
-## Data Values
+## Form Input Values
 
 - **Name**: Housing
 - **Description**: Rent, utilities, insurance
@@ -37,6 +37,6 @@ A snackbar shows "Could not create group".
 
 ## Related Components
 
-- [`mui.component.textField`](../../../3rd_party/mui/text-field.component.md#text-field)
+- [`mui.component.text-field`](../../../3rd_party/mui/text-field.component.md#text-field)
 - [`mui.component.button`](../../../3rd_party/mui/button.component.md#button)
 - [`mui.component.dialog`](../../../3rd_party/mui/dialog.component.md#dialog)

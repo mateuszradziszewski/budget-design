@@ -1,4 +1,4 @@
-﻿# Application Navigation
+# Application Navigation
 
 ## Overview
 
@@ -17,7 +17,7 @@ The Budget application uses a persistent layout with a top app bar and a navigat
   - **Settings** (section header)
     - Bank Accounts → [`app.screen.accounts.list`](./screens/accounts/accounts-list.screen.md#accounts-list)
     - Wallets → [`app.screen.wallets.list`](./screens/wallets/wallets-list.screen.md#wallets-list)
-    - Expense Taxonomy → [`app.screen.expenseTaxonomy.list`](./screens/expense-taxonomy/expenseTaxonomy-list.screen.md#expense-taxonomy-list)
+    - Expense Taxonomy → [`app.screen.expense-taxonomy.list`](./screens/expense-taxonomy/expenseTaxonomy-list.screen.md#expense-taxonomy-list)
 
 ## Secondary Navigation
 
@@ -29,7 +29,7 @@ The content region shows a breadcrumb trail rooted at "Dashboard" followed by th
 - From the accounts list "Add new" action or empty-state CTA → [`app.screen.accounts.record`](./screens/accounts/accounts-record.screen.md#accounts-record); successful creation returns to [`app.screen.accounts.list`](./screens/accounts/accounts-list.screen.md#accounts-list)
 - From a wallet list row → [`app.screen.wallets.settings`](./screens/wallets/wallets-settings.screen.md#wallets-settings)
 - From the wallets list "Add new" action or empty-state CTA → [`app.screen.wallets.record`](./screens/wallets/wallets-record.screen.md#wallets-record); successful creation and wallet removal return to [`app.screen.wallets.list`](./screens/wallets/wallets-list.screen.md#wallets-list)
-- From an expense taxonomy hierarchy node → details panel (master-detail within [`app.screen.expenseTaxonomy.list`](./screens/expense-taxonomy/expenseTaxonomy-list.screen.md#expense-taxonomy-list))
+- From an expense taxonomy hierarchy node → details panel (master-detail within [`app.screen.expense-taxonomy.list`](./screens/expense-taxonomy/expenseTaxonomy-list.screen.md#expense-taxonomy-list))
 
 ## Navigation Behavior
 
@@ -47,4 +47,4 @@ The content region shows a breadcrumb trail rooted at "Dashboard" followed by th
 | Dashboard | No dedicated screen |
 | Bank Accounts | [`app.screen.accounts.list`](./screens/accounts/accounts-list.screen.md#accounts-list) |
 | Wallets | [`app.screen.wallets.list`](./screens/wallets/wallets-list.screen.md#wallets-list) |
-| Expense Taxonomy | [`app.screen.expenseTaxonomy.list`](./screens/expense-taxonomy/expenseTaxonomy-list.screen.md#expense-taxonomy-list) |
+| Expense Taxonomy | [`app.screen.expense-taxonomy.list`](./screens/expense-taxonomy/expenseTaxonomy-list.screen.md#expense-taxonomy-list) |

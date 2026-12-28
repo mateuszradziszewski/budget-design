@@ -9,25 +9,16 @@
 ```text
 inventory/
 ├── AGENTS.md
+├── templates/                # Document templates; read the relevant one before creating a document
 ├── application/
 │   ├── navigation.md
-│   ├── layouts/
-│   │   └── <layout>.layout.md
-│   ├── screens/
-│   │   ├── _index.md
-│   │   └── <area>/<screen>.screen.md
-│   ├── components/
-│   │   ├── _index.md
-│   │   └── <component>.component.md
-│   └── flows/
-│       ├── _index.md
-│       └── <area>/<flow>.flow.md
+│   ├── layouts/<layout>.layout.md
+│   ├── screens/_index.md, <area>/<screen>.screen.md
+│   ├── components/_index.md, <component>.component.md
+│   └── flows/_index.md, <area>/<flow>.flow.md
 └── 3rd_party/
-    ├── mui/
-    │   ├── _index.md
-    │   └── <component>.component.md
-    └── toolpad/
-        └── _index.md
+    ├── mui/ (AGENTS.md, _index.md, <component>.component.md)
+    └── toolpad/ (AGENTS.md, _index.md)
 ```
 
 - `application/` — Custom application screens, components, layouts, flows, and navigation.
@@ -35,7 +26,7 @@ inventory/
 
 ## General conventions
 
-- Give every screen, component, and flow one unique stable ID.
+- Give every screen, component, and flow one unique stable ID, using dot-separated lowercase kebab-case segments (for example `app.flow.expense-taxonomy.create-group`).
 - Declare the ID only in its owning document.
 - Use relative Markdown links, linking the ID text itself.
 - Record implementation source paths when useful.
@@ -44,197 +35,55 @@ inventory/
 - Create and maintain `_index.md` catalogues when documents are added, removed, or renamed.
 - Do not include implementation details such as URLs, API endpoints, command types, database references, React component names, hook names, or file paths. Describe behavior, not implementation.
 
+## Document templates
+
+Read only the template you need before creating or updating a document:
+
+- Navigation: [`templates/navigation.md`](./templates/navigation.md)
+- Layout: [`templates/layout.md`](./templates/layout.md)
+- Screen: [`templates/screen.md`](./templates/screen.md)
+- Component: [`templates/component.md`](./templates/component.md)
+- Flow: [`templates/flow.md`](./templates/flow.md)
+
+Include only applicable sections.
+
 ## Navigation
 
-`application/navigation.md` documents:
-1. Overview.
-2. Primary navigation.
-3. Secondary navigation.
-4. Contextual navigation.
-5. Navigation behavior and navigation-to-screen mapping.
-
-Do not maintain a manually curated URL-to-screen mapping. Routes are implementation metadata and should be discovered from application routing configuration.
-
-### Navigation template
-
-```markdown
-# Application Navigation
-
-## Overview
-
-Brief description of the navigation model.
-
-## Primary Navigation
-
-### Sidebar
-
-- Component: [`app.component.sidebar`](./components/sidebar.component.md#sidebar)
-- Purpose: Primary application navigation.
-- Items:
-  - Accounts → [`app.screen.accounts.list`](./screens/accounts/accounts-list.screen.md#accounts-list)
-
-## Secondary Navigation
-
-Describe tabs, breadcrumbs, and other secondary navigation.
-
-## Contextual Navigation
-
-Describe navigation between related entities or contextual resources.
-
-## Navigation Behavior
-
-Describe active-item selection, visibility conditions, and browser history behavior.
-```
+`application/navigation.md` documents the overview, primary, secondary, and contextual navigation, and navigation behavior and screen mapping. Do not maintain a manually curated URL-to-screen mapping; routes are implementation metadata discovered from application routing configuration.
 
 ## Layouts
 
 Document reusable application shells and content layouts observed in the implementation.
 
-### Layout template
-
-```markdown
-# Layout Name
-
-- ID: `layout.name`
-- Purpose: Brief description of the layout structure.
-
-## Structure
-
-Describe the regions and their roles.
-
-- **Region name**: description.
-  - [`component.id`](../components/file.component.md#heading)
-```
-
 ## Screens
 
 Create one Markdown file per full-page screen. Dialogs, drawers, and transient states are documented in relevant flows or component contexts, not as separate screens.
 
-### Screen template
-
-```markdown
-# Screen Name
-
-- ID: `app.screen.area.feature`
-- Purpose: Brief description.
-- Layout: [`layout.name`](../../layouts/name.layout.md#layout-name)
-- States: Default, Empty, Loading, Error
-
-## Components
-
-- [`component.id`](../../../3rd_party/mui/file.component.md#heading)
-
-## Interactions
-
-- Action: [`app.flow.id`](../../flows/path/area-flow.flow.md#heading)
-
-## Implementation
-
-- Source: `src/path/to/Screen.tsx`
-```
-
-Include only applicable sections.
-
 **Component documentation rule:** List only components that are NOT already referenced in the screen's layout file. The layout documents its own components; screens document only screen-specific components.
+
+### Screenshots
+
+Store screenshots next to the screen document and link them with normal Markdown links. Never embed them with `![...](...)`, so agents do not pull images into context automatically. Open a screenshot only when visual inspection is the task.
 
 ## Components
 
 ### Application components (`application/components/`)
 
-Document UX-relevant custom application components:
-- Shared application components.
-- Domain-specific composite components.
+Document UX-relevant custom application components: shared application components and domain-specific composite components.
 
 ### Third-party components (`3rd_party/<library>/`)
 
-Document third-party components used by the application. Each third-party component gets its own file so that it can be linked consistently and carry a Penpot frame reference.
+Document third-party components used by the application. Each third-party component gets its own file so that it can be linked consistently. Record the implementation package. Do not document hooks, API clients, utilities, or other purely technical modules.
 
-Do not document hooks, API clients, utilities, or other purely technical modules.
+### Penpot references
 
-### Component template
-
-```markdown
-# Component Name
-
-- ID: `component.id`
-- Source: Custom / MUI / Toolpad / ...
-- Purpose: Brief description.
-- Composed components: [`base.component`](../../path/file.component.md#heading)
-
-## Penpot Reference
-
-- Frame: `path/to/frame`
-- Status: Not yet defined
-
-## Structure
-
-Describe important visual or functional elements.
-
-## Behavior
-
-Describe observable behavior and supported interactions.
-
-## Implementation
-
-- Source: `src/path/to/Component.tsx`
-```
-
-Include only applicable sections.
-
-For third-party component documents, record the implementation package and the corresponding imported design-system reference. The Penpot Reference section links to the corresponding Penpot frame when available; mark as "Not yet defined" when no frame exists yet.
+The authoritative page and frame list lives in `penpot/<file>/<page>.penpot.md` (catalogued in [`penpot/_index.md`](../penpot/_index.md)). A component's `Penpot Reference` section must contain only `Penpot reference file: <link>`, where `<link>` points to the page document only and uses the page document ID as link text. Do not copy Page ID or Frame ID tables into inventory documents. If no page document exists yet, write "Not yet documented."
 
 ## Flows
 
 Create one document per significant user journey. Document the successful path and meaningful alternatives such as validation errors, cancellation, permission restrictions, and user-visible failures. Avoid low-level technical failure details.
 
-### Flow template
-
-```markdown
-# Flow Name
-
-- ID: `app.flow.domain.action`
-- Purpose: Brief description.
-- Entry Point: [`app.screen.id`](../../screens/area/area-feature.screen.md#heading)
-
-## Preconditions
-
-- Required conditions.
-
-## Main Flow
-
-1. User performs an action.
-2. Application responds.
-3. User provides input.
-4. Application completes the operation.
-
-## Data Values
-
-For steps that require user input or display data, specify the exact test values:
-
-- **Step: Fill account name** → "Personal Checking"
-- **Step: Set initial balance** → 2500
-- **Step: Select currency** → PLN
-
-These values should be reproducible for testing and verification. Extract from E2E test factories when available.
-
-## Alternative Paths
-
-### Validation Error
-
-Describe the observed behavior.
-
-### Cancellation
-
-Describe the observed behavior.
-
-### Operation Failure
-
-Describe the user-visible failure behavior.
-
-## Related Components
-
-- [`component.id`](../../../3rd_party/mui/file.component.md#heading)
-```
+Every flow has a `Form Input Values` section containing only exact values entered, selected, toggled, or changed through form or editor controls, including validation inputs. Do not include displayed values, messages, labels, ordering, or expected outputs in this section; describe those in the flow steps or alternative paths. Write "None." when the flow requires no form inputs. Values must be specific and reproducible for testing and verification; extract them from E2E test factories when available.
 
 ## Indexes
 
@@ -247,29 +96,12 @@ Describe the user-visible failure behavior.
 
 ## Verification
 
-When completing inventory work, verify the following before reporting completion:
+When completing inventory work, verify before reporting completion:
 
-### Structural integrity
-
-- All cross-references resolve (screen → flow → component links point to existing files).
-- All referenced screenshots exist and match their viewport.
-- Index files are up to date with actual documents.
-
-### Component definition completeness
-
-- Every referenced component has a file (in `application/components/` or `3rd_party/<library>/`).
-- Third-party component files include a Penpot Reference section.
-
-### No implementation details
-
-- No URLs, API endpoints, command types, or database references appear in inventory files.
-- No React component names, hook names, or source file paths in behavioral descriptions.
-- The `Implementation` section may record source paths for traceability, but the body text describes behavior only.
-
-### Flow completeness
-
-- Every flow has a "Data Values" section for steps requiring input.
-- Data values are specific and reproducible.
+- Cross-references resolve, referenced screenshots exist and match their viewport, and index files are up to date.
+- Every referenced component has a file; third-party component files include a Penpot Reference section.
+- No URLs, API endpoints, command types, or database references appear in inventory body text; no React component names, hook names, or source paths in behavioral descriptions. The `Implementation` section may record source paths for traceability.
+- Every flow has a `Form Input Values` section containing only user-provided form or editor values, with no displayed values, messages, or expected outputs, and "None." used when the flow requires no form inputs.
 
 ## Autonomy
 

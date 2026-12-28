@@ -1,8 +1,8 @@
-﻿# Edit Expense Taxonomy Node
+# Edit Expense Taxonomy Node
 
-- ID: `app.flow.expenseTaxonomy.editNode`
+- ID: `app.flow.expense-taxonomy.edit-node`
 - Purpose: User edits an existing expense taxonomy group or category in the Details panel.
-- Entry Point: [`app.screen.expenseTaxonomy.list`](../../screens/expense-taxonomy/expenseTaxonomy-list.screen.md#expense-taxonomy-list)
+- Entry Point: [`app.screen.expense-taxonomy.list`](../../screens/expense-taxonomy/expenseTaxonomy-list.screen.md#expense-taxonomy-list)
 
 ## Preconditions
 
@@ -16,24 +16,24 @@
 4. User edits fields and clicks Save.
 5. On success, a snackbar shows "Group updated" or "Category updated"; the form resets and the hierarchy and details update.
 
-## Data Values
+## Form Input Values
 
 ### Group Edit
 
-- **Name** (original → updated): "Old Name" → "New Name"
-- **Description** (original → updated): "Old description" → "Updated description"
+- **Name**: "New Name"
+- **Description**: "Updated description"
 
 ### Category Edit
 
-- **Name** (original → updated): "Original Name" → "Renamed Category"
-- **Description** (original → updated): "Original description" → "Updated description"
+- **Name**: "Renamed Category"
+- **Description**: "Updated description"
 - **Essential Cost of Living**: toggled from unchecked to checked
 
 ## Alternative Paths
 
 ### Timeline Editing (Category)
 
-Clicking "Edit Timeline" shows the timeline editor with "Save Timeline" and "Cancel" buttons. Save Timeline applies the edited applicability timeline and returns to the timeline view. Cancel restores the previous timeline and exits editing.
+Editing a category's applicability timeline is documented in [`app.flow.expense-taxonomy.edit-applicability-timeline`](./expense-taxonomy-edit-applicability-timeline.flow.md#edit-expense-category-applicability-timeline).
 
 ### Validation Error
 
@@ -49,10 +49,10 @@ A snackbar shows "Could not update group" or "Could not update category".
 
 ### Delete Action
 
-Deleting the selected node is documented in [`app.flow.expenseTaxonomy.deleteNode`](./expense-taxonomy-delete-node.flow.md#delete-expense-taxonomy-node).
+Deleting the selected node is documented in [`app.flow.expense-taxonomy.delete-node`](./expense-taxonomy-delete-node.flow.md#delete-expense-taxonomy-node).
 
 ## Related Components
 
-- [`mui.component.textField`](../../../3rd_party/mui/text-field.component.md#text-field)
+- [`mui.component.text-field`](../../../3rd_party/mui/text-field.component.md#text-field)
 - [`mui.component.button`](../../../3rd_party/mui/button.component.md#button)
 - [`mui.component.dialog`](../../../3rd_party/mui/dialog.component.md#dialog)

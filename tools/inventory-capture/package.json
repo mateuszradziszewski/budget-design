@@ -1,0 +1,17 @@
+{
+  "name": "inventory-capture",
+  "private": true,
+  "version": "0.1.0",
+  "description": "On-demand Playwright capture of realistic inventory screenshots for the Budget UX design repository",
+  "type": "module",
+  "scripts": {
+    "capture": "tsx src/cli.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "@types/node": "26.6.12",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3"
+  }
+}

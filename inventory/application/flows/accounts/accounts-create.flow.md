@@ -1,4 +1,4 @@
-﻿# Create Account
+# Create Account
 
 - ID: `app.flow.accounts.create`
 - Purpose: User creates a new bank account.
@@ -17,7 +17,7 @@
 5. User clicks Save.
 6. On success, a snackbar shows "Bank account created", the form resets, and the application navigates to the accounts list.
 
-## Data Values
+## Form Input Values
 
 - **Account number**: PL61 1090 1014 0000 0712 1981 2874
 - **Name**: Personal Checking
@@ -41,6 +41,6 @@ A snackbar shows "Could not create bank account"; the user remains on the form.
 
 ## Related Components
 
-- [`mui.component.textField`](../../../3rd_party/mui/text-field.component.md#text-field)
+- [`mui.component.text-field`](../../../3rd_party/mui/text-field.component.md#text-field)
 - [`mui.component.select`](../../../3rd_party/mui/select.component.md#select)
 - [`mui.component.button`](../../../3rd_party/mui/button.component.md#button)

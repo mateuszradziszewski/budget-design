@@ -1,13 +1,13 @@
-﻿# List Item
+# List Item
 
-- ID: `mui.component.listItem`
+- ID: `mui.component.list-item`
 - Source: MUI
 - Purpose: Row items for lists and selectable option lists.
 
 ## Penpot Reference
 
-- Frame: Not yet defined
-- Status: Not yet defined
+Penpot reference file: [penpot.mui.list](../../../penpot/budget-material-ui-components/list.penpot.md#list)
+
 ## Structure
 
 | Element | Description |
@@ -18,9 +18,5 @@
 ## Behavior
 
 - Account and wallet list rows are clickable and open the corresponding settings screen.
-- Filter selector option lists use rows to present selectable options.
+- Filter selector option lists use rows to present selectable options; see [`app.component.filter-selector`](../../application/components/filter-selector.component.md#filter-selector).
 - Sidebar navigation is provided by the dashboard layout rather than these list rows.
-
-## Implementation
-
-- Source: `@mui/material/ListItem` (with `ListItemButton`, `ListItemAvatar`, `ListItemText`)
