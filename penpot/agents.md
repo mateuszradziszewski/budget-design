@@ -55,3 +55,42 @@ Describe what the page contains and its purpose within the design.
 6. **Reference from component files.** Component inventory files (`*.component.md`) have a `Penpot Reference` section that contains only `Penpot reference file: <link>`, where `<link>` points to the page documentation file and uses the page document ID as link text.
 7. **Do not duplicate frame content.** The page file lists and describes frames; it does not replicate internal shape-level details. Component inventory documents describe visual structure and behavior.
 8. **Standard viewport dimensions.** All component pages use the [standard viewport dimensions](../AGENTS.md#standard-viewport-dimensions) defined in the root `AGENTS.md`. Do not record per-frame dimensions.
+
+## File and page organization
+
+### File placement
+
+Each Penpot file has a defined scope; do not mix reference (library import) content with reconstructed application content. Add new pages to an existing file that matches their scope; do not create a new file without explicit authorization.
+
+| File | Scope |
+|---|---|
+| Budget | Application-specific content: custom components, reconstructed screens, layouts, flows. |
+| Budget Material UI Components | Imported MUI library content (reference only, not reconstructed). |
+| Toolpad | Imported Toolpad content (reference only). |
+
+Update [`_index.md`](./_index.md) whenever a file, page, or page rename occurs.
+
+### Page-tree organization
+
+Penpot 2.20.1 has no native page-tree nesting — the page list is flat. Simulate a tree using hierarchical naming with `/` as the separator, e.g. `Components/App Bar`.
+
+Top-level prefixes group related pages within a file:
+
+| Prefix | Contents |
+|---|---|
+| `Components/` | Application-component pages (e.g. `Components/App Bar`). |
+| `Screens/` | Reconstructed screen pages. |
+| `Layouts/` | Application-layout pages. |
+| `Flows/` | User-flow pages. |
+
+- Pages with no parent group use a plain name without `/` (e.g. `expense-taxonomy`).
+- The same naming appears in the `Page` column of [`_index.md`](./_index.md) so the catalogue stays consistent with the file's page list.
+- Agents must not rename, move, or delete existing pages without authorization.
+
+## Frame conventions
+
+Each frame on a component page represents one viewport variant and is named `<stable-component-id>-<viewport>`, where `<viewport>` is one of `desktop`, `tablet`, `mobile` (per [`../AGENTS.md`](../AGENTS.md#standard-viewport-dimensions)).
+
+- Use the standard viewport dimensions: 1440×900 desktop, 834×1112 tablet, 390×844 mobile. Do not record per-frame dimensions in the page doc.
+- Frames on the same page are stacked at `x=0`, spaced vertically in a consistent order (desktop → tablet → mobile, top to bottom). Follow the existing vertical spacing of the target file (e.g. `y=0 / 1000 / 2200` in the Budget file) unless that file already uses a different rhythm.
+- One component per page; viewport variants share the page, not separate pages.
