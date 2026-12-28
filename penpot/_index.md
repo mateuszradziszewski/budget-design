@@ -69,3 +69,11 @@ Machine-maintained catalogue of the Penpot design files documented in this direc
 | Page | Page ID | Document |
 |---|---|---|
 |  | `f58314f6-2d68-802a-8009-25471b6eac24` | [penpot.toolpad.dashboard-layout](toolpad/dashboard-layout.penpot.md) |
+
+## Budget
+
+- File ID: `abd6e11f-0a53-80b6-8009-1c2fe899ccb5`
+
+| Page | Page ID | Document |
+|---|---|---|
+| Components/App Bar | `95299912-45cf-8092-8009-2a83821bfbcc` | [penpot.budget.app-bar](budget/app-bar.penpot.md) |
