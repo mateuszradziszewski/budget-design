@@ -7,7 +7,7 @@
 
 ## Penpot Reference
 
-Not yet documented.
+Penpot reference file: [penpot.budget.hierarchy-panel](../../../penpot/budget/hierarchy-panel.penpot.md#hierarchy-panel)
 
 ## Structure
 

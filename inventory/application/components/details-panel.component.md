@@ -7,7 +7,7 @@
 
 ## Penpot Reference
 
-Not yet documented.
+Penpot reference file: [penpot.budget.details-panel](../../../penpot/budget/details-panel.penpot.md#details-panel)
 
 ## Structure
 

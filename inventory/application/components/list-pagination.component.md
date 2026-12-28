@@ -7,7 +7,7 @@
 
 ## Penpot Reference
 
-Not yet documented.
+Penpot reference file: [penpot.budget.list-pagination](../../../penpot/budget/list-pagination.penpot.md#list-pagination)
 
 ## Structure
 

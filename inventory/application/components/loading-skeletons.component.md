@@ -7,7 +7,7 @@
 
 ## Penpot Reference
 
-Not yet documented.
+Penpot reference file: [penpot.budget.loading-skeletons](../../../penpot/budget/loading-skeletons.penpot.md#loading-skeletons)
 
 ## Structure
 

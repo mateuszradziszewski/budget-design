@@ -77,3 +77,13 @@ Machine-maintained catalogue of the Penpot design files documented in this direc
 | Page | Page ID | Document |
 |---|---|---|
 | Components/App Bar | `95299912-45cf-8092-8009-2a83821bfbcc` | [penpot.budget.app-bar](budget/app-bar.penpot.md) |
+| Components/Sidebar | `cadf1b11-0513-80dd-8009-2a9402381f3b` | [penpot.budget.sidebar](budget/sidebar.penpot.md) |
+| Components/Hierarchy Panel | `cadf1b11-0513-80dd-8009-2a95053921e5` | [penpot.budget.hierarchy-panel](budget/hierarchy-panel.penpot.md) |
+| Components/Details Panel | `cadf1b11-0513-80dd-8009-2a9508eca9ba` | [penpot.budget.details-panel](budget/details-panel.penpot.md) |
+| Components/Filter Selector | `cadf1b11-0513-80dd-8009-2a954b098788` | [penpot.budget.filter-selector](budget/filter-selector.penpot.md) |
+| Components/List Pagination | `cadf1b11-0513-80dd-8009-2a956de2dc57` | [penpot.budget.list-pagination](budget/list-pagination.penpot.md) |
+| Components/List Empty State | `cadf1b11-0513-80dd-8009-2a956e8027cc` | [penpot.budget.list-empty-state](budget/list-empty-state.penpot.md) |
+| Components/Loading Skeletons | `cadf1b11-0513-80dd-8009-2a9571440421` | [penpot.budget.loading-skeletons](budget/loading-skeletons.penpot.md) |
+| Components/Interval Timeline | `cadf1b11-0513-80dd-8009-2a96129169de` | [penpot.budget.interval-timeline](budget/interval-timeline.penpot.md) |
+| Components/Snackbar Feedback | `cadf1b11-0513-80dd-8009-2a967e0664b9` | [penpot.budget.snackbar-feedback](budget/snackbar-feedback.penpot.md) |
+| Components/Form Alerts | `cadf1b11-0513-80dd-8009-2a967f12f904` | [penpot.budget.form-alerts](budget/form-alerts.penpot.md) |
