@@ -5,6 +5,10 @@
 - Layout: [`app.layout.main`](../../../layouts/main.layout.md#main-layout)
 - States: Default (Open or Closed), Loading, Error, Validation Error, Confirmation Dialog Open, Currency Editing Enabled, Close Date Enabled, Operation Failure
 
+## Penpot Reference
+
+Penpot reference file: [penpot.budget.bank-account-settings](../../../../../penpot/budget/screens/bank-account-settings.penpot.md#bank-account-settings)
+
 ## States
 
 | State | Reached When | Visible Content and Copy | Controls and Regions |

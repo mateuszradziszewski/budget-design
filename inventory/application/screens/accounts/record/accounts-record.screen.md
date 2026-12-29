@@ -5,6 +5,10 @@
 - Layout: [`app.layout.main`](../../../layouts/main.layout.md#main-layout)
 - States: Default, Validation Error, Submitting, Creation Failure
 
+## Penpot Reference
+
+Penpot reference file: [penpot.budget.bank-account-record](../../../../../penpot/budget/screens/bank-account-record.penpot.md#bank-account-record)
+
 ## States
 
 | State | Reached When | Visible Content and Copy | Controls and Regions |

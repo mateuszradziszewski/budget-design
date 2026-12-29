@@ -5,6 +5,10 @@
 - Layout: [`app.layout.main`](../../../layouts/main.layout.md#main-layout)
 - States: Default (Navigation Drawer Closed), Navigation Drawer Open
 
+## Penpot Reference
+
+Penpot reference file: [penpot.budget.application-shell](../../../../../penpot/budget/screens/application-shell.penpot.md#application-shell)
+
 ## States
 
 | State | Reached When | Visible Content and Copy | Controls and Regions |

@@ -5,6 +5,10 @@
 - Layout: [`app.layout.main`](../../../layouts/main.layout.md#main-layout)
 - States: Default, Empty, Loading, Node Selected (Group or Category), New Group Form, New Category Form, Timeline Editing, Validation Error, Unsaved Changes Dialog
 
+## Penpot Reference
+
+Penpot reference file: [penpot.budget.expense-taxonomy-list](../../../../../penpot/budget/screens/expense-taxonomy-list.penpot.md#expense-taxonomy-list)
+
 ## States
 
 | State | Reached When | Visible Content and Copy | Controls and Regions |

@@ -7,7 +7,7 @@
 
 ## Penpot Reference
 
-Penpot reference file: [penpot.budget.list-empty-state](../../../penpot/budget/list-empty-state.penpot.md#list-empty-state)
+Penpot reference file: [penpot.budget.list-empty-state](../../../penpot/budget/components/list-empty-state.penpot.md#list-empty-state)
 
 ## Structure
 

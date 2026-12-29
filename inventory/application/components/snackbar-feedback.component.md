@@ -7,7 +7,7 @@
 
 ## Penpot Reference
 
-Penpot reference file: [penpot.budget.snackbar-feedback](../../../penpot/budget/snackbar-feedback.penpot.md#snackbar-feedback)
+Penpot reference file: [penpot.budget.snackbar-feedback](../../../penpot/budget/components/snackbar-feedback.penpot.md#snackbar-feedback)
 
 ## Structure
 

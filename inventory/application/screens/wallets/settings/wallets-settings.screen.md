@@ -5,6 +5,10 @@
 - Layout: [`app.layout.main`](../../../layouts/main.layout.md#main-layout)
 - States: Default (In use or Not in use), Loading, Error, Validation Error, Confirmation Dialog Open, Currency Editing Enabled, Timeline Editing Enabled, Operation Failure
 
+## Penpot Reference
+
+Penpot reference file: [penpot.budget.wallet-settings](../../../../../penpot/budget/screens/wallet-settings.penpot.md#wallet-settings)
+
 ## States
 
 | State | Reached When | Visible Content and Copy | Controls and Regions |

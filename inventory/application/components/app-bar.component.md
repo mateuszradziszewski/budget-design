@@ -7,7 +7,7 @@
 
 ## Penpot Reference
 
-Penpot reference file: [penpot.budget.app-bar](../../../penpot/budget/app-bar.penpot.md#app-bar)
+Penpot reference file: [penpot.budget.app-bar](../../../penpot/budget/components/app-bar.penpot.md#app-bar)
 
 ## Structure
 

@@ -7,7 +7,7 @@
 
 ## Penpot Reference
 
-Penpot reference file: [penpot.budget.filter-selector](../../../penpot/budget/filter-selector.penpot.md#filter-selector)
+Penpot reference file: [penpot.budget.filter-selector](../../../penpot/budget/components/filter-selector.penpot.md#filter-selector)
 
 ## Structure
 

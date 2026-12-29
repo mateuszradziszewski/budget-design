@@ -7,7 +7,7 @@
 
 ## Penpot Reference
 
-Penpot reference file: [penpot.budget.sidebar](../../../penpot/budget/sidebar.penpot.md#sidebar)
+Penpot reference file: [penpot.budget.sidebar](../../../penpot/budget/components/sidebar.penpot.md#sidebar)
 
 ## Structure
 

@@ -7,7 +7,7 @@
 
 ## Penpot Reference
 
-Penpot reference file: [penpot.budget.form-alerts](../../../penpot/budget/form-alerts.penpot.md#form-alerts)
+Penpot reference file: [penpot.budget.form-alerts](../../../penpot/budget/components/form-alerts.penpot.md#form-alerts)
 
 ## Structure
 

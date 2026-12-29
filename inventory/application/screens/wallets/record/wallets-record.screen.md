@@ -5,6 +5,10 @@
 - Layout: [`app.layout.main`](../../../layouts/main.layout.md#main-layout)
 - States: Default, Validation Error, Submitting, Unavailable Currency, Creation Failure
 
+## Penpot Reference
+
+Penpot reference file: [penpot.budget.wallet-record](../../../../../penpot/budget/screens/wallet-record.penpot.md#wallet-record)
+
 ## States
 
 | State | Reached When | Visible Content and Copy | Controls and Regions |

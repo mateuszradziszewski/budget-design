@@ -5,6 +5,10 @@
 - Layout: [`app.layout.main`](../../../layouts/main.layout.md#main-layout)
 - States: Default, Empty, Loading, Filtered No Results, Filter Builder Open
 
+## Penpot Reference
+
+Penpot reference file: [penpot.budget.bank-accounts-list](../../../../../penpot/budget/screens/bank-accounts-list.penpot.md#bank-accounts-list)
+
 ## States
 
 | State | Reached When | Visible Content and Copy | Controls and Regions |

@@ -7,7 +7,7 @@
 
 ## Penpot Reference
 
-Penpot reference file: [penpot.budget.interval-timeline](../../../penpot/budget/interval-timeline.penpot.md#interval-timeline)
+Penpot reference file: [penpot.budget.interval-timeline](../../../penpot/budget/components/interval-timeline.penpot.md#interval-timeline)
 
 ## Structure
 
