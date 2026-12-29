@@ -9,10 +9,14 @@ penpot/
 ├── agents.md
 ├── _index.md
 └── <file-name>/
-    └── <page-name>.penpot.md
+    ├── components/
+    │   └── <page-name>.penpot.md
+    └── screens/
+        └── <screen-name>.penpot.md
 ```
 
 - One directory per Penpot file, named in kebab-case after the file name.
+- A file directory may contain `components/` and `screens/` subdirectories grouping the page documents of that Penpot file: `components/` for component pages, `screens/` for reconstructed screen pages.
 - One Markdown file per page within the file directory, named `<page-name>.penpot.md` (kebab-case page name with the `.penpot.md` suffix). Every Markdown file that describes Penpot frames must end with `.penpot.md`.
 - `_index.md` is the catalogue of all documented files, pages, and IDs. Read it first and open only the page documents you need. Keep it updated when pages are added, renamed, or removed.
 - `AGENTS.md` documents the conventions and `_index.md` is the catalogue; neither describes frames, so they do not use the `.penpot.md` suffix.

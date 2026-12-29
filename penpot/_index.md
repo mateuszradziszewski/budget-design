@@ -1,4 +1,4 @@
-# Penpot Files, Pages, and Frames
+﻿# Penpot Files, Pages, and Frames
 
 Machine-maintained catalogue of the Penpot design files documented in this directory. Read this file first; open a page document only for the pages you need. Frame IDs for each page are listed in its page document. Document links use the page document ID as link text.
 
@@ -76,14 +76,22 @@ Machine-maintained catalogue of the Penpot design files documented in this direc
 
 | Page | Page ID | Document |
 |---|---|---|
-| Components/App Bar | `95299912-45cf-8092-8009-2a83821bfbcc` | [penpot.budget.app-bar](budget/app-bar.penpot.md) |
-| Components/Sidebar | `cadf1b11-0513-80dd-8009-2a9402381f3b` | [penpot.budget.sidebar](budget/sidebar.penpot.md) |
-| Components/Hierarchy Panel | `cadf1b11-0513-80dd-8009-2a95053921e5` | [penpot.budget.hierarchy-panel](budget/hierarchy-panel.penpot.md) |
-| Components/Details Panel | `cadf1b11-0513-80dd-8009-2a9508eca9ba` | [penpot.budget.details-panel](budget/details-panel.penpot.md) |
-| Components/Filter Selector | `cadf1b11-0513-80dd-8009-2a954b098788` | [penpot.budget.filter-selector](budget/filter-selector.penpot.md) |
-| Components/List Pagination | `cadf1b11-0513-80dd-8009-2a956de2dc57` | [penpot.budget.list-pagination](budget/list-pagination.penpot.md) |
-| Components/List Empty State | `cadf1b11-0513-80dd-8009-2a956e8027cc` | [penpot.budget.list-empty-state](budget/list-empty-state.penpot.md) |
-| Components/Loading Skeletons | `cadf1b11-0513-80dd-8009-2a9571440421` | [penpot.budget.loading-skeletons](budget/loading-skeletons.penpot.md) |
-| Components/Interval Timeline | `cadf1b11-0513-80dd-8009-2a96129169de` | [penpot.budget.interval-timeline](budget/interval-timeline.penpot.md) |
-| Components/Snackbar Feedback | `cadf1b11-0513-80dd-8009-2a967e0664b9` | [penpot.budget.snackbar-feedback](budget/snackbar-feedback.penpot.md) |
-| Components/Form Alerts | `cadf1b11-0513-80dd-8009-2a967f12f904` | [penpot.budget.form-alerts](budget/form-alerts.penpot.md) |
+| Components/App Bar | `95299912-45cf-8092-8009-2a83821bfbcc` | [penpot.budget.app-bar](budget/components/app-bar.penpot.md) |
+| Components/Sidebar | `cadf1b11-0513-80dd-8009-2a9402381f3b` | [penpot.budget.sidebar](budget/components/sidebar.penpot.md) |
+| Components/Hierarchy Panel | `cadf1b11-0513-80dd-8009-2a95053921e5` | [penpot.budget.hierarchy-panel](budget/components/hierarchy-panel.penpot.md) |
+| Components/Details Panel | `cadf1b11-0513-80dd-8009-2a9508eca9ba` | [penpot.budget.details-panel](budget/components/details-panel.penpot.md) |
+| Components/Filter Selector | `cadf1b11-0513-80dd-8009-2a954b098788` | [penpot.budget.filter-selector](budget/components/filter-selector.penpot.md) |
+| Components/List Pagination | `cadf1b11-0513-80dd-8009-2a956de2dc57` | [penpot.budget.list-pagination](budget/components/list-pagination.penpot.md) |
+| Components/List Empty State | `cadf1b11-0513-80dd-8009-2a956e8027cc` | [penpot.budget.list-empty-state](budget/components/list-empty-state.penpot.md) |
+| Components/Loading Skeletons | `cadf1b11-0513-80dd-8009-2a9571440421` | [penpot.budget.loading-skeletons](budget/components/loading-skeletons.penpot.md) |
+| Components/Interval Timeline | `cadf1b11-0513-80dd-8009-2a96129169de` | [penpot.budget.interval-timeline](budget/components/interval-timeline.penpot.md) |
+| Components/Snackbar Feedback | `cadf1b11-0513-80dd-8009-2a967e0664b9` | [penpot.budget.snackbar-feedback](budget/components/snackbar-feedback.penpot.md) |
+| Components/Form Alerts | `cadf1b11-0513-80dd-8009-2a967f12f904` | [penpot.budget.form-alerts](budget/components/form-alerts.penpot.md) |
+| Screens/Application Shell | `cadf1b11-0513-80dd-8009-2aa47b094f98` | [penpot.budget.application-shell](budget/screens/application-shell.penpot.md) |
+| Screens/Expense Taxonomy List | `cadf1b11-0513-80dd-8009-2aa47b0a75a7` | [penpot.budget.expense-taxonomy-list](budget/screens/expense-taxonomy-list.penpot.md) |
+| Screens/Bank Accounts List | `cadf1b11-0513-80dd-8009-2ab4ff401d3d` | [penpot.budget.bank-accounts-list](budget/screens/bank-accounts-list.penpot.md) |
+| Screens/Bank Account Settings | `6ea30e08-0bfe-806f-8009-2ad760866772` | [penpot.budget.bank-account-settings](budget/screens/bank-account-settings.penpot.md) |
+| Screens/Bank Account Record | `6ea30e08-0bfe-806f-8009-2ad87e6be73b` | [penpot.budget.bank-account-record](budget/screens/bank-account-record.penpot.md) |
+| Screens/Wallet Settings | `9447d75e-94b3-8061-8009-2b88afc1680d` | [penpot.budget.wallet-settings](budget/screens/wallet-settings.penpot.md) |
+| Screens/Wallet Record | `9447d75e-94b3-8061-8009-2b88afc9a8a3` | [penpot.budget.wallet-record](budget/screens/wallet-record.penpot.md) |
+| Screens/Wallets List | `6ea30e08-0bfe-806f-8009-2adedc535f9b` | [penpot.budget.wallets-list](budget/screens/wallets-list.penpot.md) |
