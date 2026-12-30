@@ -3,11 +3,6 @@
 - ID: `app.screen.wallets.settings`
 - Purpose: Edit settings of a single wallet — name, currency, usage timeline — and remove the wallet.
 - Layout: [`app.layout.main`](../../../layouts/main.layout.md#main-layout)
-- States: Default (In use or Not in use), Loading, Error, Validation Error, Confirmation Dialog Open, Currency Editing Enabled, Timeline Editing Enabled, Operation Failure
-
-## Penpot Reference
-
-Penpot reference file: [penpot.budget.wallet-settings](../../../../../penpot/budget/screens/wallet-settings.penpot.md#wallet-settings)
 
 ## States
 
@@ -22,6 +17,35 @@ Penpot reference file: [penpot.budget.wallet-settings](../../../../../penpot/bud
 | **Timeline Editing Enabled** | Confirming the timeline change dialog. | The dialog closes, the interval editor becomes enabled (date fields, remove control per interval, and "Add Interval"), and the "Change timeline" button is replaced with a Save submit button. | Interval date fields, per-interval remove controls, "Add Interval" button; Save disabled while the timeline is unchanged or invalid. |
 | **Operation Failure** | When a save operation fails. | A snackbar displays the failure message and the user remains on the settings screen: "Could not correct wallet name" for renaming, "Could not correct wallet currency" for changing currency, "Could not correct wallet usage timeline" for changing the timeline, and "Could not remove wallet" for removal. | User stays on the settings screen with the current controls intact. |
 
+## Penpot Reference
+
+- File ID: missing
+- Page ID: missing
+
+| State | Desktop | Tablet | Mobile |
+|---|---|---|---|
+| Default (In use or Not in use) | — | — | — |
+| Loading | — | — | — |
+| Error | — | — | — |
+| Validation Error | — | — | — |
+| Confirmation Dialog Open | — | — | — |
+| Currency Editing Enabled | — | — | — |
+| Timeline Editing Enabled | — | — | — |
+| Operation Failure | — | — | — |
+
+## Screenshots
+
+| State | Desktop | Tablet | Mobile |
+|---|---|---|---|
+| **Default (In use or Not in use)** | [Wallets settings - in use desktop](./wallets-settings.screenshot-desktop.png) | [Wallets settings - in use tablet](./wallets-settings.screenshot-tablet.png) | [Wallets settings - in use mobile](./wallets-settings.screenshot-mobile.png) |
+| **Loading** | [Wallets settings - loading desktop](./wallets-settings.loading.screenshot-desktop.png) | [Wallets settings - loading tablet](./wallets-settings.loading.screenshot-tablet.png) | [Wallets settings - loading mobile](./wallets-settings.loading.screenshot-mobile.png) |
+| **Error** | [Wallets settings - error desktop](./wallets-settings.error.screenshot-desktop.png) | [Wallets settings - error tablet](./wallets-settings.error.screenshot-tablet.png) | [Wallets settings - error mobile](./wallets-settings.error.screenshot-mobile.png) |
+| **Validation Error** | [Wallets settings - validation error desktop](./wallets-settings.validation-error.screenshot-desktop.png) | [Wallets settings - validation error tablet](./wallets-settings.validation-error.screenshot-tablet.png) | [Wallets settings - validation error mobile](./wallets-settings.validation-error.screenshot-mobile.png) |
+| **Confirmation Dialog Open** | [Wallets settings - confirmation dialog open desktop](./wallets-settings.confirmation-dialog-open.screenshot-desktop.png) | [Wallets settings - confirmation dialog open tablet](./wallets-settings.confirmation-dialog-open.screenshot-tablet.png) | [Wallets settings - confirmation dialog open mobile](./wallets-settings.confirmation-dialog-open.screenshot-mobile.png) |
+| **Currency Editing Enabled** | [Wallets settings - currency editing enabled desktop](./wallets-settings.currency-editing-enabled.screenshot-desktop.png) | [Wallets settings - currency editing enabled tablet](./wallets-settings.currency-editing-enabled.screenshot-tablet.png) | [Wallets settings - currency editing enabled mobile](./wallets-settings.currency-editing-enabled.screenshot-mobile.png) |
+| **Timeline Editing Enabled** | [Wallets settings - timeline editing enabled desktop](./wallets-settings.timeline-editing-enabled.screenshot-desktop.png) | [Wallets settings - timeline editing enabled tablet](./wallets-settings.timeline-editing-enabled.screenshot-tablet.png) | [Wallets settings - timeline editing enabled mobile](./wallets-settings.timeline-editing-enabled.screenshot-mobile.png) |
+| **Operation Failure** | [Wallets settings - operation failure desktop](./wallets-settings.operation-failure.screenshot-desktop.png) | [Wallets settings - operation failure tablet](./wallets-settings.operation-failure.screenshot-tablet.png) | [Wallets settings - operation failure mobile](./wallets-settings.operation-failure.screenshot-mobile.png) |
+
 ## Components
 
 - [`app.component.interval-timeline`](../../../components/interval-timeline.component.md#interval-timeline)
@@ -34,21 +58,6 @@ Penpot reference file: [penpot.budget.wallet-settings](../../../../../penpot/bud
 - [`mui.component.select`](../../../../3rd_party/mui/select.component.md#select)
 - [`mui.component.dialog`](../../../../3rd_party/mui/dialog.component.md#dialog)
 - [`mui.component.button`](../../../../3rd_party/mui/button.component.md#button)
-
-## Screenshots
-
-Every documented state must be captured at all configured viewport types (desktop, tablet, mobile). Captured screenshots are linked below; states not yet captured are marked accordingly.
-
-| State | Desktop | Tablet | Mobile |
-|---|---|---|---|
-| **Default (In use or Not in use)** | [Wallets settings - in use desktop](./wallets-settings.screenshot-desktop.png) | [Wallets settings - in use tablet](./wallets-settings.screenshot-tablet.png) | [Wallets settings - in use mobile](./wallets-settings.screenshot-mobile.png) |
-| **Loading** | [Wallets settings - loading desktop](./wallets-settings.loading.screenshot-desktop.png) | [Wallets settings - loading tablet](./wallets-settings.loading.screenshot-tablet.png) | [Wallets settings - loading mobile](./wallets-settings.loading.screenshot-mobile.png) |
-| **Error** | [Wallets settings - error desktop](./wallets-settings.error.screenshot-desktop.png) | [Wallets settings - error tablet](./wallets-settings.error.screenshot-tablet.png) | [Wallets settings - error mobile](./wallets-settings.error.screenshot-mobile.png) |
-| **Validation Error** | [Wallets settings - validation error desktop](./wallets-settings.validation-error.screenshot-desktop.png) | [Wallets settings - validation error tablet](./wallets-settings.validation-error.screenshot-tablet.png) | [Wallets settings - validation error mobile](./wallets-settings.validation-error.screenshot-mobile.png) |
-| **Confirmation Dialog Open** | [Wallets settings - confirmation dialog open desktop](./wallets-settings.confirmation-dialog-open.screenshot-desktop.png) | [Wallets settings - confirmation dialog open tablet](./wallets-settings.confirmation-dialog-open.screenshot-tablet.png) | [Wallets settings - confirmation dialog open mobile](./wallets-settings.confirmation-dialog-open.screenshot-mobile.png) |
-| **Currency Editing Enabled** | [Wallets settings - currency editing enabled desktop](./wallets-settings.currency-editing-enabled.screenshot-desktop.png) | [Wallets settings - currency editing enabled tablet](./wallets-settings.currency-editing-enabled.screenshot-tablet.png) | [Wallets settings - currency editing enabled mobile](./wallets-settings.currency-editing-enabled.screenshot-mobile.png) |
-| **Timeline Editing Enabled** | [Wallets settings - timeline editing enabled desktop](./wallets-settings.timeline-editing-enabled.screenshot-desktop.png) | [Wallets settings - timeline editing enabled tablet](./wallets-settings.timeline-editing-enabled.screenshot-tablet.png) | [Wallets settings - timeline editing enabled mobile](./wallets-settings.timeline-editing-enabled.screenshot-mobile.png) |
-| **Operation Failure** | [Wallets settings - operation failure desktop](./wallets-settings.operation-failure.screenshot-desktop.png) | [Wallets settings - operation failure tablet](./wallets-settings.operation-failure.screenshot-tablet.png) | [Wallets settings - operation failure mobile](./wallets-settings.operation-failure.screenshot-mobile.png) |
 
 ## Interactions
 

@@ -4,10 +4,6 @@
 - Source: MUI
 - Purpose: Top application bar.
 
-## Penpot Reference
-
-Penpot reference file: [penpot.mui.app-bar](../../../penpot/budget-material-ui-components/app-bar.penpot.md#app-bar)
-
 ## Structure
 
 | Element | Description |
@@ -15,6 +11,27 @@ Penpot reference file: [penpot.mui.app-bar](../../../penpot/budget-material-ui-c
 | Navigation toggle | Menu button that opens or closes the navigation area |
 | Branding | Application logo and title |
 | Theme mode toggle | Icon button at the right edge for switching colour mode |
+
+## Variants
+
+| Variant | Description |
+|---|---|
+| Default | Top application bar with the navigation toggle, branding, and theme mode toggle. |
+
+## States
+
+| State | Reached When | Description |
+|---|---|---|
+| Default | Displayed across the top of the application on every screen. | Shows the navigation toggle, application branding, and theme mode toggle. |
+
+## Penpot Reference
+
+- File ID: missing
+- Page ID: missing
+
+| Variant | State | Desktop | Tablet | Mobile |
+|---|---|---|---|---|
+| Default | Default | — | — | — |
 
 ## Behavior
 

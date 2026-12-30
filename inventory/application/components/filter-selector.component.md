@@ -3,11 +3,6 @@
 - ID: `app.component.filter-selector`
 - Source: Custom
 - Purpose: Filter bar and step-by-step filter builder used by the accounts and wallets list screens.
-- Composed components: [`mui.component.chip`](../../3rd_party/mui/chip.component.md#chip), [`mui.component.popover`](../../3rd_party/mui/popover.component.md#popover), [`mui.component.text-field`](../../3rd_party/mui/text-field.component.md#text-field), [`mui.component.list-item`](../../3rd_party/mui/list-item.component.md#list-item), [`mui.component.date-time`](../../3rd_party/mui/date-time.component.md#date-time)
-
-## Penpot Reference
-
-Penpot reference file: [penpot.budget.filter-selector](../../../penpot/budget/components/filter-selector.penpot.md#filter-selector)
 
 ## Structure
 
@@ -29,6 +24,39 @@ Supported list properties:
 | Accounts and wallets | Search | Text | Free-form text |
 | Accounts and wallets | Currency | Enum | Polski złoty, Dolar amerykański, Euro |
 | Accounts only | Closed at | Date | Calendar date selection |
+
+## Variants
+
+| Variant | Description |
+|---|---|
+| Default | Filter bar with a leading search icon and a wrapping row of chips. |
+
+## States
+
+| State | Reached When | Description |
+|---|---|---|
+| Default | No filters are applied and the builder is closed. | Shows the filter bar with the "Add filter" chip. |
+| Filter Builder Open | Clicking "Add filter". | Shows the builder popover advancing through Property, Operator, and Value stages; a partial filter chip shows progress. |
+| Filters Applied | At least one filter has been completed. | Shows applied filter chips and a "Clear all" chip alongside the "Add filter" chip. |
+
+## Penpot Reference
+
+- File ID: missing
+- Page ID: missing
+
+| Variant | State | Desktop | Tablet | Mobile |
+|---|---|---|---|---|
+| Default | Default | — | — | — |
+| Default | Filter Builder Open | — | — | — |
+| Default | Filters Applied | — | — | — |
+
+## Components
+
+- [`mui.component.chip`](../../3rd_party/mui/chip.component.md#chip)
+- [`mui.component.popover`](../../3rd_party/mui/popover.component.md#popover)
+- [`mui.component.text-field`](../../3rd_party/mui/text-field.component.md#text-field)
+- [`mui.component.list-item`](../../3rd_party/mui/list-item.component.md#list-item)
+- [`mui.component.date-time`](../../3rd_party/mui/date-time.component.md#date-time)
 
 ## Behavior
 

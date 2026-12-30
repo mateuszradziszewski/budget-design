@@ -3,11 +3,6 @@
 - ID: `app.screen.accounts.settings`
 - Purpose: Edit settings of a single bank account — name and description, currency, and usage timeline (close or reopen).
 - Layout: [`app.layout.main`](../../../layouts/main.layout.md#main-layout)
-- States: Default (Open or Closed), Loading, Error, Validation Error, Confirmation Dialog Open, Currency Editing Enabled, Close Date Enabled, Operation Failure
-
-## Penpot Reference
-
-Penpot reference file: [penpot.budget.bank-account-settings](../../../../../penpot/budget/screens/bank-account-settings.penpot.md#bank-account-settings)
 
 ## States
 
@@ -22,20 +17,23 @@ Penpot reference file: [penpot.budget.bank-account-settings](../../../../../penp
 | **Close Date Enabled** | Confirming the account closure dialog. | The dialog closes, the "Close Date" field becomes enabled, and the "Close account" button is replaced with a Save submit button. | "Close Date" field; Save disabled until the date is valid and the form is changed. |
 | **Operation Failure** | When a save operation fails. | A snackbar displays the failure message and the user remains on the settings screen: "Could not correct bank account name and description" for renaming, "Could not change bank account currency" for changing currency, "Could not close bank account" for closing, and "Could not reopen bank account" for reopening. | User stays on the settings screen with the current controls intact. |
 
-## Components
+## Penpot Reference
 
-- [`app.component.snackbar-feedback`](../../../components/snackbar-feedback.component.md#snackbar-feedback)
-- [`mui.component.typography`](../../../../3rd_party/mui/typography.component.md#typography)
-- [`mui.component.chip`](../../../../3rd_party/mui/chip.component.md#chip)
-- [`mui.component.paper`](../../../../3rd_party/mui/paper.component.md#paper)
-- [`mui.component.text-field`](../../../../3rd_party/mui/text-field.component.md#text-field)
-- [`mui.component.select`](../../../../3rd_party/mui/select.component.md#select)
-- [`mui.component.dialog`](../../../../3rd_party/mui/dialog.component.md#dialog)
-- [`mui.component.button`](../../../../3rd_party/mui/button.component.md#button)
+- File ID: missing
+- Page ID: missing
+
+| State | Desktop | Tablet | Mobile |
+|---|---|---|---|
+| Default (Open or Closed) | — | — | — |
+| Loading | — | — | — |
+| Error | — | — | — |
+| Validation Error | — | — | — |
+| Confirmation Dialog Open | — | — | — |
+| Currency Editing Enabled | — | — | — |
+| Close Date Enabled | — | — | — |
+| Operation Failure | — | — | — |
 
 ## Screenshots
-
-Every documented state must be captured at all configured viewport types (desktop, tablet, mobile). Captured screenshots are linked below; states not yet captured are marked accordingly.
 
 | State | Desktop | Tablet | Mobile |
 |---|---|---|---|
@@ -47,6 +45,17 @@ Every documented state must be captured at all configured viewport types (deskto
 | **Currency Editing Enabled** | [Accounts settings - currency editing enabled desktop](./accounts-settings.currency-editing-enabled.screenshot-desktop.png) | [Accounts settings - currency editing enabled tablet](./accounts-settings.currency-editing-enabled.screenshot-tablet.png) | [Accounts settings - currency editing enabled mobile](./accounts-settings.currency-editing-enabled.screenshot-mobile.png) |
 | **Close Date Enabled** | [Accounts settings - close date enabled desktop](./accounts-settings.close-date-enabled.screenshot-desktop.png) | [Accounts settings - close date enabled tablet](./accounts-settings.close-date-enabled.screenshot-tablet.png) | [Accounts settings - close date enabled mobile](./accounts-settings.close-date-enabled.screenshot-mobile.png) |
 | **Operation Failure** | [Accounts settings - operation failure desktop](./accounts-settings.operation-failure.screenshot-desktop.png) | [Accounts settings - operation failure tablet](./accounts-settings.operation-failure.screenshot-tablet.png) | [Accounts settings - operation failure mobile](./accounts-settings.operation-failure.screenshot-mobile.png) |
+
+## Components
+
+- [`app.component.snackbar-feedback`](../../../components/snackbar-feedback.component.md#snackbar-feedback)
+- [`mui.component.typography`](../../../../3rd_party/mui/typography.component.md#typography)
+- [`mui.component.chip`](../../../../3rd_party/mui/chip.component.md#chip)
+- [`mui.component.paper`](../../../../3rd_party/mui/paper.component.md#paper)
+- [`mui.component.text-field`](../../../../3rd_party/mui/text-field.component.md#text-field)
+- [`mui.component.select`](../../../../3rd_party/mui/select.component.md#select)
+- [`mui.component.dialog`](../../../../3rd_party/mui/dialog.component.md#dialog)
+- [`mui.component.button`](../../../../3rd_party/mui/button.component.md#button)
 
 ## Interactions
 

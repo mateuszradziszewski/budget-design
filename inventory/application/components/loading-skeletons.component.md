@@ -3,11 +3,6 @@
 - ID: `app.component.loading-skeletons`
 - Source: Custom
 - Purpose: Placeholder rows shown while a list or list page is loading.
-- Composed components: [`mui.component.skeleton`](../../3rd_party/mui/skeleton.component.md#skeleton)
-
-## Penpot Reference
-
-Penpot reference file: [penpot.budget.loading-skeletons](../../../penpot/budget/components/loading-skeletons.penpot.md#loading-skeletons)
 
 ## Structure
 
@@ -15,6 +10,35 @@ Penpot reference file: [penpot.budget.loading-skeletons](../../../penpot/budget/
 |---|---|
 | Skeleton row | Full-width rounded rectangular placeholder sized to occupy a list row. |
 | Skeleton group | Vertically repeated skeleton rows with spacing between them. |
+
+## Variants
+
+| Variant | Description |
+|---|---|
+| Default | Vertically stacked rounded skeleton rows. |
+
+## States
+
+| State | Reached When | Description |
+|---|---|---|
+| Initial Load | Before the initial list response arrives. | Five skeleton rows replace the complete list area, including the list action, filter selector, and pagination footer. |
+| Page Loading | A page of an already displayed list is loading. | Skeleton rows matching the current page size appear inside the list area; the list action, filter bar, and pagination footer remain. |
+| Loaded | Loading has finished. | Skeleton rows are replaced by list rows, the no-results state, or the empty state. |
+
+## Penpot Reference
+
+- File ID: missing
+- Page ID: missing
+
+| Variant | State | Desktop | Tablet | Mobile |
+|---|---|---|---|---|
+| Default | Initial Load | — | — | — |
+| Default | Page Loading | — | — | — |
+| Default | Loaded | — | — | — |
+
+## Components
+
+- [`mui.component.skeleton`](../../3rd_party/mui/skeleton.component.md#skeleton)
 
 ## Behavior
 

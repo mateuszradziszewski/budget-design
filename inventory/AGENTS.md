@@ -77,7 +77,11 @@ Document third-party components used by the application. Each third-party compon
 
 ### Penpot references
 
-The authoritative page and frame list lives in `penpot/<file>/<page>.penpot.md` (catalogued in [`penpot/_index.md`](../penpot/_index.md)). A component's `Penpot Reference` section must contain only `Penpot reference file: <link>`, where `<link>` points to the page document only and uses the page document ID as link text. Do not copy Page ID or Frame ID tables into inventory documents. If no page document exists yet, write "Not yet documented."
+Component and screen documents have a `Penpot Reference` section containing `File ID` and `Page ID` bullets followed by a table mapping variants and states to frame IDs per viewport. File and page names are not recorded there; see [`penpot/AGENTS.md`](../penpot/AGENTS.md).
+
+Every frame in the Budget Penpot file has a committed PNG export under `penpot/exports/frames/budget/<group>/<page>/<frame-name>.png`. Link each Budget frame ID in the table to its exported PNG using the frame ID as the link text, for example `[<frame-id>](../../../penpot/exports/frames/budget/components/<page>/<frame-name>.png)`. Use `—` where no frame exists for a cell. Imported MUI and Toolpad reference frames are not exported and remain plain frame IDs.
+
+Define component variants and states only in their dedicated `## Variants` and `## States` sections.
 
 ## Flows
 

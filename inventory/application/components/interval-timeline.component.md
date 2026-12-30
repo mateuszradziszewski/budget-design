@@ -3,11 +3,6 @@
 - ID: `app.component.interval-timeline`
 - Source: Custom
 - Purpose: Displays and edits a sequence of date intervals for wallet usage timelines and expense category applicability timelines.
-- Composed components: [`mui.component.button`](../../3rd_party/mui/button.component.md#button), [`mui.component.date-time`](../../3rd_party/mui/date-time.component.md#date-time), [`mui.component.typography`](../../3rd_party/mui/typography.component.md#typography)
-
-## Penpot Reference
-
-Penpot reference file: [penpot.budget.interval-timeline](../../../penpot/budget/components/interval-timeline.penpot.md#interval-timeline)
 
 ## Structure
 
@@ -18,6 +13,35 @@ Penpot reference file: [penpot.budget.interval-timeline](../../../penpot/budget/
 | Date axis | Shows "-∞" at the left, the timeline start and end dates in `DD-MM-YYYY` format, and "+∞" at the right. |
 | Interval editor | Stacked interval cards. Each card shows a colour dot matching its timeline bar, the interval label, and "Start Date (Optional)" and "End Date (Optional)" date fields. |
 | Interval actions | A delete control on each interval card and an "Add Interval" button below the cards; both are hidden while the editor is in its disabled read-only state. |
+
+## Variants
+
+| Variant | Description |
+|---|---|
+| Default | Horizontal timeline view with a date axis and an interval editor. |
+
+## States
+
+| State | Reached When | Description |
+|---|---|---|
+| Editing Enabled | Timeline editing is active. | Shows interval cards with enabled date fields, per-interval delete controls, and an "Add Interval" button; the timeline view updates as values change. |
+| Read-only Disabled | The editor is disabled. | Shows interval cards with disabled date fields; delete controls and the "Add Interval" button are hidden. |
+
+## Penpot Reference
+
+- File ID: missing
+- Page ID: missing
+
+| Variant | State | Desktop | Tablet | Mobile |
+|---|---|---|---|---|
+| Default | Editing Enabled | — | — | — |
+| Default | Read-only Disabled | — | — | — |
+
+## Components
+
+- [`mui.component.button`](../../3rd_party/mui/button.component.md#button)
+- [`mui.component.date-time`](../../3rd_party/mui/date-time.component.md#date-time)
+- [`mui.component.typography`](../../3rd_party/mui/typography.component.md#typography)
 
 ## Behavior
 

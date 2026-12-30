@@ -4,15 +4,34 @@
 - Source: MUI
 - Purpose: Boolean checkbox for the "Essential Cost of Living" flag on expense categories.
 
-## Penpot Reference
-
-Penpot reference file: [penpot.mui.checkbox](../../../penpot/budget-material-ui-components/checkbox.penpot.md#checkbox)
-
 ## Structure
 
 | Element | Description |
 |---|---|
 | Essential Cost of Living checkbox | Checkbox with the label "Essential Cost of Living", used in the new-category form and the category editor. |
+
+## Variants
+
+| Variant | Description |
+|---|---|
+| Default | "Essential Cost of Living" checkbox used in the new-category form and the category editor. |
+
+## States
+
+| State | Reached When | Description |
+|---|---|---|
+| Unchecked | The category is not marked as essential. | Checkbox is unchecked; it starts unchecked in the new-category form. |
+| Checked | The category is marked as essential. | Checkbox is checked; essential categories show a star indicator in the hierarchy. |
+
+## Penpot Reference
+
+- File ID: missing
+- Page ID: missing
+
+| Variant | State | Desktop | Tablet | Mobile |
+|---|---|---|---|---|
+| Default | Unchecked | — | — | — |
+| Default | Checked | — | — | — |
 
 ## Behavior
 

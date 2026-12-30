@@ -3,11 +3,6 @@
 - ID: `app.component.details-panel`
 - Source: Custom
 - Purpose: Displays the empty state or inline editor for the selected taxonomy node, or the form for creating a new group or category.
-- Composed components: [`mui.component.paper`](../../3rd_party/mui/paper.component.md#paper), [`mui.component.text-field`](../../3rd_party/mui/text-field.component.md#text-field), [`mui.component.button`](../../3rd_party/mui/button.component.md#button), [`mui.component.dialog`](../../3rd_party/mui/dialog.component.md#dialog), [`mui.component.typography`](../../3rd_party/mui/typography.component.md#typography), [`app.component.interval-timeline`](./interval-timeline.component.md#interval-timeline), [`app.component.form-alerts`](./form-alerts.component.md#form-alerts), [`mui.component.checkbox`](../../3rd_party/mui/checkbox.component.md#checkbox), [`mui.component.date-time`](../../3rd_party/mui/date-time.component.md#date-time), [`mui.component.divider`](../../3rd_party/mui/divider.component.md#divider), [`mui.component.alert`](../../3rd_party/mui/alert.component.md#alert)
-
-## Penpot Reference
-
-Penpot reference file: [penpot.budget.details-panel](../../../penpot/budget/components/details-panel.penpot.md#details-panel)
 
 ## Structure
 
@@ -19,6 +14,51 @@ Penpot reference file: [penpot.budget.details-panel](../../../penpot/budget/comp
 | Category editor | General form (Name, Description, disabled Group field, Essential Cost of Living checkbox, Save), Applicability timeline view and editor, and Danger Zone (Delete Category) |
 | New node forms | "New Group" and "New Category" forms with Create and Cancel actions |
 | Unsaved changes dialog | Confirmation dialog titled "Unsaved Changes" with "Discard" and "Cancel" actions |
+
+## Variants
+
+| Variant | Description |
+|---|---|
+| Default | Panel that shows either the empty state, an inline editor, or a new-node form in the Details area. |
+
+## States
+
+| State | Reached When | Description |
+|---|---|---|
+| Empty | No taxonomy node is selected. | Shows the "Details" title and the message "Select a group or category to edit." |
+| Group Editor | A group node is selected. | Shows the General form (Name, Description, Save) and Danger Zone (Delete Group or blocked-deletion warning). |
+| Category Editor | A category node is selected. | Shows the General form (Name, Description, disabled Group field, Essential Cost of Living checkbox, Save), Applicability timeline view and editor, and Danger Zone (Delete Category). |
+| New Group Form | Adding a new group. | Shows the "New Group" form with Create and Cancel actions. |
+| New Category Form | Adding a new category. | Shows the "New Category" form with Create and Cancel actions. |
+| Unsaved Changes Dialog | Selecting another node or cancelling while an editor has unsaved changes. | Shows the "Unsaved Changes" confirmation dialog with Discard and Cancel actions. |
+
+## Penpot Reference
+
+- File ID: missing
+- Page ID: missing
+
+| Variant | State | Desktop | Tablet | Mobile |
+|---|---|---|---|---|
+| Default | Empty | — | — | — |
+| Default | Group Editor | — | — | — |
+| Default | Category Editor | — | — | — |
+| Default | New Group Form | — | — | — |
+| Default | New Category Form | — | — | — |
+| Default | Unsaved Changes Dialog | — | — | — |
+
+## Components
+
+- [`mui.component.paper`](../../3rd_party/mui/paper.component.md#paper)
+- [`mui.component.text-field`](../../3rd_party/mui/text-field.component.md#text-field)
+- [`mui.component.button`](../../3rd_party/mui/button.component.md#button)
+- [`mui.component.dialog`](../../3rd_party/mui/dialog.component.md#dialog)
+- [`mui.component.typography`](../../3rd_party/mui/typography.component.md#typography)
+- [`app.component.interval-timeline`](./interval-timeline.component.md#interval-timeline)
+- [`app.component.form-alerts`](./form-alerts.component.md#form-alerts)
+- [`mui.component.checkbox`](../../3rd_party/mui/checkbox.component.md#checkbox)
+- [`mui.component.date-time`](../../3rd_party/mui/date-time.component.md#date-time)
+- [`mui.component.divider`](../../3rd_party/mui/divider.component.md#divider)
+- [`mui.component.alert`](../../3rd_party/mui/alert.component.md#alert)
 
 ## Behavior
 

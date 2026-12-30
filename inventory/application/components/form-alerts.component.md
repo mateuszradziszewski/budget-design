@@ -3,11 +3,6 @@
 - ID: `app.component.form-alerts`
 - Source: Custom
 - Purpose: Stacked inline error alerts shown at the top of forms for validation messages.
-- Composed components: [`mui.component.alert`](../../3rd_party/mui/alert.component.md#alert)
-
-## Penpot Reference
-
-Penpot reference file: [penpot.budget.form-alerts](../../../penpot/budget/components/form-alerts.penpot.md#form-alerts)
 
 ## Structure
 
@@ -15,6 +10,33 @@ Penpot reference file: [penpot.budget.form-alerts](../../../penpot/budget/compon
 |---|---|
 | Alert stack | Full-width vertical stack above the form fields. |
 | Error alert | One error-severity alert per validation message currently reported by the form. |
+
+## Variants
+
+| Variant | Description |
+|---|---|
+| Default | Full-width stack of error alerts shown at the top of a form. |
+
+## States
+
+| State | Reached When | Description |
+|---|---|---|
+| Validation Error | Form validation reports one or more messages. | Shows one error alert per validation message above the form fields. |
+| Hidden | The form has no validation errors. | No alert stack is rendered. |
+
+## Penpot Reference
+
+- File ID: missing
+- Page ID: missing
+
+| Variant | State | Desktop | Tablet | Mobile |
+|---|---|---|---|---|
+| Default | Validation Error | — | — | — |
+| Default | Hidden | — | — | — |
+
+## Components
+
+- [`mui.component.alert`](../../3rd_party/mui/alert.component.md#alert)
 
 ## Behavior
 

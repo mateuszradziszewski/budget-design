@@ -3,11 +3,6 @@
 - ID: `app.component.list-pagination`
 - Source: Custom
 - Purpose: Footer for the accounts and wallets lists that changes the number of rows per page and navigates between result pages.
-- Composed components: [`mui.component.select`](../../3rd_party/mui/select.component.md#select), [`mui.component.pagination`](../../3rd_party/mui/pagination.component.md#pagination)
-
-## Penpot Reference
-
-Penpot reference file: [penpot.budget.list-pagination](../../../penpot/budget/components/list-pagination.penpot.md#list-pagination)
 
 ## Structure
 
@@ -15,6 +10,36 @@ Penpot reference file: [penpot.budget.list-pagination](../../../penpot/budget/co
 |---|---|
 | Items per page selector | Right-aligned select labelled "Items per page" with options 3, 10, 25, and 50. Defaults to 10 on the accounts and wallets lists. |
 | Page controls | Standard numbered pagination controls placed beside the page-size selector; rendered only when there is more than one page. |
+
+## Variants
+
+| Variant | Description |
+|---|---|
+| Default | Right-aligned footer with an "Items per page" selector and optional page controls. |
+
+## States
+
+| State | Reached When | Description |
+|---|---|---|
+| Single Page | The list has zero or one page of results. | Shows only the "Items per page" selector. |
+| Multiple Pages | The list has more than one page of results. | Shows the "Items per page" selector and numbered page controls. |
+| Hidden | Initial load or the whole list is empty. | The footer is not shown. |
+
+## Penpot Reference
+
+- File ID: missing
+- Page ID: missing
+
+| Variant | State | Desktop | Tablet | Mobile |
+|---|---|---|---|---|
+| Default | Single Page | — | — | — |
+| Default | Multiple Pages | — | — | — |
+| Default | Hidden | — | — | — |
+
+## Components
+
+- [`mui.component.select`](../../3rd_party/mui/select.component.md#select)
+- [`mui.component.pagination`](../../3rd_party/mui/pagination.component.md#pagination)
 
 ## Behavior
 

@@ -4,15 +4,37 @@
 - Source: MUI
 - Purpose: Leading icon container for account and wallet list rows.
 
-## Penpot Reference
-
-Penpot reference file: [penpot.mui.avatar](../../../penpot/budget-material-ui-components/avatar.penpot.md#avatar)
-
 ## Structure
 
 | Element | Description |
 |---|---|
 | List row avatar | Circular avatar placed at the start of an account or wallet list row, next to the row text. |
+
+## Variants
+
+| Variant | Description |
+|---|---|
+| Account Avatar | Circular avatar displaying an account icon at the start of a bank account list row. |
+| Wallet Avatar | Circular avatar displaying a wallet icon at the start of a wallet list row. |
+
+## States
+
+| State | Reached When | Description |
+|---|---|---|
+| Default | The row is not loading. | Displays the account or wallet icon. |
+| Loading | The row is loading. | Replaces the icon with a small circular progress indicator; the row cannot be opened. |
+
+## Penpot Reference
+
+- File ID: missing
+- Page ID: missing
+
+| Variant | State | Desktop | Tablet | Mobile |
+|---|---|---|---|---|
+| Account Avatar | Default | — | — | — |
+| Account Avatar | Loading | — | — | — |
+| Wallet Avatar | Default | — | — | — |
+| Wallet Avatar | Loading | — | — | — |
 
 ## Behavior
 

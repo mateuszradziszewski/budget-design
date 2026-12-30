@@ -4,10 +4,6 @@
 - Source: MUI
 - Purpose: Standard MUI text input used in forms and filter selectors.
 
-## Penpot Reference
-
-Penpot reference file: [penpot.mui.text-field](../../../penpot/budget-material-ui-components/text-field.penpot.md#text-field)
-
 ## Structure
 
 | Type | Description |
@@ -15,6 +11,35 @@ Penpot reference file: [penpot.mui.text-field](../../../penpot/budget-material-u
 | Standard field | Full-width form field used for account, wallet, and taxonomy inputs |
 | Compact filter field | Small full-width input used as a search field in filter selectors |
 | Select-style field | Field presenting a disabled group selection in taxonomy forms |
+
+## Variants
+
+| Variant | Description |
+|---|---|
+| Standard Field | Full-width form field used for account, wallet, and taxonomy inputs. |
+| Compact Filter Field | Small full-width input used as a search field in filter selectors. |
+| Select-style Field | Field presenting a disabled group selection in taxonomy forms. |
+
+## States
+
+| State | Reached When | Description |
+|---|---|---|
+| Default | The field has no validation error. | Shows the field and any helper text. |
+| Error | The field value is invalid. | Shows an error state and explanatory helper text below the input. |
+
+## Penpot Reference
+
+- File ID: missing
+- Page ID: missing
+
+| Variant | State | Desktop | Tablet | Mobile |
+|---|---|---|---|---|
+| Standard Field | Default | — | — | — |
+| Standard Field | Error | — | — | — |
+| Compact Filter Field | Default | — | — | — |
+| Compact Filter Field | Error | — | — | — |
+| Select-style Field | Default | — | — | — |
+| Select-style Field | Error | — | — | — |
 
 ## Behavior
 

@@ -4,10 +4,6 @@
 - Source: MUI
 - Purpose: Modal dialog for confirmation prompts.
 
-## Penpot Reference
-
-Penpot reference file: [penpot.mui.dialog](../../../penpot/budget-material-ui-components/dialog.penpot.md#dialog)
-
 ## Structure
 
 | Element | Description |
@@ -16,6 +12,29 @@ Penpot reference file: [penpot.mui.dialog](../../../penpot/budget-material-ui-co
 | Message | Explanatory text for the confirmation |
 | Confirm action | Error-coloured filled button for the confirming action |
 | Cancel action | Default button that dismisses the dialog |
+
+## Variants
+
+| Variant | Description |
+|---|---|
+| Confirmation Dialog | Modal dialog with a title, explanatory message, error-coloured confirm action, and cancel action. |
+
+## States
+
+| State | Reached When | Description |
+|---|---|---|
+| Open | A confirmation prompt is active. | Shows the dialog over a dimmed background; dismissing or cancelling closes it without applying the change. |
+| Closed | No confirmation prompt is active. | The dialog is not shown. |
+
+## Penpot Reference
+
+- File ID: missing
+- Page ID: missing
+
+| Variant | State | Desktop | Tablet | Mobile |
+|---|---|---|---|---|
+| Confirmation Dialog | Open | — | — | — |
+| Confirmation Dialog | Closed | — | — | — |
 
 ## Behavior
 

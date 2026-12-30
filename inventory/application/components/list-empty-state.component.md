@@ -3,11 +3,6 @@
 - ID: `app.component.list-empty-state`
 - Source: Custom
 - Purpose: Full-area empty list call to action and inline no-results state for filtered lists.
-- Composed components: [`mui.component.typography`](../../3rd_party/mui/typography.component.md#typography), [`mui.component.button`](../../3rd_party/mui/button.component.md#button)
-
-## Penpot Reference
-
-Penpot reference file: [penpot.budget.list-empty-state](../../../penpot/budget/components/list-empty-state.penpot.md#list-empty-state)
 
 ## Structure
 
@@ -23,6 +18,34 @@ Observed copy:
 | Accounts with no accounts | "No bank accounts found" | "Get started by adding your first bank account." | "Add new bank account" |
 | Wallets with no wallets | "No wallets found" | "Get started by adding your first wallet." | "Add new wallet" |
 | Filtered accounts or wallets with no matches | "No items found" | "Get started by adding your first item" | None |
+
+## Variants
+
+| Variant | Description |
+|---|---|
+| Default | Centered empty or no-results message with or without an action button. |
+
+## States
+
+| State | Reached When | Description |
+|---|---|---|
+| Empty List | The unfiltered list contains no items. | Shows the centered list icon, title, message, and a contained add button that navigates to the create screen. |
+| Filtered No Results | The list has items but active filters match none. | Shows the centered list icon, title, and message with no action button; the list action and filter bar remain visible. |
+
+## Penpot Reference
+
+- File ID: missing
+- Page ID: missing
+
+| Variant | State | Desktop | Tablet | Mobile |
+|---|---|---|---|---|
+| Default | Empty List | — | — | — |
+| Default | Filtered No Results | — | — | — |
+
+## Components
+
+- [`mui.component.typography`](../../3rd_party/mui/typography.component.md#typography)
+- [`mui.component.button`](../../3rd_party/mui/button.component.md#button)
 
 ## Behavior
 

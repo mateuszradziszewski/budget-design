@@ -3,11 +3,6 @@
 - ID: `app.screen.expense-taxonomy.list`
 - Purpose: Display a hierarchical list of expense category groups and categories. The user can browse the tree, select a node to edit its details inline, add groups and categories, reorder siblings by drag-and-drop, and delete nodes.
 - Layout: [`app.layout.main`](../../../layouts/main.layout.md#main-layout)
-- States: Default, Empty, Loading, Node Selected (Group or Category), New Group Form, New Category Form, Timeline Editing, Validation Error, Unsaved Changes Dialog
-
-## Penpot Reference
-
-Penpot reference file: [penpot.budget.expense-taxonomy-list](../../../../../penpot/budget/screens/expense-taxonomy-list.penpot.md#expense-taxonomy-list)
 
 ## States
 
@@ -22,6 +17,37 @@ Penpot reference file: [penpot.budget.expense-taxonomy-list](../../../../../penp
 | **Timeline Editing** | Clicking "Edit Timeline" on a selected category. | The Applicability card expands with the interval editor: each interval card shows a coloured dot, its label (for example "Applicability interval 1"), a delete control, and enabled "Start Date (Optional)" and "End Date (Optional)" fields; below are an "Add Interval" button and "Save Timeline" and "Cancel" buttons. Clicking an interval in the timeline view scrolls to and highlights the matching editor card. | Interval "Start Date (Optional)" and "End Date (Optional)" fields; per-interval delete control; "Add Interval", "Save Timeline", and "Cancel" buttons. Cancel restores the previous timeline. |
 | **Validation Error** | Entering invalid values in the Details panel editors. | Form validation errors are shown in the Details panel. Name is required (maximum 255 characters), Description has a maximum of 1024 characters, and the applicability timeline requires at least one interval. | Submission is blocked while values are invalid. |
 | **Unsaved Changes Dialog** | Selecting another node or cancelling while an editor has unsaved changes. | A modal confirmation dialog titled "Unsaved Changes" shows the message "You have unsaved changes. If you leave, they will be discarded." | "Discard" confirming action discards the edits and completes the selection change; "Cancel" keeps the editor open. |
+
+## Penpot Reference
+
+- File ID: missing
+- Page ID: missing
+
+| State | Desktop | Tablet | Mobile |
+|---|---|---|---|
+| Default | — | — | — |
+| Empty | — | — | — |
+| Loading | — | — | — |
+| Node Selected (Group or Category) | — | — | — |
+| New Group Form | — | — | — |
+| New Category Form | — | — | — |
+| Timeline Editing | — | — | — |
+| Validation Error | — | — | — |
+| Unsaved Changes Dialog | — | — | — |
+
+## Screenshots
+
+| State | Desktop | Tablet | Mobile |
+|---|---|---|---|
+| **Default** | [Expense Taxonomy list - default desktop](./expenseTaxonomy-list.screenshot-desktop.png) | [Expense Taxonomy list - default tablet](./expenseTaxonomy-list.screenshot-tablet.png) | [Expense Taxonomy list - default mobile](./expenseTaxonomy-list.screenshot-mobile.png) |
+| **Empty** | [Expense Taxonomy list - empty desktop](./expenseTaxonomy-list.empty.screenshot-desktop.png) | [Expense Taxonomy list - empty tablet](./expenseTaxonomy-list.empty.screenshot-tablet.png) | [Expense Taxonomy list - empty mobile](./expenseTaxonomy-list.empty.screenshot-mobile.png) |
+| **Loading** | [Expense Taxonomy list - loading desktop](./expenseTaxonomy-list.loading.screenshot-desktop.png) | [Expense Taxonomy list - loading tablet](./expenseTaxonomy-list.loading.screenshot-tablet.png) | [Expense Taxonomy list - loading mobile](./expenseTaxonomy-list.loading.screenshot-mobile.png) |
+| **Node Selected (Group or Category)** | [Expense Taxonomy list - node selected desktop](./expenseTaxonomy-list.node-selected.screenshot-desktop.png) | [Expense Taxonomy list - node selected tablet](./expenseTaxonomy-list.node-selected.screenshot-tablet.png) | [Expense Taxonomy list - node selected mobile](./expenseTaxonomy-list.node-selected.screenshot-mobile.png) |
+| **New Group Form** | [Expense Taxonomy list - new group form desktop](./expenseTaxonomy-list.new-group-form.screenshot-desktop.png) | [Expense Taxonomy list - new group form tablet](./expenseTaxonomy-list.new-group-form.screenshot-tablet.png) | [Expense Taxonomy list - new group form mobile](./expenseTaxonomy-list.new-group-form.screenshot-mobile.png) |
+| **New Category Form** | [Expense Taxonomy list - new category form desktop](./expenseTaxonomy-list.new-category-form.screenshot-desktop.png) | [Expense Taxonomy list - new category form tablet](./expenseTaxonomy-list.new-category-form.screenshot-tablet.png) | [Expense Taxonomy list - new category form mobile](./expenseTaxonomy-list.new-category-form.screenshot-mobile.png) |
+| **Timeline Editing** | [Expense Taxonomy list - timeline editing desktop](./expenseTaxonomy-list.timeline-editing.screenshot-desktop.png) | [Expense Taxonomy list - timeline editing tablet](./expenseTaxonomy-list.timeline-editing.screenshot-tablet.png) | [Expense Taxonomy list - timeline editing mobile](./expenseTaxonomy-list.timeline-editing.screenshot-mobile.png) |
+| **Validation Error** | [Expense Taxonomy list - validation error desktop](./expenseTaxonomy-list.validation-error.screenshot-desktop.png) | [Expense Taxonomy list - validation error tablet](./expenseTaxonomy-list.validation-error.screenshot-tablet.png) | [Expense Taxonomy list - validation error mobile](./expenseTaxonomy-list.validation-error.screenshot-mobile.png) |
+| **Unsaved Changes Dialog** | [Expense Taxonomy list - unsaved changes dialog desktop](./expenseTaxonomy-list.unsaved-changes-dialog.screenshot-desktop.png) | [Expense Taxonomy list - unsaved changes dialog tablet](./expenseTaxonomy-list.unsaved-changes-dialog.screenshot-tablet.png) | [Expense Taxonomy list - unsaved changes dialog mobile](./expenseTaxonomy-list.unsaved-changes-dialog.screenshot-mobile.png) |
 
 ## Components
 
@@ -39,22 +65,6 @@ Penpot reference file: [penpot.budget.expense-taxonomy-list](../../../../../penp
 - [`mui.component.date-time`](../../../../3rd_party/mui/date-time.component.md#date-time)
 - [`mui.component.divider`](../../../../3rd_party/mui/divider.component.md#divider)
 - [`mui.component.alert`](../../../../3rd_party/mui/alert.component.md#alert)
-
-## Screenshots
-
-Every documented state must be captured at all configured viewport types (desktop, tablet, mobile). Captured screenshots are linked below; states not yet captured are marked accordingly.
-
-| State | Desktop | Tablet | Mobile |
-|---|---|---|---|
-| **Default** | [Expense Taxonomy list - default desktop](./expenseTaxonomy-list.screenshot-desktop.png) | [Expense Taxonomy list - default tablet](./expenseTaxonomy-list.screenshot-tablet.png) | [Expense Taxonomy list - default mobile](./expenseTaxonomy-list.screenshot-mobile.png) |
-| **Empty** | [Expense Taxonomy list - empty desktop](./expenseTaxonomy-list.empty.screenshot-desktop.png) | [Expense Taxonomy list - empty tablet](./expenseTaxonomy-list.empty.screenshot-tablet.png) | [Expense Taxonomy list - empty mobile](./expenseTaxonomy-list.empty.screenshot-mobile.png) |
-| **Loading** | [Expense Taxonomy list - loading desktop](./expenseTaxonomy-list.loading.screenshot-desktop.png) | [Expense Taxonomy list - loading tablet](./expenseTaxonomy-list.loading.screenshot-tablet.png) | [Expense Taxonomy list - loading mobile](./expenseTaxonomy-list.loading.screenshot-mobile.png) |
-| **Node Selected (Group or Category)** | [Expense Taxonomy list - node selected desktop](./expenseTaxonomy-list.node-selected.screenshot-desktop.png) | [Expense Taxonomy list - node selected tablet](./expenseTaxonomy-list.node-selected.screenshot-tablet.png) | [Expense Taxonomy list - node selected mobile](./expenseTaxonomy-list.node-selected.screenshot-mobile.png) |
-| **New Group Form** | [Expense Taxonomy list - new group form desktop](./expenseTaxonomy-list.new-group-form.screenshot-desktop.png) | [Expense Taxonomy list - new group form tablet](./expenseTaxonomy-list.new-group-form.screenshot-tablet.png) | [Expense Taxonomy list - new group form mobile](./expenseTaxonomy-list.new-group-form.screenshot-mobile.png) |
-| **New Category Form** | [Expense Taxonomy list - new category form desktop](./expenseTaxonomy-list.new-category-form.screenshot-desktop.png) | [Expense Taxonomy list - new category form tablet](./expenseTaxonomy-list.new-category-form.screenshot-tablet.png) | [Expense Taxonomy list - new category form mobile](./expenseTaxonomy-list.new-category-form.screenshot-mobile.png) |
-| **Timeline Editing** | [Expense Taxonomy list - timeline editing desktop](./expenseTaxonomy-list.timeline-editing.screenshot-desktop.png) | [Expense Taxonomy list - timeline editing tablet](./expenseTaxonomy-list.timeline-editing.screenshot-tablet.png) | [Expense Taxonomy list - timeline editing mobile](./expenseTaxonomy-list.timeline-editing.screenshot-mobile.png) |
-| **Validation Error** | [Expense Taxonomy list - validation error desktop](./expenseTaxonomy-list.validation-error.screenshot-desktop.png) | [Expense Taxonomy list - validation error tablet](./expenseTaxonomy-list.validation-error.screenshot-tablet.png) | [Expense Taxonomy list - validation error mobile](./expenseTaxonomy-list.validation-error.screenshot-mobile.png) |
-| **Unsaved Changes Dialog** | [Expense Taxonomy list - unsaved changes dialog desktop](./expenseTaxonomy-list.unsaved-changes-dialog.screenshot-desktop.png) | [Expense Taxonomy list - unsaved changes dialog tablet](./expenseTaxonomy-list.unsaved-changes-dialog.screenshot-tablet.png) | [Expense Taxonomy list - unsaved changes dialog mobile](./expenseTaxonomy-list.unsaved-changes-dialog.screenshot-mobile.png) |
 
 ## Interactions
 

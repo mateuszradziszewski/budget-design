@@ -4,16 +4,35 @@
 - Source: MUI
 - Purpose: Numbered page navigation for multi-page lists.
 
-## Penpot Reference
-
-Penpot reference file: [penpot.mui.pagination](../../../penpot/budget-material-ui-components/pagination.penpot.md#pagination)
-
 ## Structure
 
 | Element | Description |
 |---|---|
 | Page controls | Numbered page buttons with previous/next navigation and a highlighted current page. |
 | Count | Total number of pages derived from the matching item count and selected page size. |
+
+## Variants
+
+| Variant | Description |
+|---|---|
+| Numbered Pagination | Numbered page buttons with previous/next navigation and a highlighted current page. |
+
+## States
+
+| State | Reached When | Description |
+|---|---|---|
+| Visible | The list has more than one page. | Shows the page controls and highlighted current page. |
+| Hidden | The list has zero or one page. | Page controls are not shown. |
+
+## Penpot Reference
+
+- File ID: missing
+- Page ID: missing
+
+| Variant | State | Desktop | Tablet | Mobile |
+|---|---|---|---|---|
+| Numbered Pagination | Visible | — | — | — |
+| Numbered Pagination | Hidden | — | — | — |
 
 ## Behavior
 

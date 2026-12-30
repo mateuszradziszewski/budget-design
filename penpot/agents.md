@@ -6,19 +6,20 @@ Documents the structure of Penpot design files used by the Budget application.
 
 ```text
 penpot/
-├── agents.md
+├── AGENTS.md
 ├── _index.md
-└── <file-name>/
-    ├── components/
-    │   └── <page-name>.penpot.md
-    └── screens/
-        └── <screen-name>.penpot.md
+├── exports/
+│   └── frames/
+│       └── budget/
+│           └── <group>/<page>/<frame-name>.png
+└── budget-material-ui-components/
+    └── <component>.penpot.md
 ```
 
-- One directory per Penpot file, named in kebab-case after the file name.
-- A file directory may contain `components/` and `screens/` subdirectories grouping the page documents of that Penpot file: `components/` for component pages, `screens/` for reconstructed screen pages.
-- One Markdown file per page within the file directory, named `<page-name>.penpot.md` (kebab-case page name with the `.penpot.md` suffix). Every Markdown file that describes Penpot frames must end with `.penpot.md`.
-- `_index.md` is the catalogue of all documented files, pages, and IDs. Read it first and open only the page documents you need. Keep it updated when pages are added, renamed, or removed.
+- `penpot/` holds page documents only for unreferenced reference pages (currently the remaining MUI pages catalogued in `_index.md`). Penpot metadata for Budget components and screens, and for referenced MUI and Toolpad pages, lives in the owning inventory document under `inventory/`.
+- Do not create page documents for inventory components or screens. Their `Penpot Reference` section records the File ID, Page ID, and frame-ID table directly.
+- Remaining page documents use `<page-name>.penpot.md` in kebab-case. Every Markdown file that describes Penpot frames must end with `.penpot.md`.
+- `_index.md` is the catalogue of remaining documented reference files, pages, and IDs. Keep it updated when documents are added, renamed, or removed.
 - `AGENTS.md` documents the conventions and `_index.md` is the catalogue; neither describes frames, so they do not use the `.penpot.md` suffix.
 
 ## Page file template
@@ -52,12 +53,12 @@ Describe what the page contains and its purpose within the design.
 ## Rules and conventions
 
 1. **One component per page.** Each Penpot page documents a single component. Viewport-variant frames (desktop, tablet, mobile) for that component live on the same page, not on separate pages.
-2. **Kebab-case names.** File directories and page file names use kebab-case with the `.penpot.md` suffix (`dashboard-layout.penpot.md`, not `Dashboard Layout.md`). Every Markdown file describing Penpot frames must end with `.penpot.md`.
-3. **Page document IDs.** Every `.penpot.md` file declares one unique ID in the format `penpot.<provider>.<component>` (for example `penpot.mui.app-bar`, `penpot.toolpad.dashboard-layout`). `<provider>` is the design library or file provider (`mui`, `toolpad`); `<component>` is the kebab-case component name matching the filename. Declare the ID once in the page document itself.
-4. **Link with IDs.** All links to `.penpot.md` files use the target page document's ID as the plain link text, never the page name or filename, for example [penpot.mui.app-bar](budget-material-ui-components/app-bar.penpot.md#app-bar). Link to the page document, optionally with its main heading anchor.
-5. **Stable Penpot IDs.** Always record Penpot object IDs for files, pages, and frames. These are the authoritative references used by component inventory documents.
-6. **Reference from component files.** Component inventory files (`*.component.md`) have a `Penpot Reference` section that contains only `Penpot reference file: <link>`, where `<link>` points to the page documentation file and uses the page document ID as link text.
-7. **Do not duplicate frame content.** The page file lists and describes frames; it does not replicate internal shape-level details. Component inventory documents describe visual structure and behavior.
+2. **Kebab-case names.** File directories and page file names use kebab-case with the `.penpot.md` suffix (`accordion.penpot.md`, not `Accordion.md`). Every Markdown file describing Penpot frames must end with `.penpot.md`.
+3. **Page document IDs.** Every `.penpot.md` file declares one unique ID in the format `penpot.<provider>.<component>` (for example `penpot.mui.accordion`). `<provider>` is the design library or file provider (`mui`); `<component>` is the kebab-case component name matching the filename. Declare the ID once in the page document itself.
+4. **Link with IDs.** Any remaining links to `.penpot.md` files use the target page document's ID as the plain link text, never the page name or filename. Inventory component and screen documents do not link to page documents.
+5. **Stable Penpot IDs.** Always record Penpot object IDs for files, pages, and frames in the owning inventory document's `Penpot Reference` section or the remaining reference page document.
+6. **Reference from inventory files.** Component and screen inventory files have a `Penpot Reference` section containing `File ID` and `Page ID` bullets and a table mapping variants/states to frame IDs per viewport. Link each Budget frame ID to its exported PNG (see [Frame exports](#frame-exports)); imported MUI and Toolpad reference frames remain plain frame IDs.
+7. **Do not duplicate frame content.** Page documents list and describe reference frames without replicating internal shape-level details. Inventory component and screen documents describe visual structure, variants, states, and behavior.
 8. **Standard viewport dimensions.** All component pages use the [standard viewport dimensions](../AGENTS.md#standard-viewport-dimensions) defined in the root `AGENTS.md`. Do not record per-frame dimensions.
 
 ## File and page organization
@@ -90,6 +91,20 @@ Top-level prefixes group related pages within a file:
 - Pages with no parent group use a plain name without `/` (e.g. `expense-taxonomy`).
 - The same naming appears in the `Page` column of [`_index.md`](./_index.md) so the catalogue stays consistent with the file's page list.
 - Agents must not rename, move, or delete existing pages without authorization.
+
+## Frame exports
+
+Every top-level frame on every page in the Budget file must have a committed PNG export, exported at 1× and frame-only (no surrounding canvas), stored at:
+
+`penpot/exports/frames/budget/<group>/<page>/<frame-name>.png`
+
+- `<group>` matches the page prefix in kebab-case: `components`, `screens`, `layouts`, or `flows`.
+- `<page>` matches the kebab-case page name used in the owning inventory document's `Penpot Reference` section.
+- `<frame-name>` is the kebab-case Penpot frame name. If two frames on a page map to the same filename, stop and report the collision instead of overwriting.
+- Re-export and replace the PNG whenever the frame changes.
+- Link each exported frame's ID in its owning component or screen inventory document to the PNG using a relative path.
+- Imported reference files (`Budget Material UI Components`, `Toolpad`) are not exported.
+- Raw `.penpot` file snapshots under `penpot/exports/` do not substitute for frame exports.
 
 ## Frame conventions
 

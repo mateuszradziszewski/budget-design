@@ -3,11 +3,6 @@
 - ID: `app.component.hierarchy-panel`
 - Source: Custom
 - Purpose: Displays the expense taxonomy tree of groups and categories.
-- Composed components: [`mui.component.paper`](../../3rd_party/mui/paper.component.md#paper), [`mui.component.button`](../../3rd_party/mui/button.component.md#button), [`mui.component.typography`](../../3rd_party/mui/typography.component.md#typography)
-
-## Penpot Reference
-
-Penpot reference file: [penpot.budget.hierarchy-panel](../../../penpot/budget/components/hierarchy-panel.penpot.md#hierarchy-panel)
 
 ## Structure
 
@@ -20,6 +15,43 @@ Penpot reference file: [penpot.budget.hierarchy-panel](../../../penpot/budget/co
 | Add Category control | "Add Category" button associated with a group |
 | Empty state | "No taxonomy groups" message when no groups exist |
 | Loading state | Spinner with "Loading taxonomy..." |
+
+## Variants
+
+| Variant | Description |
+|---|---|
+| Default | Expense taxonomy tree panel with a header and tree content. |
+
+## States
+
+| State | Reached When | Description |
+|---|---|---|
+| Loading | Taxonomy data is loading. | Shows a spinner with "Loading taxonomy...". |
+| Empty | No taxonomy groups exist. | Shows "No taxonomy groups". |
+| Default | Taxonomy is loaded with no node selected. | Shows the "Hierarchy" header, "Add Group" button, and group rows; expanded groups show category rows. |
+| Expanded | A group is expanded. | Shows the group's category rows loaded on demand. |
+| Node Selected | A node is selected. | Highlights the selected row; selection populates the details panel. |
+| Reordered | Dragging a node reorders siblings. | Persists the new order of sibling groups or categories. |
+
+## Penpot Reference
+
+- File ID: missing
+- Page ID: missing
+
+| Variant | State | Desktop | Tablet | Mobile |
+|---|---|---|---|---|
+| Default | Loading | — | — | — |
+| Default | Empty | — | — | — |
+| Default | Default | — | — | — |
+| Default | Expanded | — | — | — |
+| Default | Node Selected | — | — | — |
+| Default | Reordered | — | — | — |
+
+## Components
+
+- [`mui.component.paper`](../../3rd_party/mui/paper.component.md#paper)
+- [`mui.component.button`](../../3rd_party/mui/button.component.md#button)
+- [`mui.component.typography`](../../3rd_party/mui/typography.component.md#typography)
 
 ## Behavior
 

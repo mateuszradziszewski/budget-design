@@ -4,15 +4,32 @@
 - Source: MUI
 - Purpose: Placeholder shape shown while list content is loading.
 
-## Penpot Reference
-
-Penpot reference file: [penpot.mui.skeleton](../../../penpot/budget-material-ui-components/skeleton.penpot.md#skeleton)
-
 ## Structure
 
 | Element | Description |
 |---|---|
 | Rounded skeleton row | Rounded rectangular placeholder sized to occupy a list row. |
+
+## Variants
+
+| Variant | Description |
+|---|---|
+| Rounded Skeleton Row | Rounded rectangular placeholder sized to occupy a list row. |
+
+## States
+
+| State | Reached When | Description |
+|---|---|---|
+| Loading | List content is loading. | Shows rounded skeleton rows in place of list rows. |
+
+## Penpot Reference
+
+- File ID: missing
+- Page ID: missing
+
+| Variant | State | Desktop | Tablet | Mobile |
+|---|---|---|---|---|
+| Rounded Skeleton Row | Loading | — | — | — |
 
 ## Behavior
 

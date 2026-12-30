@@ -3,11 +3,6 @@
 - ID: `app.component.snackbar-feedback`
 - Source: Custom
 - Purpose: Application-wide transient message shown after operations succeed or fail.
-- Composed components: [`mui.component.snackbar`](../../3rd_party/mui/snackbar.component.md#snackbar), [`mui.component.alert`](../../3rd_party/mui/alert.component.md#alert)
-
-## Penpot Reference
-
-Penpot reference file: [penpot.budget.snackbar-feedback](../../../penpot/budget/components/snackbar-feedback.penpot.md#snackbar-feedback)
 
 ## Structure
 
@@ -15,6 +10,37 @@ Penpot reference file: [penpot.budget.snackbar-feedback](../../../penpot/budget/
 |---|---|
 | Snackbar host | Contains one alert at a time and appears above the application content. |
 | Feedback alert | Displays the message and a close action; severity is supplied with the message. |
+
+## Variants
+
+| Variant | Description |
+|---|---|
+| Info | Success feedback message presented with info severity. |
+| Error | Failure feedback message presented with error severity. |
+
+## States
+
+| State | Reached When | Description |
+|---|---|---|
+| Visible | An operation message is shown. | Displays the message in a snackbar alert with a close action; a later message replaces it. |
+| Dismissed | After 3000 ms, the close action, or Escape. | The message is removed. |
+
+## Penpot Reference
+
+- File ID: missing
+- Page ID: missing
+
+| Variant | State | Desktop | Tablet | Mobile |
+|---|---|---|---|---|
+| Info | Visible | — | — | — |
+| Info | Dismissed | — | — | — |
+| Error | Visible | — | — | — |
+| Error | Dismissed | — | — | — |
+
+## Components
+
+- [`mui.component.snackbar`](../../3rd_party/mui/snackbar.component.md#snackbar)
+- [`mui.component.alert`](../../3rd_party/mui/alert.component.md#alert)
 
 ## Behavior
 

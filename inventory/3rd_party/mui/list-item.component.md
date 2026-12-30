@@ -4,16 +4,35 @@
 - Source: MUI
 - Purpose: Row items for lists and selectable option lists.
 
-## Penpot Reference
-
-Penpot reference file: [penpot.mui.list](../../../penpot/budget-material-ui-components/list.penpot.md#list)
-
 ## Structure
 
 | Element | Description |
 |---|---|
 | List row | Row containing an avatar or icon, primary text, and a clickable region |
 | Option row | Selectable row used in filter option lists |
+
+## Variants
+
+| Variant | Description |
+|---|---|
+| List Row | Row containing an avatar or icon, primary text, and a clickable region. |
+| Option Row | Selectable row used in filter option lists. |
+
+## States
+
+| State | Reached When | Description |
+|---|---|---|
+| Default | The row is displayed. | Renders the row content. |
+
+## Penpot Reference
+
+- File ID: missing
+- Page ID: missing
+
+| Variant | State | Desktop | Tablet | Mobile |
+|---|---|---|---|---|
+| List Row | Default | — | — | — |
+| Option Row | Default | — | — | — |
 
 ## Behavior
 

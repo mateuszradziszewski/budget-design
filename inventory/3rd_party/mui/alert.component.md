@@ -4,10 +4,6 @@
 - Source: MUI
 - Purpose: Inline message banner for validation errors, warnings, and snackbar feedback.
 
-## Penpot Reference
-
-Penpot reference file: [penpot.mui.alert](../../../penpot/budget-material-ui-components/alert.penpot.md#alert)
-
 ## Structure
 
 | Element | Description |
@@ -15,6 +11,35 @@ Penpot reference file: [penpot.mui.alert](../../../penpot/budget-material-ui-com
 | Inline form alert | Error-severity alert without a close action, shown in a stacked layout above form fields. |
 | Snackbar alert | Alert inside a snackbar, with a close action and the snackbar message's severity (`info` or `error`). |
 | Warning alert | Warning-severity alert shown in the Danger Zone of a taxonomy group that still contains categories. |
+
+## Variants
+
+| Variant | Description |
+|---|---|
+| Inline Form Alert | Error-severity alert without a close action, shown in a stacked layout above form fields. |
+| Snackbar Alert | Alert inside a snackbar with a close action and the snackbar message severity (info or error). |
+| Warning Alert | Warning-severity alert shown in the Danger Zone of a taxonomy group that still contains categories. |
+
+## States
+
+| State | Reached When | Description |
+|---|---|---|
+| Visible | An error, warning, or operation message is shown. | Displays the alert with its severity styling. |
+| Hidden | Validation errors are resolved or a snackbar is dismissed. | The alert is not shown. |
+
+## Penpot Reference
+
+- File ID: missing
+- Page ID: missing
+
+| Variant | State | Desktop | Tablet | Mobile |
+|---|---|---|---|---|
+| Inline Form Alert | Visible | — | — | — |
+| Inline Form Alert | Hidden | — | — | — |
+| Snackbar Alert | Visible | — | — | — |
+| Snackbar Alert | Hidden | — | — | — |
+| Warning Alert | Visible | — | — | — |
+| Warning Alert | Hidden | — | — | — |
 
 ## Behavior
 
