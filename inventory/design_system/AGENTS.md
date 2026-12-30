@@ -10,6 +10,10 @@
 design_system/
 ├── AGENTS.md
 ├── _index.md
+├── custom/                  # Domain-agnostic reusable components
+│   ├── AGENTS.md
+│   ├── _index.md
+│   └── <component>.component.md
 └── 3rd_party/
     ├── mui/       (AGENTS.md, _index.md, <component>.component.md)
     └── toolpad/   (AGENTS.md, _index.md, <component>.component.md)
@@ -18,6 +22,7 @@ design_system/
 - `tokens/` — Color palette, typography scale, spacing scale, elevation/shadow, breakpoints, and other foundational design tokens extracted from the application theme.
 - `primitives/` — Visual primitives and atomic elements (e.g., icon set, divider styles, surface treatments) not covered by third-party component documentation.
 - `patterns/` — Reusable interaction patterns, layout conventions, and compositional rules observed across screens.
+- `custom/` — Domain-agnostic reusable components built by the application team. Generic UI building blocks (app bar, sidebar, filter selector, list pagination, etc.) not tied to any specific business domain. See [`custom/AGENTS.md`](./custom/AGENTS.md).
 - `3rd_party/` — Third-party component documentation (MUI, Toolpad), organized by library. These form the component foundation the application builds on.
 
 Sections without documents yet are future placeholders. Do not create stub files; create a document only when there is observed content to record.

@@ -7,9 +7,9 @@
 ## Structure
 
 - **App bar**: top bar with navigation toggle, application branding, and theme mode toggle.
-  - [`app.component.app-bar`](../components/app-bar.component.md#app-bar)
+  - [`app.component.app-bar`](../../design_system/custom/app-bar.component.md#app-bar)
 - **Sidebar**: navigation drawer — expanded on desktop, collapsed icon rail on tablet, and hidden or overlay navigation on mobile.
-  - [`app.component.sidebar`](../components/sidebar.component.md#sidebar)
+  - [`app.component.sidebar`](../../design_system/custom/sidebar.component.md#sidebar)
 - **Content outlet**: renders the active feature screen inside a content container that shows the section breadcrumb and page heading.
   - [`toolpad.component.page-container`](../../design_system/3rd_party/toolpad/page-container.component.md#page-container)
 

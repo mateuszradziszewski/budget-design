@@ -46,7 +46,7 @@ A snackbar shows "Could not change bank account currency"; the user remains on t
 
 ## Related Components
 
-- [`app.component.snackbar-feedback`](../../components/snackbar-feedback.component.md#snackbar-feedback)
+- [`app.component.snackbar-feedback`](../../../design_system/custom/snackbar-feedback.component.md#snackbar-feedback)
 - [`mui.component.dialog`](../../../design_system/3rd_party/mui/dialog.component.md#dialog)
 - [`mui.component.select`](../../../design_system/3rd_party/mui/select.component.md#select)
 - [`mui.component.button`](../../../design_system/3rd_party/mui/button.component.md#button)

@@ -48,7 +48,7 @@
 
 ## Components
 
-- [`app.component.snackbar-feedback`](../../../components/snackbar-feedback.component.md#snackbar-feedback)
+- [`app.component.snackbar-feedback`](../../../../design_system/custom/snackbar-feedback.component.md#snackbar-feedback)
 - [`mui.component.typography`](../../../../design_system/3rd_party/mui/typography.component.md#typography)
 - [`mui.component.chip`](../../../../design_system/3rd_party/mui/chip.component.md#chip)
 - [`mui.component.paper`](../../../../design_system/3rd_party/mui/paper.component.md#paper)

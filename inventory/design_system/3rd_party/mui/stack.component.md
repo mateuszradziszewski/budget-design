@@ -41,4 +41,4 @@
 - The list layout stack orders actions, filters, list content, and pagination from top to bottom.
 - The form alert stack groups multiple validation alerts in order above the form fields.
 - The record form stack places the alert area above the form sections.
-- Related application components: [`app.component.form-alerts`](../../application/components/form-alerts.component.md#form-alerts), [`app.component.list-pagination`](../../application/components/list-pagination.component.md#list-pagination).
+- Related application components: [`app.component.form-alerts`](../custom/form-alerts.component.md#form-alerts), [`app.component.list-pagination`](../custom/list-pagination.component.md#list-pagination).

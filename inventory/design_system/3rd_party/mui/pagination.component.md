@@ -39,4 +39,4 @@
 - Displayed in the accounts and wallets list footers only when there is more than one page.
 - Selecting a page loads that page and updates the highlighted current page.
 - Hidden while there are zero or one pages, while remaining available to any list that uses the shared pagination footer.
-- Application usage is described in [`app.component.list-pagination`](../../application/components/list-pagination.component.md#list-pagination).
+- Application usage is described in [`app.component.list-pagination`](../custom/list-pagination.component.md#list-pagination).

@@ -39,10 +39,10 @@
 
 ## Components
 
-- [`app.component.filter-selector`](../../../components/filter-selector.component.md#filter-selector)
-- [`app.component.list-pagination`](../../../components/list-pagination.component.md#list-pagination)
-- [`app.component.list-empty-state`](../../../components/list-empty-state.component.md#list-empty-state)
-- [`app.component.loading-skeletons`](../../../components/loading-skeletons.component.md#loading-skeletons)
+- [`app.component.filter-selector`](../../../../design_system/custom/filter-selector.component.md#filter-selector)
+- [`app.component.list-pagination`](../../../../design_system/custom/list-pagination.component.md#list-pagination)
+- [`app.component.list-empty-state`](../../../../design_system/custom/list-empty-state.component.md#list-empty-state)
+- [`app.component.loading-skeletons`](../../../../design_system/custom/loading-skeletons.component.md#loading-skeletons)
 - [`mui.component.typography`](../../../../design_system/3rd_party/mui/typography.component.md#typography)
 - [`mui.component.button`](../../../../design_system/3rd_party/mui/button.component.md#button)
 - [`mui.component.list-item`](../../../../design_system/3rd_party/mui/list-item.component.md#list-item)

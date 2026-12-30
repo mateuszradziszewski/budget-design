@@ -37,5 +37,5 @@
 ## Behavior
 
 - Account and wallet list rows are clickable and open the corresponding settings screen.
-- Filter selector option lists use rows to present selectable options; see [`app.component.filter-selector`](../../application/components/filter-selector.component.md#filter-selector).
+- Filter selector option lists use rows to present selectable options; see [`app.component.filter-selector`](../custom/filter-selector.component.md#filter-selector).
 - Sidebar navigation is provided by the dashboard layout rather than these list rows.

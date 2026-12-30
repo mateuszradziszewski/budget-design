@@ -14,6 +14,10 @@ _Documents to be added as primitives are captured._
 
 _Documents to be added as patterns are captured._
 
+## Custom components
+
+Domain-agnostic reusable components built by the application team. See [`custom/_index.md`](./custom/_index.md).
+
 ## Third-party components
 
 | Library | Document |

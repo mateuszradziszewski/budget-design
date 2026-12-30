@@ -41,4 +41,4 @@
 - Used for account "Opened at", "Open Date", and "Close Date" fields, timeline "Start Date (Optional)" and "End Date (Optional)" fields, and the "Closed at" filter value.
 - Selecting a date in the "Closed at" filter stage completes the filter immediately and shows the selected date in `YYYY-MM-DD` form in the filter chip.
 - Invalid or missing required dates show error text below the field and keep form submission disabled while the error remains.
-- Related components: [`app.component.filter-selector`](../../application/components/filter-selector.component.md#filter-selector), [`app.component.interval-timeline`](../../application/components/interval-timeline.component.md#interval-timeline).
+- Related components: [`app.component.filter-selector`](../custom/filter-selector.component.md#filter-selector), [`app.component.interval-timeline`](../custom/interval-timeline.component.md#interval-timeline).

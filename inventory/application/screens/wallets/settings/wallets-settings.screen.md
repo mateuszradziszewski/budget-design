@@ -48,9 +48,9 @@
 
 ## Components
 
-- [`app.component.interval-timeline`](../../../components/interval-timeline.component.md#interval-timeline)
-- [`app.component.form-alerts`](../../../components/form-alerts.component.md#form-alerts)
-- [`app.component.snackbar-feedback`](../../../components/snackbar-feedback.component.md#snackbar-feedback)
+- [`app.component.interval-timeline`](../../../../design_system/custom/interval-timeline.component.md#interval-timeline)
+- [`app.component.form-alerts`](../../../../design_system/custom/form-alerts.component.md#form-alerts)
+- [`app.component.snackbar-feedback`](../../../../design_system/custom/snackbar-feedback.component.md#snackbar-feedback)
 - [`mui.component.typography`](../../../../design_system/3rd_party/mui/typography.component.md#typography)
 - [`mui.component.chip`](../../../../design_system/3rd_party/mui/chip.component.md#chip)
 - [`mui.component.paper`](../../../../design_system/3rd_party/mui/paper.component.md#paper)

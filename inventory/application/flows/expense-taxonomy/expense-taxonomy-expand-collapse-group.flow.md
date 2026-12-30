@@ -37,4 +37,4 @@ Expanding or collapsing a group does not select a node or open an editor, so it 
 
 ## Related Components
 
-- [`app.component.hierarchy-panel`](../../components/hierarchy-panel.component.md#hierarchy-panel)
+- [`app.component.hierarchy-panel`](../../../design_system/custom/hierarchy-panel.component.md#hierarchy-panel)

@@ -39,8 +39,8 @@
 
 ## Components
 
-- [`mui.component.snackbar`](../../design_system/3rd_party/mui/snackbar.component.md#snackbar)
-- [`mui.component.alert`](../../design_system/3rd_party/mui/alert.component.md#alert)
+- [`mui.component.snackbar`](../3rd_party/mui/snackbar.component.md#snackbar)
+- [`mui.component.alert`](../3rd_party/mui/alert.component.md#alert)
 
 ## Behavior
 

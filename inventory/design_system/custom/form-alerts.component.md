@@ -36,7 +36,7 @@
 
 ## Components
 
-- [`mui.component.alert`](../../design_system/3rd_party/mui/alert.component.md#alert)
+- [`mui.component.alert`](../3rd_party/mui/alert.component.md#alert)
 
 ## Behavior
 

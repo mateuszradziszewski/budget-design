@@ -1,0 +1,16 @@
+# Custom Design System Components
+
+Domain-agnostic reusable components built by the application team:
+
+| Component | Stable ID | Document |
+|---|---|---|
+| App Bar | `app.component.app-bar` | [`app-bar.component.md`](./app-bar.component.md#app-bar) |
+| Sidebar | `app.component.sidebar` | [`sidebar.component.md`](./sidebar.component.md#sidebar) |
+| Hierarchy Panel | `app.component.hierarchy-panel` | [`hierarchy-panel.component.md`](./hierarchy-panel.component.md#hierarchy-panel) |
+| Filter Selector | `app.component.filter-selector` | [`filter-selector.component.md`](./filter-selector.component.md#filter-selector) |
+| List Pagination | `app.component.list-pagination` | [`list-pagination.component.md`](./list-pagination.component.md#list-pagination) |
+| List Empty State | `app.component.list-empty-state` | [`list-empty-state.component.md`](./list-empty-state.component.md#list-empty-state) |
+| Loading Skeletons | `app.component.loading-skeletons` | [`loading-skeletons.component.md`](./loading-skeletons.component.md#loading-skeletons) |
+| Interval Timeline | `app.component.interval-timeline` | [`interval-timeline.component.md`](./interval-timeline.component.md#interval-timeline) |
+| Snackbar Feedback | `app.component.snackbar-feedback` | [`snackbar-feedback.component.md`](./snackbar-feedback.component.md#snackbar-feedback) |
+| Form Alerts | `app.component.form-alerts` | [`form-alerts.component.md`](./form-alerts.component.md#form-alerts) |

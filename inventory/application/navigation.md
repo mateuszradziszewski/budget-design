@@ -8,7 +8,7 @@ The Budget application uses a persistent layout with a top app bar and a navigat
 
 ### Sidebar
 
-- Component: [`app.component.sidebar`](./components/sidebar.component.md#sidebar)
+- Component: [`app.component.sidebar`](../design_system/custom/sidebar.component.md#sidebar)
 - Purpose: Primary application navigation between functional areas.
 - Items:
   - **Main items** (section header)

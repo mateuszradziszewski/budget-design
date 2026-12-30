@@ -49,8 +49,8 @@ Applying, removing, or clearing filters returns the list to its first page. Pagi
 
 ## Related Components
 
-- [`app.component.filter-selector`](../../components/filter-selector.component.md#filter-selector)
-- [`app.component.list-empty-state`](../../components/list-empty-state.component.md#list-empty-state)
-- [`app.component.list-pagination`](../../components/list-pagination.component.md#list-pagination)
+- [`app.component.filter-selector`](../../../design_system/custom/filter-selector.component.md#filter-selector)
+- [`app.component.list-empty-state`](../../../design_system/custom/list-empty-state.component.md#list-empty-state)
+- [`app.component.list-pagination`](../../../design_system/custom/list-pagination.component.md#list-pagination)
 - [`mui.component.chip`](../../../design_system/3rd_party/mui/chip.component.md#chip)
 - [`mui.component.popover`](../../../design_system/3rd_party/mui/popover.component.md#popover)

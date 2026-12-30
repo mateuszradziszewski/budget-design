@@ -51,11 +51,11 @@
 
 ## Components
 
-- [`app.component.hierarchy-panel`](../../../components/hierarchy-panel.component.md#hierarchy-panel)
+- [`app.component.hierarchy-panel`](../../../../design_system/custom/hierarchy-panel.component.md#hierarchy-panel)
 - [`app.component.details-panel`](../../../components/details-panel.component.md#details-panel)
-- [`app.component.interval-timeline`](../../../components/interval-timeline.component.md#interval-timeline)
-- [`app.component.form-alerts`](../../../components/form-alerts.component.md#form-alerts)
-- [`app.component.snackbar-feedback`](../../../components/snackbar-feedback.component.md#snackbar-feedback)
+- [`app.component.interval-timeline`](../../../../design_system/custom/interval-timeline.component.md#interval-timeline)
+- [`app.component.form-alerts`](../../../../design_system/custom/form-alerts.component.md#form-alerts)
+- [`app.component.snackbar-feedback`](../../../../design_system/custom/snackbar-feedback.component.md#snackbar-feedback)
 - [`mui.component.typography`](../../../../design_system/3rd_party/mui/typography.component.md#typography)
 - [`mui.component.paper`](../../../../design_system/3rd_party/mui/paper.component.md#paper)
 - [`mui.component.dialog`](../../../../design_system/3rd_party/mui/dialog.component.md#dialog)

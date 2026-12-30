@@ -8,7 +8,7 @@ Brief description of the navigation model.
 
 ### Sidebar
 
-- Component: [`app.component.sidebar`](./components/sidebar.component.md#sidebar)
+- Component: [`app.component.sidebar`](../design_system/custom/sidebar.component.md#sidebar)
 - Purpose: Primary application navigation.
 - Items:
   - Accounts → [`app.screen.accounts.list`](./screens/accounts/accounts-list.screen.md#accounts-list)

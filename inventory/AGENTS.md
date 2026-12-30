@@ -14,17 +14,19 @@ inventory/
 │   ├── navigation.md
 │   ├── layouts/<layout>.layout.md
 │   ├── screens/_index.md, <area>/<screen>.screen.md
-│   ├── components/_index.md, <component>.component.md
+│   ├── components/_index.md, <domain-specific>.component.md
 │   └── flows/_index.md, <area>/<flow>.flow.md
 └── design_system/
     ├── _index.md
+    ├── custom/               # Domain-agnostic reusable components
+    │   └── _index.md, <component>.component.md
     └── 3rd_party/
         ├── mui/ (AGENTS.md, _index.md, <component>.component.md)
         └── toolpad/ (AGENTS.md, _index.md)
 ```
 
-- `application/` — Custom application screens, components, layouts, flows, and navigation.
-- `design_system/` — Design tokens, primitives, patterns, conventions, and third-party component documentation (MUI, Toolpad). See [`design_system/AGENTS.md`](./design_system/AGENTS.md).
+- `application/` — Custom application screens, domain-specific components, layouts, flows, and navigation.
+- `design_system/` — Design tokens, primitives, patterns, conventions, domain-agnostic reusable components, and third-party component documentation (MUI, Toolpad). See [`design_system/AGENTS.md`](./design_system/AGENTS.md).
 
 ## General conventions
 
@@ -71,7 +73,11 @@ Store screenshots next to the screen document and link them with normal Markdown
 
 ### Application components (`application/components/`)
 
-Document UX-relevant custom application components: shared application components and domain-specific composite components.
+Document UX-relevant domain-specific application components: components tied to a particular business domain (wallets, accounts, expense taxonomy) rather than reusable across the application.
+
+### Domain-agnostic reusable components (`design_system/custom/`)
+
+Document domain-agnostic reusable components built by the application team. These are generic UI building blocks (app bar, sidebar, filter selector, list pagination, etc.) not tied to any specific business domain. See [`design_system/custom/AGENTS.md`](./design_system/custom/AGENTS.md).
 
 ### Third-party components (`design_system/3rd_party/<library>/`)
 
@@ -96,9 +102,10 @@ Every flow has a `Form Input Values` section containing only exact values entere
 `_index.md` files are catalogues grouped by functional area. Keep them synchronized with the individual documents.
 
 - `application/screens/_index.md` — Screen catalogue
-- `application/components/_index.md` — Application component catalogue
+- `application/components/_index.md` — Domain-specific component catalogue
 - `application/flows/_index.md` — Flow catalogue
 - `design_system/_index.md` — Design system catalogue
+- `design_system/custom/_index.md` — Domain-agnostic reusable component catalogue
 - `design_system/3rd_party/mui/_index.md` — MUI component catalogue
 
 ## Verification

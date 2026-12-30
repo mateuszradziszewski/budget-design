@@ -43,4 +43,4 @@
 - Opens from the filter selector's "Add filter" chip and closes after a filter is completed.
 - Dismissing the popover by clicking outside it or pressing Escape closes the builder and discards any incomplete filter.
 - The search inputs in the Property, Operator, and enum Value stages receive focus when their stage opens.
-- Used only by [`app.component.filter-selector`](../../application/components/filter-selector.component.md#filter-selector).
+- Used only by [`app.component.filter-selector`](../custom/filter-selector.component.md#filter-selector).
