@@ -41,4 +41,4 @@
 - Automatically dismisses after 3000 ms.
 - Can be dismissed immediately with the close action or with Escape.
 - A newly shown message replaces the current message and severity.
-- Application usage is described in [`app.component.snackbar-feedback`](../custom/snackbar-feedback.component.md#snackbar-feedback).
+- Application usage is described in [`app.component.snackbar-feedback`](../../custom/snackbar-feedback.component.md#snackbar-feedback).

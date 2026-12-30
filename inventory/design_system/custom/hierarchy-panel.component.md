@@ -55,7 +55,7 @@
 ## Behavior
 
 - Clicking a node selects it and populates the details panel.
-- Group nodes can be expanded or collapsed; expanding loads child nodes on demand. See [`app.flow.expense-taxonomy.expand-collapse-group`](../flows/expense-taxonomy/expense-taxonomy-expand-collapse-group.flow.md#expand-or-collapse-expense-taxonomy-group).
+- Group nodes can be expanded or collapsed; expanding loads child nodes on demand. See [`app.flow.expense-taxonomy.expand-collapse-group`](../../application/flows/expense-taxonomy/expense-taxonomy-expand-collapse-group.flow.md#expand-or-collapse-expense-taxonomy-group).
 - Selected nodes use a highlighted background; rows show a hover highlight.
-- Drag-and-drop reorders sibling groups or categories and persists the new order. See [`app.flow.expense-taxonomy.reorder-node`](../flows/expense-taxonomy/expense-taxonomy-reorder-node.flow.md#reorder-expense-taxonomy-node).
+- Drag-and-drop reorders sibling groups or categories and persists the new order. See [`app.flow.expense-taxonomy.reorder-node`](../../application/flows/expense-taxonomy/expense-taxonomy-reorder-node.flow.md#reorder-expense-taxonomy-node).
 - "Add Group" switches the details panel to the new group form; "Add Category" switches it to the new category form for that group.

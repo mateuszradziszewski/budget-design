@@ -36,4 +36,4 @@
 ## Behavior
 
 - Status chips appear in account and wallet list rows and in the corresponding settings headers.
-- Filter chips represent filters currently applied to a list or the filter currently being built; filter chip behavior is documented in [`app.component.filter-selector`](../custom/filter-selector.component.md#filter-selector).
+- Filter chips represent filters currently applied to a list or the filter currently being built; filter chip behavior is documented in [`app.component.filter-selector`](../../custom/filter-selector.component.md#filter-selector).

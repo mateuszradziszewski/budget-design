@@ -44,5 +44,5 @@
 
 - Invalid fields show an error state and explanatory helper text below the input.
 - Account and wallet fields are arranged as single-column form rows.
-- Compact filter fields appear in the filter builder; see [`app.component.filter-selector`](../custom/filter-selector.component.md#filter-selector).
-- Form-level validation messages are shown above fields by [`app.component.form-alerts`](../custom/form-alerts.component.md#form-alerts).
+- Compact filter fields appear in the filter builder; see [`app.component.filter-selector`](../../custom/filter-selector.component.md#filter-selector).
+- Form-level validation messages are shown above fields by [`app.component.form-alerts`](../../custom/form-alerts.component.md#form-alerts).

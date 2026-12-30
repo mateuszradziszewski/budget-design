@@ -33,4 +33,4 @@
 ## Behavior
 
 - Used only in rounded form for list loading placeholders.
-- Application loading behavior is described in [`app.component.loading-skeletons`](../custom/loading-skeletons.component.md#loading-skeletons): five rows before the initial list response and one row per item on the current page while a page loads.
+- Application loading behavior is described in [`app.component.loading-skeletons`](../../custom/loading-skeletons.component.md#loading-skeletons): five rows before the initial list response and one row per item on the current page while a page loads.

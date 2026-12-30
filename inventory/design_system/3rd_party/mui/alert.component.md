@@ -45,4 +45,4 @@
 - Error alerts display form validation messages and disappear when the errors are resolved.
 - Snackbar alerts display operation success and failure messages; the close action dismisses the message, while automatic dismissal is controlled by the snackbar.
 - The warning alert replaces the Delete Group action when deletion is blocked, showing the heading "Delete Group" and the explanation "This group cannot be deleted because it still contains expense categories. Move or delete all categories first."
-- Related application components: [`app.component.form-alerts`](../custom/form-alerts.component.md#form-alerts), [`app.component.snackbar-feedback`](../custom/snackbar-feedback.component.md#snackbar-feedback).
+- Related application components: [`app.component.form-alerts`](../../custom/form-alerts.component.md#form-alerts), [`app.component.snackbar-feedback`](../../custom/snackbar-feedback.component.md#snackbar-feedback).
