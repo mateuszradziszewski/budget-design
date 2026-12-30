@@ -8,18 +8,16 @@ Documents the structure of Penpot design files used by the Budget application.
 penpot/
 ├── AGENTS.md
 ├── _index.md
-├── exports/
-│   └── frames/
-│       └── budget/
-│           └── <group>/<page>/<frame-name>.png
-└── budget-material-ui-components/
-    └── <component>.penpot.md
+└── exports/
+    └── frames/
+        └── budget/
+            └── <group>/<page>/<frame-name>.png
 ```
 
-- `penpot/` holds page documents only for unreferenced reference pages (currently the remaining MUI pages catalogued in `_index.md`). Penpot metadata for Budget components and screens, and for referenced MUI and Toolpad pages, lives in the owning inventory document under `inventory/`.
+- `penpot/` holds the Penpot catalogue (`_index.md`) and Budget frame exports. Penpot metadata for all components and screens, including referenced MUI and Toolpad pages, lives in the owning inventory document under `inventory/`.
 - Do not create page documents for inventory components or screens. Their `Penpot Reference` section records the File ID, Page ID, and frame-ID table directly.
-- Remaining page documents use `<page-name>.penpot.md` in kebab-case. Every Markdown file that describes Penpot frames must end with `.penpot.md`.
-- `_index.md` is the catalogue of remaining documented reference files, pages, and IDs. Keep it updated when documents are added, renamed, or removed.
+- There are currently no unreferenced reference page documents. If one is introduced, use `<page-name>.penpot.md` in kebab-case; every Markdown file that describes Penpot frames must end with `.penpot.md`.
+- `_index.md` is the catalogue of Penpot files, pages, and IDs. Keep it updated when files, pages, or documents are added, renamed, or removed.
 - `AGENTS.md` documents the conventions and `_index.md` is the catalogue; neither describes frames, so they do not use the `.penpot.md` suffix.
 
 ## Page file template

@@ -4,8 +4,6 @@ Component documents here (`<component>.component.md`) reference the "Budget Mate
 
 - Team ID: missing
 - File ID: missing
-- File manifest: [`penpot/_index.md`](../../../penpot/_index.md)
-- Remaining unreferenced page documents: `penpot/budget-material-ui-components/<component>.penpot.md` (catalogued in [`penpot/_index.md`](../../../penpot/_index.md))
 
 There is no dedicated List Item page: the List page contains the `List` and `List: examples` frames, which include list item presentations.
 
