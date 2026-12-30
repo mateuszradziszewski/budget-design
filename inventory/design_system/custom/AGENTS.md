@@ -39,7 +39,7 @@ Examples: app bar, sidebar, filter selector, list pagination, loading skeletons,
 
 ## Penpot references
 
-Component documents have a `Penpot Reference` section containing `File ID` and `Page ID` bullets followed by a table mapping variants and states to frame IDs per viewport. See [`penpot/AGENTS.md`](../../../penpot/AGENTS.md) for file and page naming conventions.
+Component documents have a `Penpot Reference` section containing a `Page ID` bullet followed by a table mapping variants and states to frame IDs per viewport. See [Penpot Project References](../../../penpot-references.md) for file and page naming conventions.
 
 Every frame in the Budget Penpot file has a committed PNG export stored next to the owning component document, named `<frame-name>.penpot.png`. Link each Budget frame ID in the table to its sibling PNG using the frame ID as the link text and a relative path: `[<frame-id>](./<frame-name>.penpot.png)`.
 

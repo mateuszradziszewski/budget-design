@@ -26,7 +26,6 @@ A state is a condition the component is in at a given moment, such as Expanded, 
 
 ## Penpot Reference
 
-- File ID: `<file-id>`
 - Page ID: `<page-id>`
 
 | Variant | State | Desktop | Tablet | Mobile |

@@ -20,7 +20,6 @@
 
 ## Penpot Reference
 
-- File ID: missing
 - Page ID: missing
 
 | State | Desktop | Tablet | Mobile |

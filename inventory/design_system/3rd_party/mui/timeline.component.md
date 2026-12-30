@@ -22,7 +22,6 @@ Not observed in the application. The imported MUI reference page presents the Ma
 
 ## Penpot Reference
 
-- File ID: missing
 - Page ID: missing
 
 | Variant | State | Desktop | Tablet | Mobile |

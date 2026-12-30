@@ -40,7 +40,6 @@ Observed text levels and their uses:
 
 ## Penpot Reference
 
-- File ID: missing
 - Page ID: missing
 
 | Variant | State | Desktop | Tablet | Mobile |

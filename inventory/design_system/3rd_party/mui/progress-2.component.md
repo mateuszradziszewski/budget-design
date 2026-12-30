@@ -24,7 +24,6 @@ Not observed as a distinct application presentation. The imported MUI reference 
 
 ## Penpot Reference
 
-- File ID: missing
 - Page ID: missing
 
 | Variant | State | Desktop | Tablet | Mobile |

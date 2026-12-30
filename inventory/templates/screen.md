@@ -19,7 +19,6 @@ Describe each declared state: how it is reached, visible copy, controls, and reg
 
 ## Penpot Reference
 
-- File ID: `<file-id>`
 - Page ID: `<page-id>`
 
 | State | Desktop | Tablet | Mobile |

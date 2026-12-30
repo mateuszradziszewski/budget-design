@@ -24,7 +24,6 @@
 
 ## Penpot Reference
 
-- File ID: missing
 - Page ID: missing
 
 | Variant | State | Desktop | Tablet | Mobile |
