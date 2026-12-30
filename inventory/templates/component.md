@@ -30,11 +30,11 @@ A state is a condition the component is in at a given moment, such as Expanded, 
 
 | Variant | State | Desktop | Tablet | Mobile |
 |---|---|---|---|---|
-| `<variant>` | `<state>` | [<frame-id>](./<frame-name>.penpot.png) | [<frame-id>](./<frame-name>.penpot.png) | [<frame-id>](./<frame-name>.penpot.png) |
+| `<variant>` | `<state>` | [<frame-id>](<path of penpot export>) | [<frame-id>](<path of penpot export>) | [<frame-id>](<path of penpot export>) |
 
 ## Components
 
-- [`base.component`](../../path/file.component.md#heading)
+- [`base.component`](<path of component document>)
 
 ## Behavior
 

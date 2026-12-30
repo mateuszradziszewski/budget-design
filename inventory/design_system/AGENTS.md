@@ -10,13 +10,26 @@
 design_system/
 ├── AGENTS.md
 ├── _index.md
-├── custom/                  # Domain-agnostic reusable components
+├── custom/
 │   ├── AGENTS.md
 │   ├── _index.md
-│   └── <component>.component.md
+│   └── <component>/
+│       ├── <component>.component.md
+│       ├── screenshots/
+│       │   ├── <component>.screenshot-desktop.png
+│       │   ├── <component>.screenshot-tablet.png
+│       │   └── <component>.screenshot-mobile.png
+│       └── penpot-exports/
+│           └── <frame-name>.penpot.png
 └── 3rd_party/
-    ├── mui/       (AGENTS.md, _index.md, <component>.component.md)
-    └── toolpad/   (AGENTS.md, _index.md, <component>.component.md)
+    ├── mui/
+    │   ├── AGENTS.md
+    │   ├── _index.md
+    │   └── <component>.component.md
+    └── toolpad/
+        ├── AGENTS.md
+        ├── _index.md
+        └── <component>.component.md
 ```
 
 - `tokens/` — Color palette, typography scale, spacing scale, elevation/shadow, breakpoints, and other foundational design tokens extracted from the application theme.

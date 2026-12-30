@@ -143,7 +143,7 @@ export const SCREENS: readonly ScreenDefinition[] = [
     id: 'app-shell',
     title: 'Application Shell',
     route: '/',
-    outputPrefix: 'application/screens/shell/app-shell/app-shell',
+    outputPrefix: 'application/screens/shell/app-shell/screenshots/app-shell',
     states: [
       { slug: '', label: 'Default (Navigation Drawer Closed)', prepare: prepareShellDefault },
       {
@@ -157,7 +157,7 @@ export const SCREENS: readonly ScreenDefinition[] = [
     id: 'accounts-list',
     title: 'Accounts List',
     route: '/bank-accounts',
-    outputPrefix: 'application/screens/accounts/list/accounts-list',
+    outputPrefix: 'application/screens/accounts/list/screenshots/accounts-list',
     states: [
       { slug: '', label: 'Default', prepare: prepareAccountsListDefault },
       {
@@ -190,7 +190,7 @@ export const SCREENS: readonly ScreenDefinition[] = [
     id: 'accounts-record',
     title: 'Accounts Record',
     route: '/bank-accounts/record',
-    outputPrefix: 'application/screens/accounts/record/accounts-record',
+    outputPrefix: 'application/screens/accounts/record/screenshots/accounts-record',
     states: [
       { slug: '', label: 'Default', prepare: prepareAccountsRecordDefault },
       {
@@ -220,7 +220,7 @@ export const SCREENS: readonly ScreenDefinition[] = [
     id: 'accounts-settings',
     title: 'Accounts Settings',
     route: ACCOUNT_SETTINGS_ROUTE,
-    outputPrefix: 'application/screens/accounts/settings/accounts-settings',
+    outputPrefix: 'application/screens/accounts/settings/screenshots/accounts-settings',
     states: [
       { slug: '', label: 'Default (Open or Closed)', prepare: prepareAccountsSettingsDefault },
       {
@@ -271,7 +271,7 @@ export const SCREENS: readonly ScreenDefinition[] = [
     id: 'wallets-list',
     title: 'Wallets List',
     route: '/wallets',
-    outputPrefix: 'application/screens/wallets/list/wallets-list',
+    outputPrefix: 'application/screens/wallets/list/screenshots/wallets-list',
     states: [
       { slug: '', label: 'Default', prepare: prepareWalletsListDefault },
       {
@@ -304,7 +304,7 @@ export const SCREENS: readonly ScreenDefinition[] = [
     id: 'wallets-record',
     title: 'Wallets Record',
     route: '/wallets/record',
-    outputPrefix: 'application/screens/wallets/record/wallets-record',
+    outputPrefix: 'application/screens/wallets/record/screenshots/wallets-record',
     states: [
       { slug: '', label: 'Default', prepare: prepareWalletsRecordDefault },
       {
@@ -341,7 +341,7 @@ export const SCREENS: readonly ScreenDefinition[] = [
     id: 'wallets-settings',
     title: 'Wallets Settings',
     route: WALLET_SETTINGS_ROUTE,
-    outputPrefix: 'application/screens/wallets/settings/wallets-settings',
+    outputPrefix: 'application/screens/wallets/settings/screenshots/wallets-settings',
     states: [
       {
         slug: '',
@@ -396,7 +396,7 @@ export const SCREENS: readonly ScreenDefinition[] = [
     id: 'expense-taxonomy-list',
     title: 'Expense Taxonomy List',
     route: '/expense-taxonomy',
-    outputPrefix: 'application/screens/expense-taxonomy/list/expenseTaxonomy-list',
+    outputPrefix: 'application/screens/expense-taxonomy/list/screenshots/expenseTaxonomy-list',
     states: [
       { slug: '', label: 'Default', prepare: prepareTaxonomyDefault },
       {

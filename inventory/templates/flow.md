@@ -2,7 +2,7 @@
 
 - ID: `app.flow.domain.action`
 - Purpose: Brief description.
-- Entry Point: [`app.screen.id`](../../screens/area/area-feature.screen.md#heading)
+- Entry Point: [`app.screen.id`](<path of screen document>)
 
 ## Preconditions
 
@@ -39,4 +39,4 @@ Describe the user-visible failure behavior.
 
 ## Related Components
 
-- [`component.id`](../../../design_system/3rd_party/mui/file.component.md#heading)
+- [`component.id`](<path of component document>)

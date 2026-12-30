@@ -12,7 +12,14 @@ Domain-specific components remain in `application/components/`. Third-party comp
 custom/
 ├── AGENTS.md
 ├── _index.md
-└── <component>.component.md
+└── <component>/
+    ├── <component>.component.md
+    ├── screenshots/
+    │   ├── <component>.screenshot-desktop.png
+    │   ├── <component>.screenshot-tablet.png
+    │   └── <component>.screenshot-mobile.png
+    └── penpot-exports/
+        └── <frame-name>.penpot.png
 ```
 
 ## Conventions
@@ -41,7 +48,7 @@ Examples: app bar, sidebar, filter selector, list pagination, loading skeletons,
 
 Component documents have a `Penpot Reference` section containing a `Page ID` bullet followed by a table mapping variants and states to frame IDs per viewport. See [Penpot Project References](../../../penpot-references.md) for file and page naming conventions.
 
-Every frame in the Budget Penpot file has a committed PNG export stored next to the owning component document, named `<frame-name>.penpot.png`. Link each Budget frame ID in the table to its sibling PNG using the frame ID as the link text and a relative path: `[<frame-id>](./<frame-name>.penpot.png)`.
+Every frame in the Budget Penpot file has a committed PNG export stored in the owning component document’s asset subdirectory. Link each Budget frame ID in the table using the format shown in the `Penpot Reference` section of [`templates/component.md`](../../templates/component.md).
 
 ## Verification
 

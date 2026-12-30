@@ -8,10 +8,10 @@ Brief description of the navigation model.
 
 ### Sidebar
 
-- Component: [`app.component.sidebar`](../design_system/custom/sidebar.component.md#sidebar)
+- Component: [`app.component.sidebar`](<path of component document>)
 - Purpose: Primary application navigation.
 - Items:
-  - Accounts → [`app.screen.accounts.list`](./screens/accounts/accounts-list.screen.md#accounts-list)
+  - Accounts → [`app.screen.accounts.list`](<path of screen document>)
 
 ## Secondary Navigation
 

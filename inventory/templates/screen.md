@@ -2,7 +2,7 @@
 
 - ID: `app.screen.area.feature`
 - Purpose: Brief description.
-- Layout: [`layout.name`](../../layouts/name.layout.md#layout-name)
+- Layout: [`layout.name`](<path of layout document>)
 
 ## States
 
@@ -23,20 +23,20 @@ Describe each declared state: how it is reached, visible copy, controls, and reg
 
 | State | Desktop | Tablet | Mobile |
 |---|---|---|---|
-| Default | [<frame-id>](./<frame-name>.penpot.png) | [<frame-id>](./<frame-name>.penpot.png) | [<frame-id>](./<frame-name>.penpot.png) |
-| `<state>` | [<frame-id>](./<frame-name>.penpot.png) | [<frame-id>](./<frame-name>.penpot.png) | [<frame-id>](./<frame-name>.penpot.png) |
+| Default | [<frame-id>](<path of penpot export>) | [<frame-id>](<path of penpot export>) | [<frame-id>](<path of penpot export>) |
+| `<state>` | [<frame-id>](<path of penpot export>) | [<frame-id>](<path of penpot export>) | [<frame-id>](<path of penpot export>) |
 
 ## Screenshots
 
 | State | Desktop | Tablet | Mobile |
 |---|---|---|---|
-| **Default** | [Screen name - default desktop](./screen-name.screenshot-desktop.png) | [Screen name - default tablet](./screen-name.screenshot-tablet.png) | [Screen name - default mobile](./screen-name.screenshot-mobile.png) |
+| **Default** | [Screen name - default desktop](<path of screenshot>) | [Screen name - default tablet](<path of screenshot>) | [Screen name - default mobile](<path of screenshot>) |
 | **<State>** | ... | ... | ... |
 
 ## Components
 
-- [`component.id`](../../../design_system/3rd_party/mui/file.component.md#heading)
+- [`component.id`](<path of component document>)
 
 ## Interactions
 
-- Action: [`app.flow.id`](../../flows/path/area-flow.flow.md#heading)
+- Action: [`app.flow.id`](<path of flow document>)
