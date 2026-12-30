@@ -2,9 +2,9 @@
 
 - ID: `penpot.budget.application-shell`
 - File: Budget
-- File ID: `abd6e11f-0a53-80b6-8009-1c2fe899ccb5`
+- File ID: missing
 - Penpot Page: Screens/Application Shell
-- Page ID: `cadf1b11-0513-80dd-8009-2aa47b094f98`
+- Page ID: missing
 
 ## Overview
 
@@ -16,9 +16,3 @@ Status: Reconstructed baseline of the implemented application; pending review.
 
 | Frame ID | Name | Description |
 |---|---|---|
-| `cadf1b11-0513-80dd-8009-2ab168687800` | `app.screen.app.shell-desktop` | Desktop viewport, Default (Navigation Drawer Closed): app bar, expanded sidebar with Main items (active Dashboard) and Settings sections, and the content region with the Dashboard breadcrumb and heading. |
-| `cadf1b11-0513-80dd-8009-2ab16d678a13` | `app.screen.app.shell-tablet` | Tablet viewport, Default (Navigation Drawer Closed): app bar, collapsed icon-only sidebar rail with the active Dashboard highlight, and the content region with the Dashboard breadcrumb and heading. |
-| `cadf1b11-0513-80dd-8009-2ab170f1c7a4` | `app.screen.app.shell-mobile` | Mobile viewport, Default (Navigation Drawer Closed): app bar with the navigation toggle, branding, and theme mode toggle; no persistent sidebar; content region with the Dashboard breadcrumb and heading. |
-| `cadf1b11-0513-80dd-8009-2ab17462e83e` | `app.screen.app.shell.navigation-drawer-open-desktop` | Desktop viewport, Navigation Drawer Open: expanded sidebar with the navigation sections and active Dashboard item alongside the Dashboard content region; as evidenced, the desktop layout matches the default state. |
-| `cadf1b11-0513-80dd-8009-2ab1784c2325` | `app.screen.app.shell.navigation-drawer-open-tablet` | Tablet viewport, Navigation Drawer Open: expanded navigation sidebar with section headers, divider, and labeled items (active Dashboard) alongside the Dashboard content region. |
-| `cadf1b11-0513-80dd-8009-2ab17c2b9b16` | `app.screen.app.shell.navigation-drawer-open-mobile` | Mobile viewport, Navigation Drawer Open: modal navigation overlay drawer with section headers, divider, and labeled items (active Dashboard) over a dimmed backdrop, with the app bar fixed at the top. |

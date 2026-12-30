@@ -2,9 +2,9 @@
 
 - ID: `penpot.mui.skeleton`
 - File: Budget Material UI Components
-- File ID: `e7772416-37f3-8062-8009-254754f298cf`
+- File ID: missing
 - Penpot Page: ♢ Skeleton
-- Page ID: `0b558339-0416-4a6a-9965-f499b4653ffa`
+- Page ID: missing
 
 ## Overview
 
@@ -16,4 +16,3 @@ Status: Reference — imported Material UI library content; not reconstructed fr
 
 | Frame ID | Name | Description |
 |---|---|---|
-| `7daa213a-779d-4a96-8f14-a28476bd8074` | `Skeleton` | Main Skeleton component presentation. |

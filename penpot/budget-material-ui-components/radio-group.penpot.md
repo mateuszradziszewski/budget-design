@@ -2,9 +2,9 @@
 
 - ID: `penpot.mui.radio-group`
 - File: Budget Material UI Components
-- File ID: `e7772416-37f3-8062-8009-254754f298cf`
+- File ID: missing
 - Penpot Page: ♢ Radio Group
-- Page ID: `be72eafe-d33e-40d7-8718-253fe3b9687a`
+- Page ID: missing
 
 ## Overview
 
@@ -16,5 +16,3 @@ Status: Reference — imported Material UI library content; not reconstructed fr
 
 | Frame ID | Name | Description |
 |---|---|---|
-| `deb6322f-40ce-403c-ad38-e5d19eca634b` | `Radio` | Main Radio Group component presentation. |
-| `2dde8212-a106-4c5a-a1b0-29c45ee159ec` | `Radio: examples` | Radio Group usage examples from the MUI documentation. |

@@ -2,9 +2,9 @@
 
 - ID: `penpot.budget.sidebar`
 - File: Budget
-- File ID: `abd6e11f-0a53-80b6-8009-1c2fe899ccb5`
+- File ID: missing
 - Penpot Page: Components/Sidebar
-- Page ID: `cadf1b11-0513-80dd-8009-2a9402381f3b`
+- Page ID: missing
 
 ## Overview
 
@@ -16,6 +16,3 @@ Status: Reconstructed baseline of the implemented application; pending review.
 
 | Frame ID | Name | Description |
 |---|---|---|
-| `cadf1b11-0513-80dd-8009-2a940251d002` | `app.component.sidebar-desktop` | Desktop viewport with the expanded sidebar: "Main items" header, active Dashboard item, divider, "Settings" header, and the Bank Accounts, Wallets, and Expense Taxonomy items with icons. |
-| `cadf1b11-0513-80dd-8009-2a94026f460c` | `app.component.sidebar-tablet` | Tablet viewport with the sidebar collapsed to an icon-only rail showing the active Dashboard icon, divider, and the remaining navigation icons without labels. |
-| `cadf1b11-0513-80dd-8009-2a940277e3ef` | `app.component.sidebar-mobile` | Mobile viewport with the sidebar shown as an overlay drawer over a dimmed backdrop, containing both section headers, the divider, and the navigation items with labels and the active Dashboard highlight. |

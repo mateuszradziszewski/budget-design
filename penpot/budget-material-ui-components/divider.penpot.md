@@ -2,9 +2,9 @@
 
 - ID: `penpot.mui.divider`
 - File: Budget Material UI Components
-- File ID: `e7772416-37f3-8062-8009-254754f298cf`
+- File ID: missing
 - Penpot Page: ♢ Divider
-- Page ID: `16fb1faa-d2c6-4e31-8564-3dd34979b4c8`
+- Page ID: missing
 
 ## Overview
 
@@ -16,4 +16,3 @@ Status: Reference — imported Material UI library content; not reconstructed fr
 
 | Frame ID | Name | Description |
 |---|---|---|
-| `fa8c279d-5f6b-4779-a480-d8f91732ba0f` | `Divider` | Main Divider component presentation. |

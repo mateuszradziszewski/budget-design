@@ -2,9 +2,9 @@
 
 - ID: `penpot.mui.container`
 - File: Budget Material UI Components
-- File ID: `e7772416-37f3-8062-8009-254754f298cf`
+- File ID: missing
 - Penpot Page: ♢ Container
-- Page ID: `4cd05ee8-0d6c-4381-a572-8e11d1b87d29`
+- Page ID: missing
 
 ## Overview
 
@@ -16,4 +16,3 @@ Status: Reference — imported Material UI library content; not reconstructed fr
 
 | Frame ID | Name | Description |
 |---|---|---|
-| `9c9c8c27-d52e-400e-84b1-ccff675d85f7` | `Container` | Main Container component presentation. |

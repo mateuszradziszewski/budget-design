@@ -2,9 +2,9 @@
 
 - ID: `penpot.mui.text-field`
 - File: Budget Material UI Components
-- File ID: `e7772416-37f3-8062-8009-254754f298cf`
+- File ID: missing
 - Penpot Page: ❖ Text Field
-- Page ID: `e2352491-868b-80a0-8009-1d78f6ba18ca`
+- Page ID: missing
 
 ## Overview
 
@@ -16,5 +16,3 @@ Status: Reference — imported Material UI library content; not reconstructed fr
 
 | Frame ID | Name | Description |
 |---|---|---|
-| `1149dd18-cc71-55d4-a84a-9d8fabcb2d45` | `Text Field` | Main Text Field component presentation with the full variant matrix. |
-| `ab18871a-88f0-55e2-a57b-ca578c938dc8` | `Text Field: examples` | Text Field usage examples from the MUI documentation. |

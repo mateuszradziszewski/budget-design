@@ -2,9 +2,9 @@
 
 - ID: `penpot.budget.hierarchy-panel`
 - File: Budget
-- File ID: `abd6e11f-0a53-80b6-8009-1c2fe899ccb5`
+- File ID: missing
 - Penpot Page: Components/Hierarchy Panel
-- Page ID: `cadf1b11-0513-80dd-8009-2a95053921e5`
+- Page ID: missing
 
 ## Overview
 
@@ -16,6 +16,3 @@ Status: Reconstructed baseline of the implemented application; pending review.
 
 | Frame ID | Name | Description |
 |---|---|---|
-| `cadf1b11-0513-80dd-8009-2a9505772e6f` | `app.component.hierarchy-panel-desktop` | Desktop viewport with the hierarchy panel: header and Add Group button, collapsed groups with drag handles, expand chevrons, and Add Category buttons. |
-| `cadf1b11-0513-80dd-8009-2a9505802042` | `app.component.hierarchy-panel-tablet` | Tablet viewport with the same hierarchy content and groups at the narrower content column. |
-| `cadf1b11-0513-80dd-8009-2a950585f819` | `app.component.hierarchy-panel-mobile` | Mobile viewport with the panel in its narrow layout as evidenced: wrapped group names and wrapped Add Category button labels. |

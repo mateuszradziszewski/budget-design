@@ -2,9 +2,9 @@
 
 - ID: `penpot.mui.popover`
 - File: Budget Material UI Components
-- File ID: `e7772416-37f3-8062-8009-254754f298cf`
+- File ID: missing
 - Penpot Page: ♢ Popover
-- Page ID: `f015dc63-59b0-449a-aa1f-b9df66e3afe1`
+- Page ID: missing
 
 ## Overview
 
@@ -16,4 +16,3 @@ Status: Reference — imported Material UI library content; not reconstructed fr
 
 | Frame ID | Name | Description |
 |---|---|---|
-| `205dcf37-a732-4c1a-a6d1-9d35a6a70dfa` | `Popover` | Main Popover component presentation. |

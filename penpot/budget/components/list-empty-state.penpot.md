@@ -2,9 +2,9 @@
 
 - ID: `penpot.budget.list-empty-state`
 - File: Budget
-- File ID: `abd6e11f-0a53-80b6-8009-1c2fe899ccb5`
+- File ID: missing
 - Penpot Page: Components/List Empty State
-- Page ID: `cadf1b11-0513-80dd-8009-2a956e8027cc`
+- Page ID: missing
 
 ## Overview
 
@@ -16,6 +16,3 @@ Status: Reconstructed baseline of the implemented application; pending review.
 
 | Frame ID | Name | Description |
 |---|---|---|
-| `cadf1b11-0513-80dd-8009-2a956ebe47cd` | `app.component.list-empty-state-desktop` | Desktop viewport with the centered empty-list call to action: list icon, "No bank accounts found" title, message, and the "Add new bank account" button. |
-| `cadf1b11-0513-80dd-8009-2a956ec1a821` | `app.component.list-empty-state-tablet` | Tablet viewport with the centered empty-list call to action. |
-| `cadf1b11-0513-80dd-8009-2a956ec612be` | `app.component.list-empty-state-mobile` | Mobile viewport with the centered empty-list call to action. |

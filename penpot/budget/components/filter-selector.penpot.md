@@ -2,9 +2,9 @@
 
 - ID: `penpot.budget.filter-selector`
 - File: Budget
-- File ID: `abd6e11f-0a53-80b6-8009-1c2fe899ccb5`
+- File ID: missing
 - Penpot Page: Components/Filter Selector
-- Page ID: `cadf1b11-0513-80dd-8009-2a954b098788`
+- Page ID: missing
 
 ## Overview
 
@@ -16,6 +16,3 @@ Status: Reconstructed baseline of the implemented application; pending review.
 
 | Frame ID | Name | Description |
 |---|---|---|
-| `cadf1b11-0513-80dd-8009-2a954b23d8e4` | `app.component.filter-selector-desktop` | Desktop viewport with the full-width filter bar, search icon, and Add filter chip. |
-| `cadf1b11-0513-80dd-8009-2a954b2b0c31` | `app.component.filter-selector-tablet` | Tablet viewport with the filter bar, search icon, and Add filter chip at the narrower content width. |
-| `cadf1b11-0513-80dd-8009-2a954b3177f9` | `app.component.filter-selector-mobile` | Mobile viewport with the filter bar, search icon, and Add filter chip at the narrow viewport. |

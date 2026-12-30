@@ -2,9 +2,9 @@
 
 - ID: `penpot.budget.form-alerts`
 - File: Budget
-- File ID: `abd6e11f-0a53-80b6-8009-1c2fe899ccb5`
+- File ID: missing
 - Penpot Page: Components/Form Alerts
-- Page ID: `cadf1b11-0513-80dd-8009-2a967f12f904`
+- Page ID: missing
 
 ## Overview
 
@@ -16,6 +16,3 @@ Status: Reconstructed baseline of the implemented application; pending review.
 
 | Frame ID | Name | Description |
 |---|---|---|
-| `cadf1b11-0513-80dd-8009-2a967f53d81c` | `app.component.form-alerts-desktop` | Desktop viewport with the full-width error alert "Name is required", error icon, and message above the field position. |
-| `cadf1b11-0513-80dd-8009-2a967f587297` | `app.component.form-alerts-tablet` | Tablet viewport with the error alert "Name is required", error icon, and message at the narrower details-panel width. |
-| `cadf1b11-0513-80dd-8009-2a967f62ddc3` | `app.component.form-alerts-mobile` | Mobile viewport with the narrow error alert and clipped, wrapped message as evidenced. |

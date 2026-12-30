@@ -2,9 +2,9 @@
 
 - ID: `penpot.budget.loading-skeletons`
 - File: Budget
-- File ID: `abd6e11f-0a53-80b6-8009-1c2fe899ccb5`
+- File ID: missing
 - Penpot Page: Components/Loading Skeletons
-- Page ID: `cadf1b11-0513-80dd-8009-2a9571440421`
+- Page ID: missing
 
 ## Overview
 
@@ -16,6 +16,3 @@ Status: Reconstructed baseline of the implemented application; pending review.
 
 | Frame ID | Name | Description |
 |---|---|---|
-| `cadf1b11-0513-80dd-8009-2a9571f675df` | `app.component.loading-skeletons-desktop` | Desktop viewport with five stacked rounded skeleton rows occupying the list area. |
-| `cadf1b11-0513-80dd-8009-2a9571fdf97d` | `app.component.loading-skeletons-tablet` | Tablet viewport with five stacked rounded skeleton rows occupying the list area. |
-| `cadf1b11-0513-80dd-8009-2a9572060887` | `app.component.loading-skeletons-mobile` | Mobile viewport with five stacked rounded skeleton rows occupying the list area. |

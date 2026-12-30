@@ -2,9 +2,9 @@
 
 - ID: `penpot.mui.speed-dial`
 - File: Budget Material UI Components
-- File ID: `e7772416-37f3-8062-8009-254754f298cf`
+- File ID: missing
 - Penpot Page: ♢ Speed Dial
-- Page ID: `7bddf8d3-1c66-4223-95bc-a44f74d0686c`
+- Page ID: missing
 
 ## Overview
 
@@ -16,5 +16,3 @@ Status: Reference — imported Material UI library content; not reconstructed fr
 
 | Frame ID | Name | Description |
 |---|---|---|
-| `28efdae4-b191-4322-8d65-88c9a835554d` | `SpeedDial` | Main Speed Dial component presentation. |
-| `5ed3abfd-14de-497b-8d4e-90b0fc1e4cd6` | `Speed dial: fixed position` | Speed Dial in fixed position within a screen. |

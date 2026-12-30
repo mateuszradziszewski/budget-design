@@ -2,9 +2,9 @@
 
 - ID: `penpot.mui.progress`
 - File: Budget Material UI Components
-- File ID: `e7772416-37f3-8062-8009-254754f298cf`
+- File ID: missing
 - Penpot Page: ♢ Progress
-- Page ID: `aaaa38cc-a89d-4037-ac51-90623ac54b41`
+- Page ID: missing
 
 ## Overview
 
@@ -16,5 +16,3 @@ Status: Reference — imported Material UI library content; not reconstructed fr
 
 | Frame ID | Name | Description |
 |---|---|---|
-| `28e0bfe7-481d-42d1-872f-972459eb6a44` | `Progress` | Main Progress component presentation. |
-| `e73a8c88-bf7c-4580-8aa2-2544b5d1b94f` | `Progress: buffer` | Progress buffer state presentation. |

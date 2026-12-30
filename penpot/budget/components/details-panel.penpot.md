@@ -2,9 +2,9 @@
 
 - ID: `penpot.budget.details-panel`
 - File: Budget
-- File ID: `abd6e11f-0a53-80b6-8009-1c2fe899ccb5`
+- File ID: missing
 - Penpot Page: Components/Details Panel
-- Page ID: `cadf1b11-0513-80dd-8009-2a9508eca9ba`
+- Page ID: missing
 
 ## Overview
 
@@ -16,6 +16,3 @@ Status: Reconstructed baseline of the implemented application; pending review.
 
 | Frame ID | Name | Description |
 |---|---|---|
-| `cadf1b11-0513-80dd-8009-2a95095fe4dc` | `app.component.details-panel-desktop` | Desktop viewport with the details panel showing the Details title and the "Select a group or category to edit." message. |
-| `cadf1b11-0513-80dd-8009-2a950965923e` | `app.component.details-panel-tablet` | Tablet viewport with the details panel showing the Details title and the empty-state message. |
-| `cadf1b11-0513-80dd-8009-2a95096b17a8` | `app.component.details-panel-mobile` | Mobile viewport with the details panel showing the Details title and the empty-state message wrapped across four lines as evidenced. |

@@ -2,9 +2,9 @@
 
 - ID: `penpot.budget.interval-timeline`
 - File: Budget
-- File ID: `abd6e11f-0a53-80b6-8009-1c2fe899ccb5`
+- File ID: missing
 - Penpot Page: Components/Interval Timeline
-- Page ID: `cadf1b11-0513-80dd-8009-2a96129169de`
+- Page ID: missing
 
 ## Overview
 
@@ -16,6 +16,3 @@ Status: Reconstructed baseline of the implemented application; pending review.
 
 | Frame ID | Name | Description |
 |---|---|---|
-| `cadf1b11-0513-80dd-8009-2a9612a41812` | `app.component.interval-timeline-desktop` | Desktop viewport with the timeline view and editing interval card for "Usage interval 1" and the Add Interval button. |
-| `cadf1b11-0513-80dd-8009-2a9612a8e67e` | `app.component.interval-timeline-tablet` | Tablet viewport with the timeline view and editing interval card for "Usage interval 1" and the Add Interval button at the narrower content width. |
-| `cadf1b11-0513-80dd-8009-2a9612abc8c8` | `app.component.interval-timeline-mobile` | Mobile viewport with the timeline view and editing interval card for "Usage interval 1" and the Add Interval button. |

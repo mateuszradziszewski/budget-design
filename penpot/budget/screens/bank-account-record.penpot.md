@@ -2,9 +2,9 @@
 
 - ID: `penpot.budget.bank-account-record`
 - File: Budget
-- File ID: `abd6e11f-0a53-80b6-8009-1c2fe899ccb5`
+- File ID: missing
 - Penpot Page: Screens/Bank Account Record
-- Page ID: `6ea30e08-0bfe-806f-8009-2ad87e6be73b`
+- Page ID: missing
 
 ## Overview
 
@@ -16,15 +16,3 @@ Status: Reconstructed baseline of the implemented application; pending review.
 
 | Frame ID | Name | Description |
 |---|---|---|
-| `6ea30e08-0bfe-806f-8009-2ad87edec691` | `app.screen.accounts.record-desktop` | Desktop viewport, Default: shell with active Bank Accounts and the "New bank account" heading, empty Account number, Name and Description fields, Currency select showing Polski złoty, empty Opened at date field, and the disabled Save button below. |
-| `6ea30e08-0bfe-806f-8009-2ad8813fb0d2` | `app.screen.accounts.record-tablet` | Tablet viewport, Default: icon-rail shell and the same single-column form with disabled Save button. |
-| `6ea30e08-0bfe-806f-8009-2ad883050f15` | `app.screen.accounts.record-mobile` | Mobile viewport, Default: app-bar-only shell and the same single-column form at the narrower width with disabled Save button. |
-| `6ea30e08-0bfe-806f-8009-2ad890051572` | `app.screen.accounts.record.validation-error-desktop` | Desktop viewport, Validation Error: "INVA LID" account number with the format error, "ab" name with the minimum length error, "x" description with the minimum length error, Polski złoty currency, "15.01.2030" opened-at with "Has to be a date in past", and the disabled Save button. |
-| `6ea30e08-0bfe-806f-8009-2ad8930522e8` | `app.screen.accounts.record.validation-error-tablet` | Tablet viewport, Validation Error: icon-rail shell and the same red field states with inline error messages. |
-| `6ea30e08-0bfe-806f-8009-2ad8959c91d3` | `app.screen.accounts.record.validation-error-mobile` | Mobile viewport, Validation Error: app-bar-only shell and the same red field states, with the account number format error wrapped onto two lines. |
-| `6ea30e08-0bfe-806f-8009-2ad8a09a9a3d` | `app.screen.accounts.record.submitting-desktop` | Desktop viewport, Submitting: filled form (PL12 1234 1234 1234 1234 1234, Test Account, Test description, Polski złoty, 15.01.2025) with the Save button showing its loading indicator. |
-| `6ea30e08-0bfe-806f-8009-2ad8a37d0de4` | `app.screen.accounts.record.submitting-tablet` | Tablet viewport, Submitting: icon-rail shell and the filled form with the loading Save button. |
-| `6ea30e08-0bfe-806f-8009-2ad8a5f19af6` | `app.screen.accounts.record.submitting-mobile` | Mobile viewport, Submitting: app-bar-only shell and the filled form with the loading Save button. |
-| `6ea30e08-0bfe-806f-8009-2ad8af8795bb` | `app.screen.accounts.record.creation-failure-desktop` | Desktop viewport, Creation Failure: filled form with an enabled Save button and the error snackbar "Could not create bank account" with its icon and close action at the bottom left. |
-| `6ea30e08-0bfe-806f-8009-2ad8b2554b3a` | `app.screen.accounts.record.creation-failure-tablet` | Tablet viewport, Creation Failure: filled form with the enabled Save button and the error snackbar at the bottom left. |
-| `6ea30e08-0bfe-806f-8009-2ad8b5718283` | `app.screen.accounts.record.creation-failure-mobile` | Mobile viewport, Creation Failure: filled form with the enabled Save button and the error snackbar at the bottom of the mobile screen. |

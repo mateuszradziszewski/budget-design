@@ -2,9 +2,9 @@
 
 - ID: `penpot.mui.bottom-navigation`
 - File: Budget Material UI Components
-- File ID: `e7772416-37f3-8062-8009-254754f298cf`
+- File ID: missing
 - Penpot Page: ♢ Bottom Navigation
-- Page ID: `d4be465f-b865-4560-a385-87fc4fdc98dd`
+- Page ID: missing
 
 ## Overview
 
@@ -16,5 +16,3 @@ Status: Reference — imported Material UI library content; not reconstructed fr
 
 | Frame ID | Name | Description |
 |---|---|---|
-| `2be5b346-e3c9-4477-81b0-013729fc36a9` | `Bottom navigation` | Main Bottom Navigation component presentation. |
-| `e4c5cfae-9ea7-41ae-8750-bb62cf8de852` | `BottomNavigation: example` | Bottom Navigation usage example from the MUI documentation. |

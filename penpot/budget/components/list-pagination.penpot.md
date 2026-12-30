@@ -2,9 +2,9 @@
 
 - ID: `penpot.budget.list-pagination`
 - File: Budget
-- File ID: `abd6e11f-0a53-80b6-8009-1c2fe899ccb5`
+- File ID: missing
 - Penpot Page: Components/List Pagination
-- Page ID: `cadf1b11-0513-80dd-8009-2a956de2dc57`
+- Page ID: missing
 
 ## Overview
 
@@ -16,6 +16,3 @@ Status: Reconstructed baseline of the implemented application; pending review.
 
 | Frame ID | Name | Description |
 |---|---|---|
-| `cadf1b11-0513-80dd-8009-2a956e0a8758` | `app.component.list-pagination-desktop` | Desktop viewport with the right-aligned Items per page select showing 10 at the list footer position. |
-| `cadf1b11-0513-80dd-8009-2a956e106ae7` | `app.component.list-pagination-tablet` | Tablet viewport with the right-aligned Items per page select showing 10 at the list footer position. |
-| `cadf1b11-0513-80dd-8009-2a956e13eddb` | `app.component.list-pagination-mobile` | Mobile viewport with the right-aligned Items per page select showing 10 at the list footer position. |
