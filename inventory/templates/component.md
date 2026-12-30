@@ -31,7 +31,7 @@ A state is a condition the component is in at a given moment, such as Expanded, 
 
 | Variant | State | Desktop | Tablet | Mobile |
 |---|---|---|---|---|
-| `<variant>` | `<state>` | [<frame-id>](<relative-path>.png) | [<frame-id>](<relative-path>.png) | [<frame-id>](<relative-path>.png) |
+| `<variant>` | `<state>` | [<frame-id>](./<frame-name>.penpot.png) | [<frame-id>](./<frame-name>.penpot.png) | [<frame-id>](./<frame-name>.penpot.png) |
 
 ## Components
 

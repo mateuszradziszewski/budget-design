@@ -79,7 +79,7 @@ Document third-party components used by the application. Each third-party compon
 
 Component and screen documents have a `Penpot Reference` section containing `File ID` and `Page ID` bullets followed by a table mapping variants and states to frame IDs per viewport. File and page names are not recorded there; see [`penpot/AGENTS.md`](../penpot/AGENTS.md).
 
-Every frame in the Budget Penpot file has a committed PNG export under `penpot/exports/frames/budget/<group>/<page>/<frame-name>.png`. Link each Budget frame ID in the table to its exported PNG using the frame ID as the link text, for example `[<frame-id>](../../../penpot/exports/frames/budget/components/<page>/<frame-name>.png)`. Use `—` where no frame exists for a cell. Imported MUI and Toolpad reference frames are not exported and remain plain frame IDs.
+Every frame in the Budget Penpot file has a committed PNG export stored next to the owning component or screen document, named `<frame-name>.penpot.png`. Link each Budget frame ID in the table to its sibling PNG using the frame ID as the link text and a relative path: `[<frame-id>](./<frame-name>.penpot.png)`. The owning document is the only Markdown file that links the PNG; other documents reference its `Penpot Reference` section instead of duplicating the link or image. Use `—` where no frame exists for a cell. Imported MUI and Toolpad reference frames are not exported and remain plain frame IDs.
 
 Define component variants and states only in their dedicated `## Variants` and `## States` sections.
 

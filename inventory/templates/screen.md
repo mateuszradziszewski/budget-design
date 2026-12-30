@@ -24,8 +24,8 @@ Describe each declared state: how it is reached, visible copy, controls, and reg
 
 | State | Desktop | Tablet | Mobile |
 |---|---|---|---|
-| Default | [<frame-id>](<relative-path>.png) | [<frame-id>](<relative-path>.png) | [<frame-id>](<relative-path>.png) |
-| `<state>` | [<frame-id>](<relative-path>.png) | [<frame-id>](<relative-path>.png) | [<frame-id>](<relative-path>.png) |
+| Default | [<frame-id>](./<frame-name>.penpot.png) | [<frame-id>](./<frame-name>.penpot.png) | [<frame-id>](./<frame-name>.penpot.png) |
+| `<state>` | [<frame-id>](./<frame-name>.penpot.png) | [<frame-id>](./<frame-name>.penpot.png) | [<frame-id>](./<frame-name>.penpot.png) |
 
 ## Screenshots
 
