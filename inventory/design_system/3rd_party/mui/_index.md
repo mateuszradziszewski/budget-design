@@ -1,6 +1,6 @@
 # MUI Components
 
-Standard Material-UI components used by the application:
+Material-UI components available via the imported library and used by the application:
 
 | Component | Stable ID | Document |
 |---|---|---|
