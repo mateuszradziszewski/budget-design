@@ -2,7 +2,7 @@
 
 - ID: `mui.component.backdrop`
 - Source: MUI
-- Purpose: Imported MUI reference component; not used by the current application.
+- Purpose: Imported MUI reference component.
 
 ## Structure
 
@@ -30,5 +30,4 @@ Not observed in the application. The imported MUI reference page presents the Ma
 
 ## Behavior
 
-- Not used by the current application.
 - Reference only: imported Material UI library content; not reconstructed from the Budget implementation.

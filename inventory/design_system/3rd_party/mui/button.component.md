@@ -2,7 +2,7 @@
 
 - ID: `mui.component.button`
 - Source: MUI
-- Purpose: Standard MUI button used by the application.
+- Purpose: Standard MUI button.
 
 ## Structure
 

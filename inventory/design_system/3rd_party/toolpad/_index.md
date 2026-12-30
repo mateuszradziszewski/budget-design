@@ -1,6 +1,6 @@
 # Toolpad Components
 
-Toolpad components used by the application:
+Toolpad components available via the imported library:
 
 | Component | Stable ID | Document |
 |---|---|---|
