@@ -1,4 +1,4 @@
-﻿# Close Bank Account
+# Close Bank Account
 
 - ID: `app.flow.accounts.close`
 - Purpose: User closes an open bank account by selecting a close date.
@@ -40,5 +40,5 @@ A snackbar shows "Could not close bank account"; the bank account remains open.
 
 ## Related Components
 
-- [`mui.component.dialog`](../../../3rd_party/mui/dialog.component.md#dialog)
-- [`mui.component.button`](../../../3rd_party/mui/button.component.md#button)
+- [`mui.component.dialog`](../../../design_system/3rd_party/mui/dialog.component.md#dialog)
+- [`mui.component.button`](../../../design_system/3rd_party/mui/button.component.md#button)

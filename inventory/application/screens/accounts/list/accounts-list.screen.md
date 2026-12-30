@@ -43,10 +43,10 @@
 - [`app.component.list-pagination`](../../../components/list-pagination.component.md#list-pagination)
 - [`app.component.list-empty-state`](../../../components/list-empty-state.component.md#list-empty-state)
 - [`app.component.loading-skeletons`](../../../components/loading-skeletons.component.md#loading-skeletons)
-- [`mui.component.typography`](../../../../3rd_party/mui/typography.component.md#typography)
-- [`mui.component.button`](../../../../3rd_party/mui/button.component.md#button)
-- [`mui.component.list-item`](../../../../3rd_party/mui/list-item.component.md#list-item)
-- [`mui.component.chip`](../../../../3rd_party/mui/chip.component.md#chip)
+- [`mui.component.typography`](../../../../design_system/3rd_party/mui/typography.component.md#typography)
+- [`mui.component.button`](../../../../design_system/3rd_party/mui/button.component.md#button)
+- [`mui.component.list-item`](../../../../design_system/3rd_party/mui/list-item.component.md#list-item)
+- [`mui.component.chip`](../../../../design_system/3rd_party/mui/chip.component.md#chip)
 
 ## Interactions
 

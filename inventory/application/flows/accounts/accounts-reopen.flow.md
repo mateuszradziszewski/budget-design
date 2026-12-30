@@ -1,4 +1,4 @@
-﻿# Reopen Bank Account
+# Reopen Bank Account
 
 - ID: `app.flow.accounts.reopen`
 - Purpose: User reopens a closed bank account.
@@ -33,5 +33,5 @@ A snackbar shows "Could not reopen bank account"; the account remains closed.
 
 ## Related Components
 
-- [`mui.component.dialog`](../../../3rd_party/mui/dialog.component.md#dialog)
-- [`mui.component.button`](../../../3rd_party/mui/button.component.md#button)
+- [`mui.component.dialog`](../../../design_system/3rd_party/mui/dialog.component.md#dialog)
+- [`mui.component.button`](../../../design_system/3rd_party/mui/button.component.md#button)

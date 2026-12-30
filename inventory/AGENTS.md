@@ -16,13 +16,15 @@ inventory/
 │   ├── screens/_index.md, <area>/<screen>.screen.md
 │   ├── components/_index.md, <component>.component.md
 │   └── flows/_index.md, <area>/<flow>.flow.md
-└── 3rd_party/
-    ├── mui/ (AGENTS.md, _index.md, <component>.component.md)
-    └── toolpad/ (AGENTS.md, _index.md)
+└── design_system/
+    ├── _index.md
+    └── 3rd_party/
+        ├── mui/ (AGENTS.md, _index.md, <component>.component.md)
+        └── toolpad/ (AGENTS.md, _index.md)
 ```
 
 - `application/` — Custom application screens, components, layouts, flows, and navigation.
-- `3rd_party/` — Third-party component documentation (MUI, Toolpad), organized by library.
+- `design_system/` — Design tokens, primitives, patterns, conventions, and third-party component documentation (MUI, Toolpad). See [`design_system/AGENTS.md`](./design_system/AGENTS.md).
 
 ## General conventions
 
@@ -71,7 +73,7 @@ Store screenshots next to the screen document and link them with normal Markdown
 
 Document UX-relevant custom application components: shared application components and domain-specific composite components.
 
-### Third-party components (`3rd_party/<library>/`)
+### Third-party components (`design_system/3rd_party/<library>/`)
 
 Document third-party components used by the application. Each third-party component gets its own file so that it can be linked consistently. Record the implementation package. Do not document hooks, API clients, utilities, or other purely technical modules.
 
@@ -96,7 +98,8 @@ Every flow has a `Form Input Values` section containing only exact values entere
 - `application/screens/_index.md` — Screen catalogue
 - `application/components/_index.md` — Application component catalogue
 - `application/flows/_index.md` — Flow catalogue
-- `3rd_party/mui/_index.md` — MUI component catalogue
+- `design_system/_index.md` — Design system catalogue
+- `design_system/3rd_party/mui/_index.md` — MUI component catalogue
 
 ## Verification
 

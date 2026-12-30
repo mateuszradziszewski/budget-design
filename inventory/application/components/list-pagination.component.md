@@ -38,8 +38,8 @@
 
 ## Components
 
-- [`mui.component.select`](../../3rd_party/mui/select.component.md#select)
-- [`mui.component.pagination`](../../3rd_party/mui/pagination.component.md#pagination)
+- [`mui.component.select`](../../design_system/3rd_party/mui/select.component.md#select)
+- [`mui.component.pagination`](../../design_system/3rd_party/mui/pagination.component.md#pagination)
 
 ## Behavior
 

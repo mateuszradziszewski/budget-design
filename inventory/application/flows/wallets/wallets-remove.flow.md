@@ -1,4 +1,4 @@
-﻿# Remove Wallet
+# Remove Wallet
 
 - ID: `app.flow.wallets.remove`
 - Purpose: User removes a wallet that has no associated cash operations.
@@ -38,5 +38,5 @@ A snackbar shows "Could not remove wallet"; the user remains on the wallet setti
 
 ## Related Components
 
-- [`mui.component.dialog`](../../../3rd_party/mui/dialog.component.md#dialog)
-- [`mui.component.button`](../../../3rd_party/mui/button.component.md#button)
+- [`mui.component.dialog`](../../../design_system/3rd_party/mui/dialog.component.md#dialog)
+- [`mui.component.button`](../../../design_system/3rd_party/mui/button.component.md#button)

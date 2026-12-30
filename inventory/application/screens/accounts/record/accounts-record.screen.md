@@ -36,10 +36,10 @@
 
 ## Components
 
-- [`mui.component.typography`](../../../../3rd_party/mui/typography.component.md#typography)
-- [`mui.component.text-field`](../../../../3rd_party/mui/text-field.component.md#text-field)
-- [`mui.component.select`](../../../../3rd_party/mui/select.component.md#select)
-- [`mui.component.button`](../../../../3rd_party/mui/button.component.md#button)
+- [`mui.component.typography`](../../../../design_system/3rd_party/mui/typography.component.md#typography)
+- [`mui.component.text-field`](../../../../design_system/3rd_party/mui/text-field.component.md#text-field)
+- [`mui.component.select`](../../../../design_system/3rd_party/mui/select.component.md#select)
+- [`mui.component.button`](../../../../design_system/3rd_party/mui/button.component.md#button)
 
 ## Interactions
 

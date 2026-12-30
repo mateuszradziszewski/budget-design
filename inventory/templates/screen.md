@@ -36,7 +36,7 @@ Describe each declared state: how it is reached, visible copy, controls, and reg
 
 ## Components
 
-- [`component.id`](../../../3rd_party/mui/file.component.md#heading)
+- [`component.id`](../../../design_system/3rd_party/mui/file.component.md#heading)
 
 ## Interactions
 

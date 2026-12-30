@@ -52,11 +52,11 @@ Supported list properties:
 
 ## Components
 
-- [`mui.component.chip`](../../3rd_party/mui/chip.component.md#chip)
-- [`mui.component.popover`](../../3rd_party/mui/popover.component.md#popover)
-- [`mui.component.text-field`](../../3rd_party/mui/text-field.component.md#text-field)
-- [`mui.component.list-item`](../../3rd_party/mui/list-item.component.md#list-item)
-- [`mui.component.date-time`](../../3rd_party/mui/date-time.component.md#date-time)
+- [`mui.component.chip`](../../design_system/3rd_party/mui/chip.component.md#chip)
+- [`mui.component.popover`](../../design_system/3rd_party/mui/popover.component.md#popover)
+- [`mui.component.text-field`](../../design_system/3rd_party/mui/text-field.component.md#text-field)
+- [`mui.component.list-item`](../../design_system/3rd_party/mui/list-item.component.md#list-item)
+- [`mui.component.date-time`](../../design_system/3rd_party/mui/date-time.component.md#date-time)
 
 ## Behavior
 
