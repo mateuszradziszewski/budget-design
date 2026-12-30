@@ -6,7 +6,6 @@ Domain-agnostic reusable components built by the application team:
 |---|---|---|
 | App Bar | `app.component.app-bar` | [`app-bar.component.md`](./app-bar.component.md#app-bar) |
 | Sidebar | `app.component.sidebar` | [`sidebar.component.md`](./sidebar.component.md#sidebar) |
-| Hierarchy Panel | `app.component.hierarchy-panel` | [`hierarchy-panel.component.md`](./hierarchy-panel.component.md#hierarchy-panel) |
 | Filter Selector | `app.component.filter-selector` | [`filter-selector.component.md`](./filter-selector.component.md#filter-selector) |
 | List Pagination | `app.component.list-pagination` | [`list-pagination.component.md`](./list-pagination.component.md#list-pagination) |
 | List Empty State | `app.component.list-empty-state` | [`list-empty-state.component.md`](./list-empty-state.component.md#list-empty-state) |

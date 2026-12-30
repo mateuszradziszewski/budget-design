@@ -50,7 +50,7 @@
 
 ## Components
 
-- [`app.component.hierarchy-panel`](../../../../design_system/custom/hierarchy-panel.component.md#hierarchy-panel)
+- [`app.component.hierarchy-panel`](../../components/hierarchy-panel.component.md#hierarchy-panel)
 - [`app.component.details-panel`](../../../components/details-panel.component.md#details-panel)
 - [`app.component.interval-timeline`](../../../../design_system/custom/interval-timeline.component.md#interval-timeline)
 - [`app.component.form-alerts`](../../../../design_system/custom/form-alerts.component.md#form-alerts)

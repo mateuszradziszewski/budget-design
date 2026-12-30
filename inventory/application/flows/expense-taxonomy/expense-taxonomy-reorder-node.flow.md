@@ -41,4 +41,4 @@ No confirmation dialog or snackbar is shown for a reorder, and no dedicated succ
 
 ## Related Components
 
-- [`app.component.hierarchy-panel`](../../../design_system/custom/hierarchy-panel.component.md#hierarchy-panel)
+- [`app.component.hierarchy-panel`](../../components/hierarchy-panel.component.md#hierarchy-panel)
