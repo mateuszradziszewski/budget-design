@@ -11,7 +11,7 @@
 
 | File | Purpose | File ID |
 |------|---------|---------|
-| Design System / MUI | Imported 3rd-party MUI component library | `af0d4999-2a12-80e9-8009-2d35811b51ee` |
+| Design System / MUI | Imported 3rd-party MUI component library | `af0d4999-2a12-80e9-8009-2e0ded6eeb0f` |
 | Design System / Toolpad | Imported 3rd-party Toolpad component library | `af0d4999-2a12-80e9-8009-2d35afda79cf` |
 | Design System / Custom | Domain-agnostic reusable components | `af0d4999-2a12-80e9-8009-2d35bd57d316` |
 
