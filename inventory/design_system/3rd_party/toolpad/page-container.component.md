@@ -25,11 +25,13 @@
 
 ## Penpot Reference
 
-- Page ID: missing
+- Page ID: `f58314f6-2d68-802a-8009-25471b6eac24`
 
 | Variant | State | Desktop | Tablet | Mobile |
 |---|---|---|---|---|
-| Default | Default | — | — | — |
+| Default | Default | [66d1fee0-31ae-80b4-8009-254e10e32795](penpot-exports/66d1fee0-31ae-80b4-8009-254e10e32795.penpot.png) | [e98df511-0f51-802f-8009-256a11e8cfa4](penpot-exports/e98df511-0f51-802f-8009-256a11e8cfa4.penpot.png) | [e98df511-0f51-802f-8009-256a13a1a46e](penpot-exports/e98df511-0f51-802f-8009-256a13a1a46e.penpot.png) |
+
+There are no standalone Page Container boards; the three Dashboard Layout boards show the breadcrumb and page heading area within the layout's content region at each viewport.
 
 ## Behavior
 

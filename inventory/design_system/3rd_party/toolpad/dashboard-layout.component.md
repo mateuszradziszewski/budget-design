@@ -28,13 +28,15 @@
 
 ## Penpot Reference
 
-- Page ID: missing
+- Page ID: `f58314f6-2d68-802a-8009-25471b6eac24`
 
 | Variant | State | Desktop | Tablet | Mobile |
 |---|---|---|---|---|
-| Default | Expanded | — | — | — |
-| Default | Collapsed | — | — | — |
-| Default | Overlay | — | — | — |
+| Default | Expanded | [66d1fee0-31ae-80b4-8009-254e10e32795](penpot-exports/66d1fee0-31ae-80b4-8009-254e10e32795.penpot.png) | — | — |
+| Default | Collapsed | — | [e98df511-0f51-802f-8009-256a11e8cfa4](penpot-exports/e98df511-0f51-802f-8009-256a11e8cfa4.penpot.png) | — |
+| Default | Overlay | — | — | [e98df511-0f51-802f-8009-256a13a1a46e](penpot-exports/e98df511-0f51-802f-8009-256a13a1a46e.penpot.png) |
+
+Each state maps to the board for its viewport: the desktop board shows the expanded sidebar, the tablet board the collapsed icon-only rail, and the mobile board the layout without a persistent sidebar. The mobile board shows the navigation overlay closed; the overlay is opened from the app bar toggle.
 
 ## Behavior
 
