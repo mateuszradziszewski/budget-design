@@ -47,17 +47,17 @@
 
 ## Components
 
-- [`mui.component.paper`](../../design_system/3rd_party/mui/paper.component.md#paper)
-- [`mui.component.text-field`](../../design_system/3rd_party/mui/text-field.component.md#text-field)
-- [`mui.component.button`](../../design_system/3rd_party/mui/button.component.md#button)
-- [`mui.component.dialog`](../../design_system/3rd_party/mui/dialog.component.md#dialog)
-- [`mui.component.typography`](../../design_system/3rd_party/mui/typography.component.md#typography)
+- [`mui.component.paper`](../../design_system/3rd_party/mui/paper/paper.component.md#paper)
+- [`mui.component.text-field`](../../design_system/3rd_party/mui/text-field/text-field.component.md#text-field)
+- [`mui.component.button`](../../design_system/3rd_party/mui/button/button.component.md#button)
+- [`mui.component.dialog`](../../design_system/3rd_party/mui/dialog/dialog.component.md#dialog)
+- [`mui.component.typography`](../../design_system/3rd_party/mui/typography/typography.component.md#typography)
 - [`app.component.interval-timeline`](../../design_system/custom/interval-timeline.component.md#interval-timeline)
 - [`app.component.form-alerts`](../../design_system/custom/form-alerts.component.md#form-alerts)
-- [`mui.component.checkbox`](../../design_system/3rd_party/mui/checkbox.component.md#checkbox)
-- [`mui.component.date-time`](../../design_system/3rd_party/mui/date-time.component.md#date-time)
-- [`mui.component.divider`](../../design_system/3rd_party/mui/divider.component.md#divider)
-- [`mui.component.alert`](../../design_system/3rd_party/mui/alert.component.md#alert)
+- [`mui.component.checkbox`](../../design_system/3rd_party/mui/checkbox/checkbox.component.md#checkbox)
+- [`mui.component.date-time`](../../design_system/3rd_party/mui/date-time/date-time.component.md#date-time)
+- [`mui.component.divider`](../../design_system/3rd_party/mui/divider/divider.component.md#divider)
+- [`mui.component.alert`](../../design_system/3rd_party/mui/alert/alert.component.md#alert)
 
 ## Behavior
 

@@ -23,8 +23,10 @@ Describe each declared state: how it is reached, visible copy, controls, and reg
 
 | State | Desktop | Tablet | Mobile |
 |---|---|---|---|
-| Default | [<frame-id>](<path of penpot export>) | [<frame-id>](<path of penpot export>) | [<frame-id>](<path of penpot export>) |
-| `<state>` | [<frame-id>](<path of penpot export>) | [<frame-id>](<path of penpot export>) | [<frame-id>](<path of penpot export>) |
+| Default | [<board-id>](<path of penpot export>) | [<board-id>](<path of penpot export>) | [<board-id>](<path of penpot export>) |
+| `<state>` | [<board-id>](<path of penpot export>) | [<board-id>](<path of penpot export>) | [<board-id>](<path of penpot export>) |
+
+Penpot export files are named after the board ID: `<board-id>.penpot.png`.
 
 ## Screenshots
 

@@ -29,10 +29,10 @@
 
 ## Components
 
-- [`mui.component.app-bar`](../../../../design_system/3rd_party/mui/app-bar.component.md#app-bar)
-- [`mui.component.drawer`](../../../../design_system/3rd_party/mui/drawer.component.md#drawer)
-- [`mui.component.list-item`](../../../../design_system/3rd_party/mui/list-item.component.md#list-item)
-- [`mui.component.typography`](../../../../design_system/3rd_party/mui/typography.component.md#typography)
+- [`mui.component.app-bar`](../../../../design_system/3rd_party/mui/app-bar/app-bar.component.md#app-bar)
+- [`mui.component.drawer`](../../../../design_system/3rd_party/mui/drawer/drawer.component.md#drawer)
+- [`mui.component.list-item`](../../../../design_system/3rd_party/mui/list-item/list-item.component.md#list-item)
+- [`mui.component.typography`](../../../../design_system/3rd_party/mui/typography/typography.component.md#typography)
 
 ## Interactions
 

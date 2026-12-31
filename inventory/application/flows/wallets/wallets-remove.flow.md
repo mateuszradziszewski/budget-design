@@ -38,5 +38,5 @@ A snackbar shows "Could not remove wallet"; the user remains on the wallet setti
 
 ## Related Components
 
-- [`mui.component.dialog`](../../../design_system/3rd_party/mui/dialog.component.md#dialog)
-- [`mui.component.button`](../../../design_system/3rd_party/mui/button.component.md#button)
+- [`mui.component.dialog`](../../../design_system/3rd_party/mui/dialog/dialog.component.md#dialog)
+- [`mui.component.button`](../../../design_system/3rd_party/mui/button/button.component.md#button)

@@ -48,9 +48,9 @@
 
 ## Components
 
-- [`mui.component.paper`](../../design_system/3rd_party/mui/paper.component.md#paper)
-- [`mui.component.button`](../../design_system/3rd_party/mui/button.component.md#button)
-- [`mui.component.typography`](../../design_system/3rd_party/mui/typography.component.md#typography)
+- [`mui.component.paper`](../../design_system/3rd_party/mui/paper/paper.component.md#paper)
+- [`mui.component.button`](../../design_system/3rd_party/mui/button/button.component.md#button)
+- [`mui.component.typography`](../../design_system/3rd_party/mui/typography/typography.component.md#typography)
 
 ## Behavior
 

@@ -30,7 +30,9 @@ A state is a condition the component is in at a given moment, such as Expanded, 
 
 | Variant | State | Desktop | Tablet | Mobile |
 |---|---|---|---|---|
-| `<variant>` | `<state>` | [<frame-id>](<path of penpot export>) | [<frame-id>](<path of penpot export>) | [<frame-id>](<path of penpot export>) |
+| `<variant>` | `<state>` | [<board-id>](<path of penpot export>) | [<board-id>](<path of penpot export>) | [<board-id>](<path of penpot export>) |
+
+Penpot export files are named after the board ID: `<board-id>.penpot.png`.
 
 ## Components
 

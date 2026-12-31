@@ -40,7 +40,7 @@
 ## Components
 
 - [`toolpad.component.dashboard-layout`](../3rd_party/toolpad/dashboard-layout.component.md#dashboard-layout)
-- [`mui.component.drawer`](../3rd_party/mui/drawer.component.md#drawer)
+- [`mui.component.drawer`](../3rd_party/mui/drawer/drawer.component.md#drawer)
 
 ## Behavior
 

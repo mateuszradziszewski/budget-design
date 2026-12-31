@@ -37,7 +37,7 @@
 
 ## Components
 
-- [`mui.component.skeleton`](../3rd_party/mui/skeleton.component.md#skeleton)
+- [`mui.component.skeleton`](../3rd_party/mui/skeleton/skeleton.component.md#skeleton)
 
 ## Behavior
 

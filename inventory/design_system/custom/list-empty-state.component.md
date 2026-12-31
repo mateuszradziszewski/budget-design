@@ -43,8 +43,8 @@ Observed copy:
 
 ## Components
 
-- [`mui.component.typography`](../3rd_party/mui/typography.component.md#typography)
-- [`mui.component.button`](../3rd_party/mui/button.component.md#button)
+- [`mui.component.typography`](../3rd_party/mui/typography/typography.component.md#typography)
+- [`mui.component.button`](../3rd_party/mui/button/button.component.md#button)
 
 ## Behavior
 

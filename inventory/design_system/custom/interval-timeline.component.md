@@ -38,9 +38,9 @@
 
 ## Components
 
-- [`mui.component.button`](../3rd_party/mui/button.component.md#button)
-- [`mui.component.date-time`](../3rd_party/mui/date-time.component.md#date-time)
-- [`mui.component.typography`](../3rd_party/mui/typography.component.md#typography)
+- [`mui.component.button`](../3rd_party/mui/button/button.component.md#button)
+- [`mui.component.date-time`](../3rd_party/mui/date-time/date-time.component.md#date-time)
+- [`mui.component.typography`](../3rd_party/mui/typography/typography.component.md#typography)
 
 ## Behavior
 

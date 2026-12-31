@@ -4,33 +4,7 @@
 
 `inventory/design_system/` documents the design system observed in the implemented Budget application. Record design tokens, visual primitives, patterns, and conventions as they exist in the running application. Document only what is observed; do not propose changes or record approved specification here.
 
-## Structure
-
-```text
-design_system/
-├── AGENTS.md
-├── _index.md
-├── custom/
-│   ├── AGENTS.md
-│   ├── _index.md
-│   └── <component>/
-│       ├── <component>.component.md
-│       ├── screenshots/
-│       │   ├── <component>.screenshot-desktop.png
-│       │   ├── <component>.screenshot-tablet.png
-│       │   └── <component>.screenshot-mobile.png
-│       └── penpot-exports/
-│           └── <frame-name>.penpot.png
-└── 3rd_party/
-    ├── mui/
-    │   ├── AGENTS.md
-    │   ├── _index.md
-    │   └── <component>.component.md
-    └── toolpad/
-        ├── AGENTS.md
-        ├── _index.md
-        └── <component>.component.md
-```
+## Directory responsibilities
 
 - `tokens/` — Color palette, typography scale, spacing scale, elevation/shadow, breakpoints, and other foundational design tokens extracted from the application theme.
 - `primitives/` — Visual primitives and atomic elements (e.g., icon set, divider styles, surface treatments) not covered by third-party component documentation.
@@ -50,7 +24,7 @@ Sections without documents yet are future placeholders. Do not create stub files
 
 ## Third-party components (`3rd_party/<library>/`)
 
-Document third-party components used by the application. Each third-party component gets its own file so that it can be linked consistently. Record the implementation package. Do not document hooks, API clients, utilities, or other purely technical modules.
+Document third-party components used by the application. Each third-party component gets its own directory so that it can be linked consistently: the component document lives at `<library>/<component>/<component>.component.md`, with a `penpot-exports/` asset subdirectory alongside it containing `<board-id>.penpot.png` files. This follows the same per-component layout convention as `custom/` components. Record the implementation package. Do not document hooks, API clients, utilities, or other purely technical modules.
 
 Each library subdirectory maintains its own `AGENTS.md` and `_index.md` catalogue. See the library-specific instructions before creating or editing documents there.
 

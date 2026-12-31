@@ -44,7 +44,7 @@ application/
 │           │   ├── <screen>.screenshot-tablet.png
 │           │   └── <screen>.screenshot-mobile.png
 │           └── penpot-exports/
-│               └── <frame-name>.penpot.png
+│               └── <board-id>.penpot.png
 ├── components/
 │   ├── _index.md
 │   └── <component>/
@@ -54,7 +54,7 @@ application/
 │       │   ├── <component>.screenshot-tablet.png
 │       │   └── <component>.screenshot-mobile.png
 │       └── penpot-exports/
-│           └── <frame-name>.penpot.png
+│           └── <board-id>.penpot.png
 └── flows/
     ├── _index.md
     └── <area>/
@@ -89,7 +89,7 @@ Capture additional screen states only when they show a meaningfully different sc
 - Don’t repeat the same isolated component state as a screen screenshot just because that component appears there. The screen capture should add context or show an interaction that the component capture cannot.
 - Don’t capture every combination of component states. Choose representative combinations that explain how the screen behaves.
 
-Every frame in the Budget Penpot file has a committed PNG export stored in the owning component or screen document's asset subdirectory. Link each Budget frame ID in the table to that PNG using the format shown in the `Penpot Reference` section of `templates/screen.md` and `templates/component.md`. The owning document is the only Markdown file that links the PNG; other documents reference its `Penpot Reference` section instead of duplicating the link or image. Use `—` where no frame exists for a cell. Imported MUI and Toolpad reference frames are not exported and remain plain frame IDs.
+Every board in the Budget Penpot file has a committed PNG export stored in the owning component or screen document's asset subdirectory. Name each Penpot export file `<board-id>.penpot.png` using the board ID, not the board name. Link each Budget board ID in the table to that PNG using the format shown in the `Penpot Reference` section of `templates/screen.md` and `templates/component.md`. The owning document is the only Markdown file that links the PNG; other documents reference its `Penpot Reference` section instead of duplicating the link or image. Use `—` where no board exists for a cell. Imported MUI reference boards are exported into the owning component document's `penpot-exports/` subdirectory and linked like Budget boards. Imported Toolpad reference boards are not exported and remain plain board IDs.
 
 ### Design System directory
 
@@ -107,12 +107,15 @@ design_system/
 │       │   ├── <component>.screenshot-tablet.png
 │       │   └── <component>.screenshot-mobile.png
 │       └── penpot-exports/
-│           └── <frame-name>.penpot.png
+│           └── <board-id>.penpot.png
 └── 3rd_party/
     ├── mui/
     │   ├── AGENTS.md
     │   ├── _index.md
-    │   └── <component>.component.md
+    │   └── <component>/
+    │       ├── <component>.component.md
+    │       └── penpot-exports/
+    │           └── <board-id>.penpot.png
     └── toolpad/
         ├── AGENTS.md
         ├── _index.md
@@ -121,7 +124,7 @@ design_system/
 
 - `AGENTS.md` — Instructions for documenting the design system.
 - `custom/` — Domain-agnostic reusable components built by the application team. Generic UI building blocks (app bar, sidebar, filter selector, list pagination, etc.) not tied to any specific business domain. See `design_system/custom/AGENTS.md`.
-- `3rd_party/` — Third-party component documentation (MUI, Toolpad), organized by library. These form the component foundation the application builds on.
+- `3rd_party/` — Third-party component documentation (MUI, Toolpad), organized by library. These form the component foundation the application builds on. MUI component documents live in per-component subdirectories (`mui/<component>/<component>.component.md`) with a `penpot-exports/` asset subdirectory containing exported board PNGs. See `design_system/3rd_party/mui/AGENTS.md`.
 
 ## General conventions
 

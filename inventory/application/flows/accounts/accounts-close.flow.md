@@ -40,5 +40,5 @@ A snackbar shows "Could not close bank account"; the bank account remains open.
 
 ## Related Components
 
-- [`mui.component.dialog`](../../../design_system/3rd_party/mui/dialog.component.md#dialog)
-- [`mui.component.button`](../../../design_system/3rd_party/mui/button.component.md#button)
+- [`mui.component.dialog`](../../../design_system/3rd_party/mui/dialog/dialog.component.md#dialog)
+- [`mui.component.button`](../../../design_system/3rd_party/mui/button/button.component.md#button)

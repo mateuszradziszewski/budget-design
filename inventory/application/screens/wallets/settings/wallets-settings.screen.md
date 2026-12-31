@@ -50,13 +50,13 @@
 - [`app.component.interval-timeline`](../../../../design_system/custom/interval-timeline.component.md#interval-timeline)
 - [`app.component.form-alerts`](../../../../design_system/custom/form-alerts.component.md#form-alerts)
 - [`app.component.snackbar-feedback`](../../../../design_system/custom/snackbar-feedback.component.md#snackbar-feedback)
-- [`mui.component.typography`](../../../../design_system/3rd_party/mui/typography.component.md#typography)
-- [`mui.component.chip`](../../../../design_system/3rd_party/mui/chip.component.md#chip)
-- [`mui.component.paper`](../../../../design_system/3rd_party/mui/paper.component.md#paper)
-- [`mui.component.text-field`](../../../../design_system/3rd_party/mui/text-field.component.md#text-field)
-- [`mui.component.select`](../../../../design_system/3rd_party/mui/select.component.md#select)
-- [`mui.component.dialog`](../../../../design_system/3rd_party/mui/dialog.component.md#dialog)
-- [`mui.component.button`](../../../../design_system/3rd_party/mui/button.component.md#button)
+- [`mui.component.typography`](../../../../design_system/3rd_party/mui/typography/typography.component.md#typography)
+- [`mui.component.chip`](../../../../design_system/3rd_party/mui/chip/chip.component.md#chip)
+- [`mui.component.paper`](../../../../design_system/3rd_party/mui/paper/paper.component.md#paper)
+- [`mui.component.text-field`](../../../../design_system/3rd_party/mui/text-field/text-field.component.md#text-field)
+- [`mui.component.select`](../../../../design_system/3rd_party/mui/select/select.component.md#select)
+- [`mui.component.dialog`](../../../../design_system/3rd_party/mui/dialog/dialog.component.md#dialog)
+- [`mui.component.button`](../../../../design_system/3rd_party/mui/button/button.component.md#button)
 
 ## Interactions
 

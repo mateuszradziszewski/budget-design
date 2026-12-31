@@ -35,7 +35,7 @@
 ## Components
 
 - [`toolpad.component.dashboard-layout`](../3rd_party/toolpad/dashboard-layout.component.md#dashboard-layout)
-- [`mui.component.app-bar`](../3rd_party/mui/app-bar.component.md#app-bar)
+- [`mui.component.app-bar`](../3rd_party/mui/app-bar/app-bar.component.md#app-bar)
 
 ## Behavior
 
