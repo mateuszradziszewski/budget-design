@@ -8,6 +8,11 @@ The tool is intentionally independent from `budget-e2e`: it has its own
 `package.json`, TypeScript config, seed data, and selectors. It never starts or
 stops the application stack and never wipes databases.
 
+Which states to capture, and when to avoid duplicating component states across
+screens, is decided in
+[`inventory/AGENTS.md → Screen states`](../../inventory/AGENTS.md#screen-states).
+The tool applies the same policy to the screenshot set it refreshes.
+
 ## Requirements
 
 - Node.js 20 or higher

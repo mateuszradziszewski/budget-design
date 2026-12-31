@@ -70,6 +70,25 @@ application/
 - `flows/` — One document per significant user journey. Document the successful path and meaningful alternatives such as validation errors, cancellation, permission restrictions, and user-visible failures. Avoid low-level technical failure details.
   - Every flow has a `Form Input Values` section containing only exact values entered, selected, toggled, or changed through form or editor controls, including validation inputs. Do not include displayed values, messages, labels, ordering, or expected outputs in this section; describe those in the flow steps or alternative paths. Write "None." when the flow requires no form inputs. Values must be specific and reproducible for testing and verification; extract them from E2E test factories when available.
 
+#### Screen states
+
+A screen capture shows the screen as a whole: how its parts work together in context. Avoid duplicating a component’s standalone state in every screen that uses it.
+
+For each screen, prioritize three categories of states:
+
+1. **Initial state** — what users see when they first arrive, including a distinct initial loading or empty state when relevant.
+2. **Most common state** — a realistic, populated example of the screen in ordinary use.
+3. **Integrated interaction states** — states that reveal how multiple components affect one another on that screen. For example, applying a filter and seeing its effect on results and pagination, or selecting an item and seeing the details panel update.
+
+Capture additional screen states only when they show a meaningfully different screen composition, available actions, or user-facing outcome — for example, a screen-level error, a confirmation dialog that changes the surrounding workflow, or a responsive difference that would otherwise be missed.
+
+**Avoid duplication with component documentation:**
+
+- Capture a component’s standalone states in its component document.
+- Capture a screen state when the component’s state matters in context — especially when it changes or interacts with other screen regions.
+- Don’t repeat the same isolated component state as a screen screenshot just because that component appears there. The screen capture should add context or show an interaction that the component capture cannot.
+- Don’t capture every combination of component states. Choose representative combinations that explain how the screen behaves.
+
 Every frame in the Budget Penpot file has a committed PNG export stored in the owning component or screen document's asset subdirectory. Link each Budget frame ID in the table to that PNG using the format shown in the `Penpot Reference` section of `templates/screen.md` and `templates/component.md`. The owning document is the only Markdown file that links the PNG; other documents reference its `Penpot Reference` section instead of duplicating the link or image. Use `—` where no frame exists for a cell. Imported MUI and Toolpad reference frames are not exported and remain plain frame IDs.
 
 ### Design System directory
