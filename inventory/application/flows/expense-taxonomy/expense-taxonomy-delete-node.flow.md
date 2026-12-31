@@ -34,4 +34,4 @@ No dedicated user-visible failure message was verified for the delete action.
 
 ## Related Components
 
-- [`mui.component.button`](../../../3rd_party/mui/button.component.md#button)
+- [`mui.component.button`](../../../design_system/3rd_party/mui/button/button.component.md#button)

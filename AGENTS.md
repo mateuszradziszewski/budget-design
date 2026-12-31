@@ -9,8 +9,11 @@ This repository contains documentation and tooling for understanding the existin
 - `inventory/`: observed current application state.
 - `specification/`: approved UX design and behavior.
 - `verification/`: verification methodology, tooling, and local reports.
-- `penpot/`: Penpot file, page, and frame documentation.
 - `tools/`: independent helper tools for maintaining design artifacts. In particular, `tools/inventory-capture/` seeds realistic data into a running local stack and refreshes the 138 inventory screenshots (46 states across 3 viewports); see its `README.md` before running it.
+
+## Penpot Project References
+
+Penpot team, project, file IDs, and conventions: [`penpot-references.md`](./penpot-references.md)
 
 ## Standard viewport dimensions
 

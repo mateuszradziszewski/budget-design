@@ -55,7 +55,7 @@ The "Save" button in the category's General form does not save applicability tim
 
 ## Related Components
 
-- [`app.component.interval-timeline`](../../components/interval-timeline.component.md#interval-timeline)
-- [`mui.component.button`](../../../3rd_party/mui/button.component.md#button)
-- [`mui.component.dialog`](../../../3rd_party/mui/dialog.component.md#dialog)
-- [`mui.component.date-time`](../../../3rd_party/mui/date-time.component.md#date-time)
+- [`app.component.interval-timeline`](../../../design_system/custom/interval-timeline.component.md#interval-timeline)
+- [`mui.component.button`](../../../design_system/3rd_party/mui/button/button.component.md#button)
+- [`mui.component.dialog`](../../../design_system/3rd_party/mui/dialog/dialog.component.md#dialog)
+- [`mui.component.date-time`](../../../design_system/3rd_party/mui/date-time/date-time.component.md#date-time)

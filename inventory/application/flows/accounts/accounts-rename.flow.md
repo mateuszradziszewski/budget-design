@@ -42,5 +42,5 @@ The form has no Cancel button. Leaving the screen discards unsaved edits.
 
 ## Related Components
 
-- [`mui.component.text-field`](../../../3rd_party/mui/text-field.component.md#text-field)
-- [`mui.component.button`](../../../3rd_party/mui/button.component.md#button)
+- [`mui.component.text-field`](../../../design_system/3rd_party/mui/text-field/text-field.component.md#text-field)
+- [`mui.component.button`](../../../design_system/3rd_party/mui/button/button.component.md#button)

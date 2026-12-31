@@ -56,9 +56,9 @@ A snackbar shows "Could not correct wallet usage timeline"; the user remains on 
 
 ## Related Components
 
-- [`app.component.interval-timeline`](../../components/interval-timeline.component.md#interval-timeline)
-- [`app.component.form-alerts`](../../components/form-alerts.component.md#form-alerts)
-- [`app.component.snackbar-feedback`](../../components/snackbar-feedback.component.md#snackbar-feedback)
-- [`mui.component.dialog`](../../../3rd_party/mui/dialog.component.md#dialog)
-- [`mui.component.date-time`](../../../3rd_party/mui/date-time.component.md#date-time)
-- [`mui.component.button`](../../../3rd_party/mui/button.component.md#button)
+- [`app.component.interval-timeline`](../../../design_system/custom/interval-timeline.component.md#interval-timeline)
+- [`app.component.form-alerts`](../../../design_system/custom/form-alerts.component.md#form-alerts)
+- [`app.component.snackbar-feedback`](../../../design_system/custom/snackbar-feedback.component.md#snackbar-feedback)
+- [`mui.component.dialog`](../../../design_system/3rd_party/mui/dialog/dialog.component.md#dialog)
+- [`mui.component.date-time`](../../../design_system/3rd_party/mui/date-time/date-time.component.md#date-time)
+- [`mui.component.button`](../../../design_system/3rd_party/mui/button/button.component.md#button)

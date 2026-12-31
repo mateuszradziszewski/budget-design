@@ -8,6 +8,11 @@ The tool is intentionally independent from `budget-e2e`: it has its own
 `package.json`, TypeScript config, seed data, and selectors. It never starts or
 stops the application stack and never wipes databases.
 
+Which states to capture, and when to avoid duplicating component states across
+screens, is decided in
+[`inventory/AGENTS.md → Screen states`](../../inventory/AGENTS.md#screen-states).
+The tool applies the same policy to the screenshot set it refreshes.
+
 ## Requirements
 
 - Node.js 20 or higher
@@ -152,14 +157,14 @@ Each viewport is captured in a dedicated browser instance for clean isolation.
 
 | Screen ID | States | Inventory output (under `inventory/`) |
 |---|---|---|
-| `app-shell` | default, navigation-drawer-open | `application/screens/shell/app-shell/app-shell.screenshot-{viewport}.png` |
-| `accounts-list` | default, empty, loading, filtered-no-results, filter-builder-open | `application/screens/accounts/list/accounts-list.screenshot-{viewport}.png` |
-| `accounts-record` | default, validation-error, submitting, creation-failure | `application/screens/accounts/record/accounts-record.screenshot-{viewport}.png` |
-| `accounts-settings` | default, loading, error, validation-error, confirmation-dialog-open, currency-editing-enabled, close-date-enabled, operation-failure | `application/screens/accounts/settings/accounts-settings.screenshot-{viewport}.png` |
-| `wallets-list` | default, empty, loading, filtered-no-results, filter-builder-open | `application/screens/wallets/list/wallets-list.screenshot-{viewport}.png` |
-| `wallets-record` | default, validation-error, submitting, unavailable-currency, creation-failure | `application/screens/wallets/record/wallets-record.screenshot-{viewport}.png` |
-| `wallets-settings` | default, loading, error, validation-error, confirmation-dialog-open, currency-editing-enabled, timeline-editing-enabled, operation-failure | `application/screens/wallets/settings/wallets-settings.screenshot-{viewport}.png` |
-| `expense-taxonomy-list` | default, empty, loading, node-selected, new-group-form, new-category-form, timeline-editing, validation-error, unsaved-changes-dialog | `application/screens/expense-taxonomy/list/expenseTaxonomy-list.screenshot-{viewport}.png` |
+| `app-shell` | default, navigation-drawer-open | `application/screens/shell/app-shell/screenshots/app-shell.screenshot-{viewport}.png` |
+| `accounts-list` | default, empty, loading, filtered-no-results, filter-builder-open | `application/screens/accounts/list/screenshots/accounts-list.screenshot-{viewport}.png` |
+| `accounts-record` | default, validation-error, submitting, creation-failure | `application/screens/accounts/record/screenshots/accounts-record.screenshot-{viewport}.png` |
+| `accounts-settings` | default, loading, error, validation-error, confirmation-dialog-open, currency-editing-enabled, close-date-enabled, operation-failure | `application/screens/accounts/settings/screenshots/accounts-settings.screenshot-{viewport}.png` |
+| `wallets-list` | default, empty, loading, filtered-no-results, filter-builder-open | `application/screens/wallets/list/screenshots/wallets-list.screenshot-{viewport}.png` |
+| `wallets-record` | default, validation-error, submitting, unavailable-currency, creation-failure | `application/screens/wallets/record/screenshots/wallets-record.screenshot-{viewport}.png` |
+| `wallets-settings` | default, loading, error, validation-error, confirmation-dialog-open, currency-editing-enabled, timeline-editing-enabled, operation-failure | `application/screens/wallets/settings/screenshots/wallets-settings.screenshot-{viewport}.png` |
+| `expense-taxonomy-list` | default, empty, loading, node-selected, new-group-form, new-category-form, timeline-editing, validation-error, unsaved-changes-dialog | `application/screens/expense-taxonomy/list/screenshots/expenseTaxonomy-list.screenshot-{viewport}.png` |
 
 Each screen is captured at `desktop`, `tablet`, and `mobile` (138 PNGs total).
 

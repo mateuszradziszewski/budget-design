@@ -8,21 +8,123 @@
 
 ```text
 inventory/
-├── AGENTS.md
-├── templates/                # Document templates; read the relevant one before creating a document
-├── application/
-│   ├── navigation.md
-│   ├── layouts/<layout>.layout.md
-│   ├── screens/_index.md, <area>/<screen>.screen.md
-│   ├── components/_index.md, <component>.component.md
-│   └── flows/_index.md, <area>/<flow>.flow.md
-└── 3rd_party/
-    ├── mui/ (AGENTS.md, _index.md, <component>.component.md)
-    └── toolpad/ (AGENTS.md, _index.md)
+├── AGENTS.md          # This file: inventory documentation instructions
+├── templates/         # Document templates for creating new inventory documents
+├── application/       # Custom application screens, domain-specific components, layouts, flows, and navigation
+└── design_system/     # Design tokens, primitives, patterns, domain-agnostic reusable components, and third-party component documentation
 ```
 
-- `application/` — Custom application screens, components, layouts, flows, and navigation.
-- `3rd_party/` — Third-party component documentation (MUI, Toolpad), organized by library.
+### Templates directory
+
+```text
+templates/
+├── navigation.md
+├── layout.md
+├── screen.md
+├── component.md
+└── flow.md
+```
+
+Read only the template you need before creating or updating a document. Include only applicable sections.
+
+### Application directory
+
+```text
+application/
+├── navigation.md
+├── layouts/
+│   └── <layout>.layout.md
+├── screens/
+│   ├── _index.md
+│   └── <area>/
+│       └── <screen>/
+│           ├── <screen>.screen.md
+│           ├── screenshots/
+│           │   ├── <screen>.screenshot-desktop.png
+│           │   ├── <screen>.screenshot-tablet.png
+│           │   └── <screen>.screenshot-mobile.png
+│           └── penpot-exports/
+│               └── <board-id>.penpot.png
+├── components/
+│   ├── _index.md
+│   └── <component>/
+│       ├── <component>.component.md
+│       ├── screenshots/
+│       │   ├── <component>.screenshot-desktop.png
+│       │   ├── <component>.screenshot-tablet.png
+│       │   └── <component>.screenshot-mobile.png
+│       └── penpot-exports/
+│           └── <board-id>.penpot.png
+└── flows/
+    ├── _index.md
+    └── <area>/
+        └── <flow>.flow.md
+```
+
+- `navigation.md` — Overview, primary, secondary, and contextual navigation, and navigation behavior and screen mapping. Do not maintain a manually curated URL-to-screen mapping; routes are implementation metadata discovered from application routing configuration.
+- `layouts/` — Reusable application shells and content layouts observed in the implementation.
+- `screens/` — One Markdown file per full-page screen. Dialogs, drawers, and transient states are documented in relevant flows or component contexts, not as separate screens.
+  - List only components that are NOT already referenced in the screen's layout file. The layout documents its own components; screens document only screen-specific components.
+  - Store screenshots in the screen document's `screenshots/` subdirectory and link them with normal Markdown links. Follow the link format shown in the `Screenshots` section of `templates/screen.md`. Never embed them with `![...](...)`, so agents do not pull images into context automatically. Open a screenshot only when visual inspection is the task.
+- `components/` — UX-relevant domain-specific application components: components tied to a particular business domain (wallets, accounts, expense taxonomy) rather than reusable across the application.
+- `flows/` — One document per significant user journey. Document the successful path and meaningful alternatives such as validation errors, cancellation, permission restrictions, and user-visible failures. Avoid low-level technical failure details.
+  - Every flow has a `Form Input Values` section containing only exact values entered, selected, toggled, or changed through form or editor controls, including validation inputs. Do not include displayed values, messages, labels, ordering, or expected outputs in this section; describe those in the flow steps or alternative paths. Write "None." when the flow requires no form inputs. Values must be specific and reproducible for testing and verification; extract them from E2E test factories when available.
+
+#### Screen states
+
+A screen capture shows the screen as a whole: how its parts work together in context. Avoid duplicating a component’s standalone state in every screen that uses it.
+
+For each screen, prioritize three categories of states:
+
+1. **Initial state** — what users see when they first arrive, including a distinct initial loading or empty state when relevant.
+2. **Most common state** — a realistic, populated example of the screen in ordinary use.
+3. **Integrated interaction states** — states that reveal how multiple components affect one another on that screen. For example, applying a filter and seeing its effect on results and pagination, or selecting an item and seeing the details panel update.
+
+Capture additional screen states only when they show a meaningfully different screen composition, available actions, or user-facing outcome — for example, a screen-level error, a confirmation dialog that changes the surrounding workflow, or a responsive difference that would otherwise be missed.
+
+**Avoid duplication with component documentation:**
+
+- Capture a component’s standalone states in its component document.
+- Capture a screen state when the component’s state matters in context — especially when it changes or interacts with other screen regions.
+- Don’t repeat the same isolated component state as a screen screenshot just because that component appears there. The screen capture should add context or show an interaction that the component capture cannot.
+- Don’t capture every combination of component states. Choose representative combinations that explain how the screen behaves.
+
+Every board in the Budget Penpot file has a committed PNG export stored in the owning component or screen document's asset subdirectory. Name each Penpot export file `<board-id>.penpot.png` using the board ID, not the board name. Link each Budget board ID in the table to that PNG using the format shown in the `Penpot Reference` section of `templates/screen.md` and `templates/component.md`. The owning document is the only Markdown file that links the PNG; other documents reference its `Penpot Reference` section instead of duplicating the link or image. Use `—` where no board exists for a cell. Imported third-party reference boards are exported as `<board-id>.penpot.png` files and linked from each component document's `Penpot Reference` table. Library-specific export and linking conventions (directory placement, shared vs per-component asset subdirectories, and any ownership rules) live in each library's `AGENTS.md` (for example `design_system/3rd_party/mui/AGENTS.md`, `design_system/3rd_party/toolpad/AGENTS.md`).
+
+### Design System directory
+
+```text
+design_system/
+├── AGENTS.md
+├── _index.md
+├── custom/
+│   ├── AGENTS.md
+│   ├── _index.md
+│   └── <component>/
+│       ├── <component>.component.md
+│       ├── screenshots/
+│       │   ├── <component>.screenshot-desktop.png
+│       │   ├── <component>.screenshot-tablet.png
+│       │   └── <component>.screenshot-mobile.png
+│       └── penpot-exports/
+│           └── <board-id>.penpot.png
+└── 3rd_party/
+    ├── mui/
+    │   ├── AGENTS.md
+    │   ├── _index.md
+    │   └── <component>/
+    │       ├── <component>.component.md
+    │       └── penpot-exports/
+    │           └── <board-id>.penpot.png
+    └── toolpad/
+        ├── AGENTS.md
+        ├── _index.md
+        └── <component>.component.md
+```
+
+- `AGENTS.md` — Instructions for documenting the design system.
+- `custom/` — Domain-agnostic reusable components built by the application team. Generic UI building blocks (app bar, sidebar, filter selector, list pagination, etc.) not tied to any specific business domain. See `design_system/custom/AGENTS.md`.
+- `3rd_party/` — Third-party component documentation (MUI, Toolpad), organized by library. These form the component foundation the application builds on. MUI component documents live in per-component subdirectories (`mui/<component>/<component>.component.md`) with a `penpot-exports/` asset subdirectory containing exported board PNGs. See `design_system/3rd_party/mui/AGENTS.md`.
 
 ## General conventions
 
@@ -34,65 +136,6 @@ inventory/
 - Do not document detailed visual measurements, colors, typography, or spacing here; those belong in `specification/`.
 - Create and maintain `_index.md` catalogues when documents are added, removed, or renamed.
 - Do not include implementation details such as URLs, API endpoints, command types, database references, React component names, hook names, or file paths. Describe behavior, not implementation.
-
-## Document templates
-
-Read only the template you need before creating or updating a document:
-
-- Navigation: [`templates/navigation.md`](./templates/navigation.md)
-- Layout: [`templates/layout.md`](./templates/layout.md)
-- Screen: [`templates/screen.md`](./templates/screen.md)
-- Component: [`templates/component.md`](./templates/component.md)
-- Flow: [`templates/flow.md`](./templates/flow.md)
-
-Include only applicable sections.
-
-## Navigation
-
-`application/navigation.md` documents the overview, primary, secondary, and contextual navigation, and navigation behavior and screen mapping. Do not maintain a manually curated URL-to-screen mapping; routes are implementation metadata discovered from application routing configuration.
-
-## Layouts
-
-Document reusable application shells and content layouts observed in the implementation.
-
-## Screens
-
-Create one Markdown file per full-page screen. Dialogs, drawers, and transient states are documented in relevant flows or component contexts, not as separate screens.
-
-**Component documentation rule:** List only components that are NOT already referenced in the screen's layout file. The layout documents its own components; screens document only screen-specific components.
-
-### Screenshots
-
-Store screenshots next to the screen document and link them with normal Markdown links. Never embed them with `![...](...)`, so agents do not pull images into context automatically. Open a screenshot only when visual inspection is the task.
-
-## Components
-
-### Application components (`application/components/`)
-
-Document UX-relevant custom application components: shared application components and domain-specific composite components.
-
-### Third-party components (`3rd_party/<library>/`)
-
-Document third-party components used by the application. Each third-party component gets its own file so that it can be linked consistently. Record the implementation package. Do not document hooks, API clients, utilities, or other purely technical modules.
-
-### Penpot references
-
-The authoritative page and frame list lives in `penpot/<file>/<page>.penpot.md` (catalogued in [`penpot/_index.md`](../penpot/_index.md)). A component's `Penpot Reference` section must contain only `Penpot reference file: <link>`, where `<link>` points to the page document only and uses the page document ID as link text. Do not copy Page ID or Frame ID tables into inventory documents. If no page document exists yet, write "Not yet documented."
-
-## Flows
-
-Create one document per significant user journey. Document the successful path and meaningful alternatives such as validation errors, cancellation, permission restrictions, and user-visible failures. Avoid low-level technical failure details.
-
-Every flow has a `Form Input Values` section containing only exact values entered, selected, toggled, or changed through form or editor controls, including validation inputs. Do not include displayed values, messages, labels, ordering, or expected outputs in this section; describe those in the flow steps or alternative paths. Write "None." when the flow requires no form inputs. Values must be specific and reproducible for testing and verification; extract them from E2E test factories when available.
-
-## Indexes
-
-`_index.md` files are catalogues grouped by functional area. Keep them synchronized with the individual documents.
-
-- `application/screens/_index.md` — Screen catalogue
-- `application/components/_index.md` — Application component catalogue
-- `application/flows/_index.md` — Flow catalogue
-- `3rd_party/mui/_index.md` — MUI component catalogue
 
 ## Verification
 

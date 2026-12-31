@@ -8,4 +8,4 @@
 Describe the regions and their roles.
 
 - **Region name**: description.
-  - [`component.id`](../components/file.component.md#heading)
+  - [`component.id`](<path of component document>)

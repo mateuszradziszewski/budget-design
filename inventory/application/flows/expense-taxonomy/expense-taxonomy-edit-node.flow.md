@@ -53,6 +53,6 @@ Deleting the selected node is documented in [`app.flow.expense-taxonomy.delete-n
 
 ## Related Components
 
-- [`mui.component.text-field`](../../../3rd_party/mui/text-field.component.md#text-field)
-- [`mui.component.button`](../../../3rd_party/mui/button.component.md#button)
-- [`mui.component.dialog`](../../../3rd_party/mui/dialog.component.md#dialog)
+- [`mui.component.text-field`](../../../design_system/3rd_party/mui/text-field/text-field.component.md#text-field)
+- [`mui.component.button`](../../../design_system/3rd_party/mui/button/button.component.md#button)
+- [`mui.component.dialog`](../../../design_system/3rd_party/mui/dialog/dialog.component.md#dialog)

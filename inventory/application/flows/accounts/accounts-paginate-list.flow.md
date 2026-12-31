@@ -42,7 +42,7 @@ While a page's rows are loading, the list area shows loading skeletons in a coun
 
 ## Related Components
 
-- [`app.component.list-pagination`](../../components/list-pagination.component.md#list-pagination)
-- [`app.component.loading-skeletons`](../../components/loading-skeletons.component.md#loading-skeletons)
-- [`app.component.list-empty-state`](../../components/list-empty-state.component.md#list-empty-state)
-- [`app.component.filter-selector`](../../components/filter-selector.component.md#filter-selector)
+- [`app.component.list-pagination`](../../../design_system/custom/list-pagination.component.md#list-pagination)
+- [`app.component.loading-skeletons`](../../../design_system/custom/loading-skeletons.component.md#loading-skeletons)
+- [`app.component.list-empty-state`](../../../design_system/custom/list-empty-state.component.md#list-empty-state)
+- [`app.component.filter-selector`](../../../design_system/custom/filter-selector.component.md#filter-selector)

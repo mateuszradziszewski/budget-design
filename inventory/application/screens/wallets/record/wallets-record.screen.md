@@ -3,11 +3,6 @@
 - ID: `app.screen.wallets.record`
 - Purpose: Create a new wallet record — name, currency, and usage timeline.
 - Layout: [`app.layout.main`](../../../layouts/main.layout.md#main-layout)
-- States: Default, Validation Error, Submitting, Unavailable Currency, Creation Failure
-
-## Penpot Reference
-
-Penpot reference file: [penpot.budget.wallet-record](../../../../../penpot/budget/screens/wallet-record.penpot.md#wallet-record)
 
 ## States
 
@@ -19,17 +14,19 @@ Penpot reference file: [penpot.budget.wallet-record](../../../../../penpot/budge
 | **Unavailable Currency** | Opening the currency selector when other wallets have assigned currencies. | Options already associated with another wallet are disabled and labelled "(already taken)" after the currency display name; the wallet's current currency remains selectable in edit contexts. | Currency selector with disabled options. |
 | **Creation Failure** | When saving fails. | An error snackbar shows "Could not create wallet"; the user remains on the "New wallet" screen with the entered values intact. On success, a snackbar shows "Wallet created" and the application returns to the wallets list. | Entered values stay in the form. |
 
-## Components
+## Penpot Reference
 
-- [`mui.component.typography`](../../../../3rd_party/mui/typography.component.md#typography)
-- [`mui.component.paper`](../../../../3rd_party/mui/paper.component.md#paper)
-- [`mui.component.text-field`](../../../../3rd_party/mui/text-field.component.md#text-field)
-- [`mui.component.select`](../../../../3rd_party/mui/select.component.md#select)
-- [`mui.component.button`](../../../../3rd_party/mui/button.component.md#button)
+- Page ID: missing
+
+| State | Desktop | Tablet | Mobile |
+|---|---|---|---|
+| Default | — | — | — |
+| Validation Error | — | — | — |
+| Submitting | — | — | — |
+| Unavailable Currency | — | — | — |
+| Creation Failure | — | — | — |
 
 ## Screenshots
-
-Every documented state must be captured at all configured viewport types (desktop, tablet, mobile). Captured screenshots are linked below; states not yet captured are marked accordingly.
 
 | State | Desktop | Tablet | Mobile |
 |---|---|---|---|
@@ -38,6 +35,14 @@ Every documented state must be captured at all configured viewport types (deskto
 | **Submitting** | [Wallets record - submitting desktop](./wallets-record.submitting.screenshot-desktop.png) | [Wallets record - submitting tablet](./wallets-record.submitting.screenshot-tablet.png) | [Wallets record - submitting mobile](./wallets-record.submitting.screenshot-mobile.png) |
 | **Unavailable Currency** | [Wallets record - unavailable currency desktop](./wallets-record.unavailable-currency.screenshot-desktop.png) | [Wallets record - unavailable currency tablet](./wallets-record.unavailable-currency.screenshot-tablet.png) | [Wallets record - unavailable currency mobile](./wallets-record.unavailable-currency.screenshot-mobile.png) |
 | **Creation Failure** | [Wallets record - creation failure desktop](./wallets-record.creation-failure.screenshot-desktop.png) | [Wallets record - creation failure tablet](./wallets-record.creation-failure.screenshot-tablet.png) | [Wallets record - creation failure mobile](./wallets-record.creation-failure.screenshot-mobile.png) |
+
+## Components
+
+- [`mui.component.typography`](../../../../design_system/3rd_party/mui/typography/typography.component.md#typography)
+- [`mui.component.paper`](../../../../design_system/3rd_party/mui/paper/paper.component.md#paper)
+- [`mui.component.text-field`](../../../../design_system/3rd_party/mui/text-field/text-field.component.md#text-field)
+- [`mui.component.select`](../../../../design_system/3rd_party/mui/select/select.component.md#select)
+- [`mui.component.button`](../../../../design_system/3rd_party/mui/button/button.component.md#button)
 
 ## Interactions
 

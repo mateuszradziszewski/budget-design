@@ -3,11 +3,6 @@
 - ID: `app.screen.expense-taxonomy.list`
 - Purpose: Display a hierarchical list of expense category groups and categories. The user can browse the tree, select a node to edit its details inline, add groups and categories, reorder siblings by drag-and-drop, and delete nodes.
 - Layout: [`app.layout.main`](../../../layouts/main.layout.md#main-layout)
-- States: Default, Empty, Loading, Node Selected (Group or Category), New Group Form, New Category Form, Timeline Editing, Validation Error, Unsaved Changes Dialog
-
-## Penpot Reference
-
-Penpot reference file: [penpot.budget.expense-taxonomy-list](../../../../../penpot/budget/screens/expense-taxonomy-list.penpot.md#expense-taxonomy-list)
 
 ## States
 
@@ -23,26 +18,23 @@ Penpot reference file: [penpot.budget.expense-taxonomy-list](../../../../../penp
 | **Validation Error** | Entering invalid values in the Details panel editors. | Form validation errors are shown in the Details panel. Name is required (maximum 255 characters), Description has a maximum of 1024 characters, and the applicability timeline requires at least one interval. | Submission is blocked while values are invalid. |
 | **Unsaved Changes Dialog** | Selecting another node or cancelling while an editor has unsaved changes. | A modal confirmation dialog titled "Unsaved Changes" shows the message "You have unsaved changes. If you leave, they will be discarded." | "Discard" confirming action discards the edits and completes the selection change; "Cancel" keeps the editor open. |
 
-## Components
+## Penpot Reference
 
-- [`app.component.hierarchy-panel`](../../../components/hierarchy-panel.component.md#hierarchy-panel)
-- [`app.component.details-panel`](../../../components/details-panel.component.md#details-panel)
-- [`app.component.interval-timeline`](../../../components/interval-timeline.component.md#interval-timeline)
-- [`app.component.form-alerts`](../../../components/form-alerts.component.md#form-alerts)
-- [`app.component.snackbar-feedback`](../../../components/snackbar-feedback.component.md#snackbar-feedback)
-- [`mui.component.typography`](../../../../3rd_party/mui/typography.component.md#typography)
-- [`mui.component.paper`](../../../../3rd_party/mui/paper.component.md#paper)
-- [`mui.component.dialog`](../../../../3rd_party/mui/dialog.component.md#dialog)
-- [`mui.component.text-field`](../../../../3rd_party/mui/text-field.component.md#text-field)
-- [`mui.component.button`](../../../../3rd_party/mui/button.component.md#button)
-- [`mui.component.checkbox`](../../../../3rd_party/mui/checkbox.component.md#checkbox)
-- [`mui.component.date-time`](../../../../3rd_party/mui/date-time.component.md#date-time)
-- [`mui.component.divider`](../../../../3rd_party/mui/divider.component.md#divider)
-- [`mui.component.alert`](../../../../3rd_party/mui/alert.component.md#alert)
+- Page ID: missing
+
+| State | Desktop | Tablet | Mobile |
+|---|---|---|---|
+| Default | — | — | — |
+| Empty | — | — | — |
+| Loading | — | — | — |
+| Node Selected (Group or Category) | — | — | — |
+| New Group Form | — | — | — |
+| New Category Form | — | — | — |
+| Timeline Editing | — | — | — |
+| Validation Error | — | — | — |
+| Unsaved Changes Dialog | — | — | — |
 
 ## Screenshots
-
-Every documented state must be captured at all configured viewport types (desktop, tablet, mobile). Captured screenshots are linked below; states not yet captured are marked accordingly.
 
 | State | Desktop | Tablet | Mobile |
 |---|---|---|---|
@@ -55,6 +47,23 @@ Every documented state must be captured at all configured viewport types (deskto
 | **Timeline Editing** | [Expense Taxonomy list - timeline editing desktop](./expenseTaxonomy-list.timeline-editing.screenshot-desktop.png) | [Expense Taxonomy list - timeline editing tablet](./expenseTaxonomy-list.timeline-editing.screenshot-tablet.png) | [Expense Taxonomy list - timeline editing mobile](./expenseTaxonomy-list.timeline-editing.screenshot-mobile.png) |
 | **Validation Error** | [Expense Taxonomy list - validation error desktop](./expenseTaxonomy-list.validation-error.screenshot-desktop.png) | [Expense Taxonomy list - validation error tablet](./expenseTaxonomy-list.validation-error.screenshot-tablet.png) | [Expense Taxonomy list - validation error mobile](./expenseTaxonomy-list.validation-error.screenshot-mobile.png) |
 | **Unsaved Changes Dialog** | [Expense Taxonomy list - unsaved changes dialog desktop](./expenseTaxonomy-list.unsaved-changes-dialog.screenshot-desktop.png) | [Expense Taxonomy list - unsaved changes dialog tablet](./expenseTaxonomy-list.unsaved-changes-dialog.screenshot-tablet.png) | [Expense Taxonomy list - unsaved changes dialog mobile](./expenseTaxonomy-list.unsaved-changes-dialog.screenshot-mobile.png) |
+
+## Components
+
+- [`app.component.hierarchy-panel`](../../../components/hierarchy-panel.component.md#hierarchy-panel)
+- [`app.component.details-panel`](../../../components/details-panel.component.md#details-panel)
+- [`app.component.interval-timeline`](../../../../design_system/custom/interval-timeline.component.md#interval-timeline)
+- [`app.component.form-alerts`](../../../../design_system/custom/form-alerts.component.md#form-alerts)
+- [`app.component.snackbar-feedback`](../../../../design_system/custom/snackbar-feedback.component.md#snackbar-feedback)
+- [`mui.component.typography`](../../../../design_system/3rd_party/mui/typography/typography.component.md#typography)
+- [`mui.component.paper`](../../../../design_system/3rd_party/mui/paper/paper.component.md#paper)
+- [`mui.component.dialog`](../../../../design_system/3rd_party/mui/dialog/dialog.component.md#dialog)
+- [`mui.component.text-field`](../../../../design_system/3rd_party/mui/text-field/text-field.component.md#text-field)
+- [`mui.component.button`](../../../../design_system/3rd_party/mui/button/button.component.md#button)
+- [`mui.component.checkbox`](../../../../design_system/3rd_party/mui/checkbox/checkbox.component.md#checkbox)
+- [`mui.component.date-time`](../../../../design_system/3rd_party/mui/date-time/date-time.component.md#date-time)
+- [`mui.component.divider`](../../../../design_system/3rd_party/mui/divider/divider.component.md#divider)
+- [`mui.component.alert`](../../../../design_system/3rd_party/mui/alert/alert.component.md#alert)
 
 ## Interactions
 

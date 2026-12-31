@@ -41,6 +41,6 @@ A snackbar shows "Could not create bank account"; the user remains on the form.
 
 ## Related Components
 
-- [`mui.component.text-field`](../../../3rd_party/mui/text-field.component.md#text-field)
-- [`mui.component.select`](../../../3rd_party/mui/select.component.md#select)
-- [`mui.component.button`](../../../3rd_party/mui/button.component.md#button)
+- [`mui.component.text-field`](../../../design_system/3rd_party/mui/text-field/text-field.component.md#text-field)
+- [`mui.component.select`](../../../design_system/3rd_party/mui/select/select.component.md#select)
+- [`mui.component.button`](../../../design_system/3rd_party/mui/button/button.component.md#button)
