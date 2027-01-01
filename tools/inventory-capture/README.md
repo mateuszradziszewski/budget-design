@@ -110,8 +110,8 @@ expected dataset:
 Any unexpected or conflicting data aborts the run with operator guidance. The
 tool never deletes bank accounts or wallets, and never wipes databases. Use a
 dedicated local/test database. For a clean local slate, stop the stack, run
-`.dev/scripts/remove-databases` (destructive), then `start-all` and
-`create-databases`.
+`.dev/scripts/budget-dev reset-db` (destructive), then
+`.dev/scripts/budget-dev start-stack` and `.dev/scripts/budget-dev init-db`.
 
 An existing exact dataset is idempotent: a second run reports no seed changes
 and only refreshes screenshots.

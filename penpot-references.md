@@ -2,8 +2,8 @@
 
 ## Team
 
-- **Team ID:** `48990264-9594-81a5-8009-2cf93936a4ba`
-- **Instance:** `design.penpot.app`
+- **Team ID:** `d2b82a26-954c-8135-8009-2fc77a58afec`
+- **Instance:** `localhost:9001`
 
 ## Projects and Files
 
@@ -11,18 +11,18 @@
 
 | File | Purpose | File ID |
 |------|---------|---------|
-| Design System / MUI | Imported 3rd-party MUI component library | `af0d4999-2a12-80e9-8009-2e0ded6eeb0f` |
-| Design System / Toolpad | Imported 3rd-party Toolpad component library | `af0d4999-2a12-80e9-8009-2e78179fc723` |
-| Design System / Custom | Domain-agnostic reusable components | `af0d4999-2a12-80e9-8009-2d35bd57d316` |
+| Design System / MUI | Imported 3rd-party MUI component library | `d2b82a26-954c-8135-8009-2fc9c87a2a31` |
+| Design System / Toolpad | Imported 3rd-party Toolpad component library | `d2b82a26-954c-8135-8009-2fc9c05f20b0` |
+| Design System / Custom | Domain-agnostic reusable components | `d2b82a26-954c-8135-8009-2fc9c061495a` |
 
 ### Application Project
 
 | File | Purpose | File ID |
 |------|---------|---------|
-| Application / Screens | Full-page screen designs | `48990264-9594-81a5-8009-2d35f76d0b16` |
-| Application / Components | Domain-specific application components | `48990264-9594-81a5-8009-2d3607ef9440` |
-| Application / Flows | User journey and interaction flows | `af0d4999-2a12-80e9-8009-2d362c3590c2` |
-| Application / Layouts | Reusable layout shells | `48990264-9594-81a5-8009-2d363963fdfe` |
+| Application / Screens | Full-page screen designs | `d2b82a26-954c-8135-8009-2fc9c06357e8` |
+| Application / Components | Domain-specific application components | `d2b82a26-954c-8135-8009-2fc9c0680047` |
+| Application / Flows | User journey and interaction flows | `d2b82a26-954c-8135-8009-2fc9c061495b` |
+| Application / Layouts | Reusable layout shells | `d2b82a26-954c-8135-8009-2fc9c06193ad` |
 
 ## Rules and Conventions
 

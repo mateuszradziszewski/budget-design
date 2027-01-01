@@ -231,7 +231,7 @@ function resetGuidance(): string {
   return [
     'This tool never wipes databases or deletes unexpected data.',
     'Use a dedicated local/test database.',
-    'For a clean slate on the local dev stack, stop the app and run .dev/scripts/remove-databases (destructive), then start the stack and create databases.',
+    'For a clean slate on the local dev stack, stop the app and run .dev/scripts/budget-dev reset-db (destructive), then .dev/scripts/budget-dev start-stack and .dev/scripts/budget-dev init-db.',
   ].join(' ');
 }
 

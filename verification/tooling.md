@@ -27,7 +27,7 @@ Example:
 
 ```bash
 # Terminal 1 — start the Budget application
-.dev/scripts/start-all
+.dev/scripts/budget-dev start-stack
 
 # Terminal 2 — run verification
 npm run ux:verify -- --url http://localhost:5173 --screen accounts.list
